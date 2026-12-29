@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lire une liste M3U sur Android TV : fichier ou lien</title>
+<meta name="description" content="Ouvrir un fichier ou un lien M3U sur une TV ou une box Android, étape par étape, et comprendre pourquoi une liste reste vide ou ne se lit pas.">
+<link rel="canonical" href="https://neoraplay.fr/guides/lire-liste-m3u-android-tv.html">
+<meta name="theme-color" content="#111418">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Néora Play">
+<meta property="og:title" content="Lire une liste M3U sur Android TV : fichier ou lien">
+<meta property="og:description" content="Ouvrir un fichier ou un lien M3U sur une TV ou une box Android, étape par étape, et comprendre pourquoi une liste reste vide ou ne se lit pas.">
+<meta property="og:url" content="https://neoraplay.fr/guides/lire-liste-m3u-android-tv.html">
+<meta property="og:image" content="https://neoraplay.fr/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L’arche de Néora, ouverte sur l’image d’un film">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<link rel="preload" href="../assets/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/roboto.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.lang='fr';document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce),(max-height: 379px)').matches)document.documentElement.classList.add('anim')</script>
+
+</head>
+<body class="sub">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="nav" id="nav">
+  <a class="brand" href="../index.html" aria-label="Néora Play, accueil"><svg viewBox="90.5 111.5 325 325" aria-hidden="true" fill="none"><path class="arc" pathLength="1" d="M166 390V276a76 76 0 0 1 152 0v114" stroke="#EEEFE9" stroke-width="58" stroke-linecap="round"/><circle class="ring" cx="338" cy="160" r="50" stroke="#D6F465" stroke-opacity=".35" stroke-width="7"/><circle class="dot" cx="338" cy="160" r="31" fill="#D6F465"/></svg><b>NÉORA</b><small>PLAY</small></a>
+  <nav class="links" aria-label="Pages">
+    <a href="../installer.html">Installer</a>
+    <a href="../prix.html">Prix</a>
+    <a href="../guides.html" aria-current="true">Guides</a>
+    <a href="../aide.html">Aide</a>
+    <a class="btn glass" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dlire-liste-m3u-android-tv">Voir sur Google Play</a>
+  </nav>
+  <button class="burger disc" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <div class="bar" id="bar" aria-hidden="true"><i></i><b></b></div>
+</header>
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menu">
+    <a href="../index.html">Accueil</a>
+    <a href="../installer.html">Installer</a>
+    <a href="../prix.html">Prix</a>
+    <a href="../guides.html" aria-current="true">Guides</a>
+    <a href="../aide.html">Aide</a>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dlire-liste-m3u-android-tv">Voir sur Google Play</a>
+  </nav>
+</div>
+<main id="contenu">
+  <header class="page-head pic ecran" style="--tint:120 110 255"><div class="arche" aria-hidden="true"><div class="in"><img src="../assets/img/a-regie.webp" width="720" height="940" alt="" decoding="async" fetchpriority="high"></div><svg class="trace" viewBox="0 0 720 940" preserveAspectRatio="none"><path pathLength="1" vector-effect="non-scaling-stroke" d="M1 922V360a359 359 0 0 1 718 0v562a18 18 0 0 1-18 18H19a18 18 0 0 1-18-18"/></svg><i class="pt"></i></div>
+    <h1 aria-label="Lire une liste M3U sur Android TV"><span class="w"><i>Lire</i></span> <span class="w"><i>une</i></span> <span class="w"><i>liste</i></span> <span class="w"><i>M3U</i></span> <span class="w"><i>sur</i></span> <span class="w"><i>Android</i></span> <span class="w"><i>TV</i></span></h1>
+    <p>Une liste M3U ne s’ouvre pas toute seule sur une TV. Il faut un lecteur, puis lui donner le fichier ou son
+    adresse web. Voici comment faire avec Néora Play, et quoi regarder quand rien ne s’affiche.</p>
+  <div class="tv"><img src="../assets/img/tv-choix-lien.webp" srcset="../assets/img/tv-choix-lien-m.webp 960w, ../assets/img/tv-choix-lien.webp 1920w" sizes="(max-width: 900px) 92vw, 56vw" width="1920" height="1080" alt="Le premier écran de Néora Play sur la TV, « Avec un lien » choisi" decoding="async" fetchpriority="high"></div></header>
+  <div class="article">
+    <nav class="toc" aria-label="Sommaire">
+      <a href="#s1">Une liste M3U, c’est quoi ?</a>
+      <a href="#s2">M3U ou M3U8 ?</a>
+      <a href="#s3">Avant de commencer</a>
+      <a href="#e1">Installer Néora Play</a>
+      <a href="#e2">Ajouter la liste</a>
+      <a href="#e3">Éviter la télécommande</a>
+      <a href="#s7">Si rien ne se lit</a>
+      <a href="#s8">Questions fréquentes</a>
+    </nav>
+    <div class="prose">
+      <section class="step rv" id="s1">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Une liste M3U, c’est quoi ?</h2>
+          <p>C’est un simple fichier texte. Il ne contient aucune vidéo, seulement des noms de chaînes et, sous chaque
+          nom, l’adresse de son direct. Ouvert avec un éditeur de texte, il ressemble à ceci :</p>
+          <pre tabindex="0"><code>#EXTM3U
+#EXTINF:-1 tvg-id="locale.fr" group-title="Local",Ma chaîne locale
+https://exemple.fr/direct/video.m3u8</code></pre>
+          <p>Cet exemple est inventé. La première ligne annonce une liste. La deuxième donne le nom de la chaîne, sa
+          catégorie (<code>group-title</code>) et le repère qui la relie au guide TV (<code>tvg-id</code>). La
+          troisième est l’adresse à lire.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s2">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>M3U ou M3U8 ?</h2>
+          <p>Le 8 vient de « UTF-8 », une façon d’écrire le texte qui garde les accents. Pour une liste, la différence
+          s’arrête là.</p>
+          <p>Il y a un piège : une adresse qui finit par <strong>.m3u8</strong> désigne souvent un seul direct, et non
+          une liste. Ajoutée telle quelle, elle ne se chargera pas. Écrivez votre propre fichier de trois lignes,
+          comme celui du dessus, avec cette adresse à la fin.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s3">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Avant de commencer</h2>
+          <ul>
+            <li>Un appareil avec Google Play et Android 7 ou plus récent. <a href="../installer.html">Vérifier le
+            mien</a></li>
+            <li>Votre liste : le fichier lui-même, ou l’adresse donnée par votre fournisseur. Néora n’en fournit
+            aucune.</li>
+            <li>Rien sous la main ? Prenez cette liste d’essai : des films sous licence libre et des flux de
+            test.</li>
+          </ul>
+          <div class="line"><code tabindex="0">https://wintyx57.github.io/neora-play-legal/demo.m3u</code><button class="mini" type="button" data-copy="https://wintyx57.github.io/neora-play-legal/demo.m3u" aria-label="Copier l’adresse de la liste">Copier</button></div>
+        </div>
+      </section>
+      <section class="step rv" id="e1">
+        <div class="n" aria-hidden="true">1</div>
+        <div>
+          <h2>Installer Néora Play</h2>
+          <p>Sur la TV, ouvrez Google Play et cherchez « Néora Play ». Sur un téléphone, passez par <a
+          href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dlire-liste-m3u-android-tv">la fiche Google Play</a>. L’application arrive vide, c’est normal.</p>
+        </div>
+      </section>
+      <section class="step rv" id="e2">
+        <div class="n" aria-hidden="true">2</div>
+        <div>
+          <h2>Ajouter la liste</h2>
+          <p>Sur un appareil neuf, Néora ouvre directement ces choix. Ensuite, ils sont dans <strong>Mes abonnements</strong>.</p>
+          <ul>
+            <li><strong>Un lien.</strong> Prenez <strong>Avec un lien</strong> et écrivez l’adresse en entier, avec
+            son début. Si votre fournisseur propose une adresse en <code>https://</code>, préférez-la : la connexion
+            est chiffrée.</li>
+            <li><strong>Un fichier, sur un téléphone.</strong> Prenez <strong>Fichier, Jellyfin ou tuner</strong>,
+            puis <strong>Fichier M3U</strong>, et sélectionnez-le.</li>
+            <li><strong>Un fichier, sur une TV.</strong> Scannez le QR code du premier écran, puis choisissez <strong>Fichier M3U</strong> sur le téléphone.</li>
+          </ul>
+          <p>On vous a aussi donné une adresse de guide TV, souvent appelée XMLTV ? Écrivez-la dans <strong>Guide TV
+          (facultatif)</strong>, rangé sous <strong>Plus d’options</strong> selon la version. Sans elle, les chaînes
+          se lisent, mais les programmes peuvent manquer.</p>
+          <figure class="shot detail"><img src="../assets/img/e-lien.webp" width="880" height="1137" alt="Le panneau « Avec un lien » de Néora : le lien de l’abonnement, puis « Plus d’options » pour le nom et le guide TV" loading="lazy" decoding="async"></figure>
+        </div>
+      </section>
+      <section class="step rv" id="e3">
+        <div class="n" aria-hidden="true">3</div>
+        <div>
+          <h2>Éviter de tout taper à la télécommande</h2>
+          <p>Une adresse de 80 caractères à la télécommande, c’est pénible, et une seule faute bloque tout. Sur une TV neuve, scannez le QR code du premier écran et tapez l’adresse sur le téléphone. Plus tard, ce code se trouve dans <strong>Mes abonnements</strong>, sous <strong>Depuis un téléphone</strong>.</p>
+          <p>Néora est déjà réglé sur votre téléphone ? Copiez toute sa configuration vers la TV, sans aucun achat. <a
+          href="depuis-le-telephone.html">Les deux méthodes, pas à pas</a></p>
+        </div>
+      </section>
+      <section class="step rv" id="s7">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>La liste est là, mais rien ne se lit</h2>
+          <p>Pour un lien, commencez par <strong>Mes abonnements</strong>, votre abonnement, puis <strong>Vérifier
+          l’abonnement</strong>. Néora dit si le souci vient du réseau, du fournisseur ou du compte. Regardez ensuite
+          ces quatre points.</p>
+          <ul>
+            <li><strong>Le début des adresses.</strong> Ouvrez la liste sur un ordinateur. Les adresses en
+            <code>http://</code> ou <code>https://</code> conviennent. Néora ne lit pas celles en <code>rtsp://</code>
+            ou <code>rtp://</code>, et celles en <code>udp://</code> n’ont jamais été essayées. Certaines box
+            d’opérateur donnent ces adresses-là : la liste s’ajoute, mais les chaînes ne se lisent pas.</li>
+            <li><strong>Une seule chaîne reste noire.</strong> Elle est probablement en panne à la source. Réessayez
+            plus tard.</li>
+            <li><strong>Trop de connexions.</strong> Beaucoup d’abonnements limitent le nombre d’écrans. Arrêtez la
+            lecture sur l’autre appareil.</li>
+            <li><strong>Une adresse locale.</strong> Si elle commence par <code>192.168</code>, elle ne marche que
+            chez vous, sur le même réseau.</li>
+          </ul>
+          <figure class="shot detail"><img src="../assets/img/e-verifier.webp" width="880" height="1137" alt="Le panneau « Vérification » de Néora : connexion Internet, serveur du fournisseur, compte, connexions simultanées et guide TV" loading="lazy" decoding="async"></figure>
+        </div>
+      </section>
+      <section class="step rv" id="s8">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Questions fréquentes</h2>
+          <h3>VLC peut-il lire une liste M3U ?</h3>
+          <p>Oui. C’est même un bon moyen de vérifier qu’une adresse marche. Un lecteur pensé pour la TV ajoute le
+          guide des programmes, les favoris et une navigation à la télécommande.</p>
+          <h3>Peut-on ajouter plusieurs listes ?</h3>
+          <p>La première s’ajoute sans rien payer. En garder plusieurs sur le même appareil demande <a
+          href="../prix.html">Néora Premium</a>.</p>
+          <h3>C’est légal ?</h3>
+          <p>Néora est un lecteur : il ne fournit aucune chaîne et s’installe vide. Vous y ajoutez un abonnement, une
+          liste ou un serveur que vous avez le droit d’utiliser.</p>
+          <h3>Où trouver une liste ?</h3>
+          <p>Auprès de votre fournisseur, ou d’un éditeur qui publie lui-même son direct : voir <a
+          href="chaines-diffusion-libre.html">les chaînes diffusées librement</a>. Méfiez-vous des listes géantes
+          trouvées au hasard. Néora n’en recommande aucune.</p>
+        </div>
+      </section>
+    </div>
+  </div>
+  <div class="sign">
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dlire-liste-m3u-android-tv">Voir sur Google Play</a>
+    <p>Publié par <a href="../a-propos.html">Robin Fuchs, auteur de Néora Play</a>. Mis à jour le <time datetime="2026-12-28">28 décembre 2026</time>.</p>
+  </div>
+  <a class="next" href="depuis-le-telephone.html"><div><small>Guide suivant</small><b>Configurer la TV depuis le téléphone</b></div><div class="arche" aria-hidden="true"><div class="in"><img src="../assets/img/a-studio.webp" width="720" height="940" alt="" decoding="async" loading="lazy"></div><i class="pt"></i></div></a>
+</main>
+
+<footer>
+  <div class="foot-a">
+    <p>Néora ne fournit aucun contenu : ni chaîne, ni film, ni série.</p>
+    <p>Éditeur : Robin Fuchs EI, France. Ce site n’utilise ni cookie ni outil de mesure d’audience. Le lien vers Google Play dit à Google de quelle page il vient, pour compter les installations.</p>
+    <p class="marks">Android TV, Google TV, Google Play et Google Cast sont des marques de Google LLC. Jellyfin est un projet indépendant, sans lien avec Néora.</p>
+  </div>
+  <nav aria-label="Pied de page">
+    <a href="../installer.html">Installer</a>
+    <a href="../prix.html">Prix</a>
+    <a href="../guides.html">Guides</a>
+    <a href="../aide.html">Aide</a>
+    <a href="../a-propos.html">Qui est derrière Néora</a>
+    <a href="../confidentialite.html">Confidentialité</a>
+    <a href="../accessibilite.html">Accessibilité</a>
+    <a href="../conditions-premium.html">Conditions de Premium</a>
+    <a href="../mentions-legales.html">Mentions légales</a>
+  </nav>
+</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

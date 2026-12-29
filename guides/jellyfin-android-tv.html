@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Jellyfin sur Android TV : se connecter avec Néora Play</title>
+<meta name="description" content="Relier Néora Play à votre serveur Jellyfin : trouver la bonne adresse, se connecter avec un code, et savoir ce que l’application ne fait pas.">
+<link rel="canonical" href="https://neoraplay.fr/guides/jellyfin-android-tv.html">
+<meta name="theme-color" content="#111418">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Néora Play">
+<meta property="og:title" content="Jellyfin sur Android TV : se connecter avec Néora Play">
+<meta property="og:description" content="Relier Néora Play à votre serveur Jellyfin : trouver la bonne adresse, se connecter avec un code, et savoir ce que l’application ne fait pas.">
+<meta property="og:url" content="https://neoraplay.fr/guides/jellyfin-android-tv.html">
+<meta property="og:image" content="https://neoraplay.fr/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L’arche de Néora, ouverte sur l’image d’un film">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<link rel="preload" href="../assets/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/roboto.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.lang='fr';document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce),(max-height: 379px)').matches)document.documentElement.classList.add('anim')</script>
+
+</head>
+<body class="sub">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="nav" id="nav">
+  <a class="brand" href="../index.html" aria-label="Néora Play, accueil"><svg viewBox="90.5 111.5 325 325" aria-hidden="true" fill="none"><path class="arc" pathLength="1" d="M166 390V276a76 76 0 0 1 152 0v114" stroke="#EEEFE9" stroke-width="58" stroke-linecap="round"/><circle class="ring" cx="338" cy="160" r="50" stroke="#D6F465" stroke-opacity=".35" stroke-width="7"/><circle class="dot" cx="338" cy="160" r="31" fill="#D6F465"/></svg><b>NÉORA</b><small>PLAY</small></a>
+  <nav class="links" aria-label="Pages">
+    <a href="../installer.html">Installer</a>
+    <a href="../prix.html">Prix</a>
+    <a href="../guides.html" aria-current="true">Guides</a>
+    <a href="../aide.html">Aide</a>
+    <a class="btn glass" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Djellyfin-android-tv">Voir sur Google Play</a>
+  </nav>
+  <button class="burger disc" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <div class="bar" id="bar" aria-hidden="true"><i></i><b></b></div>
+</header>
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menu">
+    <a href="../index.html">Accueil</a>
+    <a href="../installer.html">Installer</a>
+    <a href="../prix.html">Prix</a>
+    <a href="../guides.html" aria-current="true">Guides</a>
+    <a href="../aide.html">Aide</a>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Djellyfin-android-tv">Voir sur Google Play</a>
+  </nav>
+</div>
+<main id="contenu">
+  <header class="page-head pic ecran" style="--tint:130 160 110"><div class="arche" aria-hidden="true"><div class="in"><img src="../assets/img/a-chateau.webp" width="720" height="940" alt="" decoding="async" fetchpriority="high"></div><svg class="trace" viewBox="0 0 720 940" preserveAspectRatio="none"><path pathLength="1" vector-effect="non-scaling-stroke" d="M1 922V360a359 359 0 0 1 718 0v562a18 18 0 0 1-18 18H19a18 18 0 0 1-18-18"/></svg><i class="pt"></i></div>
+    <h1 aria-label="Jellyfin sur Android TV"><span class="w"><i>Jellyfin</i></span> <span class="w"><i>sur</i></span> <span class="w"><i>Android</i></span> <span class="w"><i>TV</i></span></h1>
+    <p>Jellyfin est un logiciel libre. Il range vos propres films et séries sur un ordinateur de la maison, puis les
+    envoie vers vos écrans. Néora Play s’y connecte directement, sur TV, téléphone et tablette. Voici comment, et avec
+    quelles limites.</p>
+  <div class="tv"><img src="../assets/img/tv-accueil.webp" srcset="../assets/img/tv-accueil-m.webp 960w, ../assets/img/tv-accueil.webp 1920w" sizes="(max-width: 900px) 92vw, 56vw" width="1920" height="1080" alt="L’accueil de Néora Play sur la TV : un film à la une et la rangée « Reprendre »" decoding="async" fetchpriority="high"></div></header>
+  <div class="article">
+    <nav class="toc" aria-label="Sommaire">
+      <a href="#s1">Néora ou Jellyfin ?</a>
+      <a href="#s2">Ce qui marche ou non</a>
+      <a href="#e1">Trouver l’adresse</a>
+      <a href="#e2">Ajouter le serveur</a>
+      <a href="#e3">Retrouver le serveur ailleurs</a>
+      <a href="#s6">Si la connexion échoue</a>
+      <a href="#s7">Si l’image saccade</a>
+      <a href="#s8">Ce que votre serveur reçoit</a>
+      <a href="#s9">Questions fréquentes</a>
+    </nav>
+    <div class="prose">
+      <section class="step rv" id="s1">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Néora ou l’application de Jellyfin ?</h2>
+          <p>Jellyfin a sa propre application pour Android TV, faite par son équipe. Si vous regardez seulement votre
+          bibliothèque, commencez par elle.</p>
+          <p>Néora devient intéressant quand vous préférez sa présentation, ou quand vous voulez la même application
+          pour vos films et pour vos chaînes. Jellyfin est un projet indépendant, sans lien avec Néora.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s2">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Ce qui marche, ce qui ne marche pas</h2>
+          <p>Avec un serveur Jellyfin, Néora sait :</p>
+          <ul>
+            <li>parcourir vos films et vos séries, avec leurs saisons ;</li>
+            <li>reprendre un film là où vous l’aviez laissé : la position est partagée avec le serveur ;</li>
+            <li>enchaîner sur l’épisode suivant ;</li>
+            <li>changer de piste audio ou de sous-titres, quand le fichier en contient.</li>
+          </ul>
+          <p>Il ne lit pas <strong>la télévision en direct de Jellyfin</strong>. Si vos chaînes viennent d’une liste
+          M3U, ajoutez plutôt cette liste à Néora. Pour la musique, les photos et les livres, gardez l’application de
+          Jellyfin.</p>
+          <p>L’essai a été fait avec un serveur en version 12.4 et une petite bibliothèque. Si le vôtre réagit
+          autrement, <a href="mailto:robin.fuchs1997@gmail.com">écrivez-moi</a>.</p>
+        </div>
+      </section>
+      <section class="step rv" id="e1">
+        <div class="n" aria-hidden="true">1</div>
+        <div>
+          <h2>Trouver l’adresse du serveur</h2>
+          <p>C’est là que l’on se trompe le plus facilement. L’adresse a trois morceaux :</p>
+          <pre tabindex="0"><code>http://192.168.1.20:8096</code></pre>
+          <ul>
+            <li><code>http://</code> : le début, parfois <code>https://</code> si vous avez installé un
+            certificat ;</li>
+            <li><code>192.168.1.20</code> : l’adresse de l’ordinateur sur votre réseau, ici un exemple ;</li>
+            <li><code>8096</code> : le port, une sorte de numéro de porte. C’est celui de Jellyfin si vous ne l’avez
+            pas changé.</li>
+          </ul>
+          <p>Avant de toucher à la TV, faites un essai simple. Ouvrez cette adresse dans le navigateur de votre
+          téléphone, sur le même Wi-Fi. Si la page de Jellyfin apparaît, l’adresse est bonne.</p>
+        </div>
+      </section>
+      <section class="step rv" id="e2">
+        <div class="n" aria-hidden="true">2</div>
+        <div>
+          <h2>Ajouter le serveur à Néora</h2>
+          <p>Sur une TV neuve, choisissez <strong>Autre</strong> sur le premier écran, puis <strong>Serveur Jellyfin</strong>. Sinon, ouvrez <strong>Mes abonnements</strong>, puis <strong>Fichier, Jellyfin ou tuner</strong>. Écrivez l’adresse, puis connectez-vous de l’une de ces deux façons.</p>
+          <figure class="shot detail"><img src="../assets/img/e-autre.webp" width="880" height="589" alt="Le choix entre « Serveur Jellyfin » et « Tuner HDHomeRun » dans Néora" loading="lazy" decoding="async"></figure>
+          <ul>
+            <li><strong>Avec un code.</strong> Choisissez <strong>Quick Connect</strong> : la TV affiche un code. Sur
+            un téléphone ou un ordinateur déjà connecté à Jellyfin, ouvrez <strong>Paramètres</strong>, puis <strong>Connexion rapide</strong> (le nom français de Quick Connect), et tapez ce code. Vous n’écrivez aucun mot de passe sur la TV.</li>
+            <li><strong>Avec votre nom et votre mot de passe Jellyfin</strong>, puis <strong>Se
+            connecter</strong>.</li>
+          </ul>
+          <p>Quick Connect est activé d’origine dans Jellyfin. S’il ne répond pas, la personne qui administre le
+          serveur l’a peut-être coupé.</p>
+        </div>
+      </section>
+      <section class="step rv" id="e3">
+        <div class="n" aria-hidden="true">3</div>
+        <div>
+          <h2>Retrouver le serveur ailleurs</h2>
+          <p>Une fois Néora réglé sur votre téléphone, inutile de recommencer sur la TV : <a
+          href="depuis-le-telephone.html">copiez toute la configuration</a>, sans aucun achat.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s6">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Si la connexion échoue</h2>
+          <ul>
+            <li><strong>L’adresse contient « localhost » ou « 127.0.0.1 ».</strong> Ces mots veulent dire « cet
+            appareil-ci ». Sur la TV, ils désignent la TV, pas votre serveur. Utilisez l’adresse qui commence souvent
+            par <code>192.168</code>.</li>
+            <li><strong>Le port n’est pas le bon.</strong> Néora essaie seul le port habituel, 8096. Si vous en avez choisi un autre, ajoutez-le à la fin de l’adresse, après deux-points.</li>
+            <li><strong>La TV est sur un réseau invité.</strong> Ces réseaux empêchent souvent les appareils de se
+            parler. Mettez la TV sur le réseau principal.</li>
+            <li><strong>Le serveur dort.</strong> Un ordinateur en veille ne répond pas.</li>
+            <li><strong>Le certificat est fait maison.</strong> Néora le refuse, par sécurité. Installez un certificat
+            reconnu. À défaut, et seulement sur votre réseau à la maison, utilisez l’adresse en <code>http://</code> :
+            la connexion n’est alors plus chiffrée.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="step rv" id="s7">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Si l’image saccade</h2>
+          <p>Néora demande toujours le fichier d’origine. Votre serveur n’a donc rien à convertir, et un petit
+          ordinateur suffit. En échange, deux choses comptent.</p>
+          <ul>
+            <li><strong>Le réseau.</strong> Un film en 4K est lourd. Un câble à la place du Wi-Fi aide beaucoup.</li>
+            <li><strong>La TV ou la box.</strong> Elle doit savoir lire le format du fichier. Si un seul film pose
+            problème, c’est sans doute son format : essayez-le dans l’application de Jellyfin, qui peut demander une
+            conversion au serveur.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="step rv" id="s8">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Ce que votre serveur reçoit</h2>
+          <p>Néora envoie à votre serveur Jellyfin l’endroit où vous vous êtes arrêté, le modèle de l’appareil et un
+          numéro tiré au hasard, qui lui permet de reconnaître cet appareil. C’est votre serveur, chez vous. L’éditeur
+          de Néora ne reçoit rien de tout cela.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s9">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Questions fréquentes</h2>
+          <h3>Et les autres serveurs de vidéos ?</h3>
+          <p>Jellyfin est le seul pris en charge. Un outil libre peut aussi transformer vos vidéos en chaînes : c’est
+          l’objet de <a href="vos-videos-en-chaines.html">cet autre guide</a>.</p>
+          <h3>Faut-il payer ?</h3>
+          <p>Non, si Jellyfin est votre seule source. En garder plusieurs sur le même appareil, par exemple un serveur
+          et une liste M3U, demande <a href="../prix.html">Néora Premium</a>.</p>
+          <h3>Est-ce que cela marche hors de la maison ?</h3>
+          <p>Oui, si votre serveur est accessible depuis Internet. Ce réglage se fait du côté de Jellyfin. Suivez sa
+          documentation, car un serveur mal protégé est ouvert à tout le monde.</p>
+        </div>
+      </section>
+    </div>
+  </div>
+  <div class="sign">
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Djellyfin-android-tv">Voir sur Google Play</a>
+    <p>Publié par <a href="../a-propos.html">Robin Fuchs, auteur de Néora Play</a>. Mis à jour le <time datetime="2026-12-28">28 décembre 2026</time>.</p>
+  </div>
+  <a class="next" href="vos-videos-en-chaines.html"><div><small>Guide suivant</small><b>Vos vidéos en chaînes</b></div><div class="arche" aria-hidden="true"><div class="in"><img src="../assets/img/a-plateau.webp" width="720" height="940" alt="" decoding="async" loading="lazy"></div><i class="pt"></i></div></a>
+</main>
+
+<footer>
+  <div class="foot-a">
+    <p>Néora ne fournit aucun contenu : ni chaîne, ni film, ni série.</p>
+    <p>Éditeur : Robin Fuchs EI, France. Ce site n’utilise ni cookie ni outil de mesure d’audience. Le lien vers Google Play dit à Google de quelle page il vient, pour compter les installations.</p>
+    <p class="marks">Android TV, Google TV, Google Play et Google Cast sont des marques de Google LLC. Jellyfin est un projet indépendant, sans lien avec Néora.</p>
+  </div>
+  <nav aria-label="Pied de page">
+    <a href="../installer.html">Installer</a>
+    <a href="../prix.html">Prix</a>
+    <a href="../guides.html">Guides</a>
+    <a href="../aide.html">Aide</a>
+    <a href="../a-propos.html">Qui est derrière Néora</a>
+    <a href="../confidentialite.html">Confidentialité</a>
+    <a href="../accessibilite.html">Accessibilité</a>
+    <a href="../conditions-premium.html">Conditions de Premium</a>
+    <a href="../mentions-legales.html">Mentions légales</a>
+  </nav>
+</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

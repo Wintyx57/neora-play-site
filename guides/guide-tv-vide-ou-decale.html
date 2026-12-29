@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Guide TV vide ou décalé : comprendre XMLTV et corriger</title>
+<meta name="description" content="Programmes en avance d’une heure, mauvaise chaîne ou guide vide : d’où vient le problème, comment lire un fichier XMLTV et quoi régler.">
+<link rel="canonical" href="https://neoraplay.fr/guides/guide-tv-vide-ou-decale.html">
+<meta name="theme-color" content="#111418">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Néora Play">
+<meta property="og:title" content="Guide TV vide ou décalé : comprendre XMLTV et corriger">
+<meta property="og:description" content="Programmes en avance d’une heure, mauvaise chaîne ou guide vide : d’où vient le problème, comment lire un fichier XMLTV et quoi régler.">
+<meta property="og:url" content="https://neoraplay.fr/guides/guide-tv-vide-ou-decale.html">
+<meta property="og:image" content="https://neoraplay.fr/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L’arche de Néora, ouverte sur l’image d’un film">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<link rel="preload" href="../assets/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/roboto.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.lang='fr';document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce),(max-height: 379px)').matches)document.documentElement.classList.add('anim')</script>
+
+</head>
+<body class="sub">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="nav" id="nav">
+  <a class="brand" href="../index.html" aria-label="Néora Play, accueil"><svg viewBox="90.5 111.5 325 325" aria-hidden="true" fill="none"><path class="arc" pathLength="1" d="M166 390V276a76 76 0 0 1 152 0v114" stroke="#EEEFE9" stroke-width="58" stroke-linecap="round"/><circle class="ring" cx="338" cy="160" r="50" stroke="#D6F465" stroke-opacity=".35" stroke-width="7"/><circle class="dot" cx="338" cy="160" r="31" fill="#D6F465"/></svg><b>NÉORA</b><small>PLAY</small></a>
+  <nav class="links" aria-label="Pages">
+    <a href="../installer.html">Installer</a>
+    <a href="../prix.html">Prix</a>
+    <a href="../guides.html" aria-current="true">Guides</a>
+    <a href="../aide.html">Aide</a>
+    <a class="btn glass" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dguide-tv-vide-ou-decale">Voir sur Google Play</a>
+  </nav>
+  <button class="burger disc" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <div class="bar" id="bar" aria-hidden="true"><i></i><b></b></div>
+</header>
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menu">
+    <a href="../index.html">Accueil</a>
+    <a href="../installer.html">Installer</a>
+    <a href="../prix.html">Prix</a>
+    <a href="../guides.html" aria-current="true">Guides</a>
+    <a href="../aide.html">Aide</a>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dguide-tv-vide-ou-decale">Voir sur Google Play</a>
+  </nav>
+</div>
+<main id="contenu">
+  <header class="page-head pic ecran" style="--tint:110 150 170"><div class="arche" aria-hidden="true"><div class="in"><img src="../assets/img/a-orage.webp" width="720" height="940" alt="" decoding="async" fetchpriority="high"></div><svg class="trace" viewBox="0 0 720 940" preserveAspectRatio="none"><path pathLength="1" vector-effect="non-scaling-stroke" d="M1 922V360a359 359 0 0 1 718 0v562a18 18 0 0 1-18 18H19a18 18 0 0 1-18-18"/></svg><i class="pt"></i></div>
+    <h1 aria-label="Guide TV vide ou décalé"><span class="w"><i>Guide</i></span> <span class="w"><i>TV</i></span> <span class="w"><i>vide</i></span> <span class="w"><i>ou</i></span> <span class="w"><i>décalé</i></span></h1>
+    <p>Le guide annonce le film une heure trop tôt, montre les programmes d’une autre chaîne, ou n’affiche rien. Ce
+    sont trois pannes différentes, avec trois remèdes différents. Commencez par reconnaître la vôtre.</p>
+  <div class="tv"><img src="../assets/img/tv-programmes.webp" srcset="../assets/img/tv-programmes-m.webp 960w, ../assets/img/tv-programmes.webp 1920w" sizes="(max-width: 900px) 92vw, 56vw" width="1920" height="1080" alt="Le guide TV de Néora Play : une ligne par chaîne, et l’heure qu’il est" decoding="async" fetchpriority="high"></div></header>
+  <div class="article">
+    <nav class="toc" aria-label="Sommaire">
+      <a href="#s1">D’où viennent les programmes ?</a>
+      <a href="#s2">En avance ou en retard</a>
+      <a href="#s3">Mauvais programmes</a>
+      <a href="#s4">Guide vide</a>
+      <a href="#s5">Plusieurs guides</a>
+      <a href="#s6">Où trouver un guide</a>
+      <a href="#s7">Toujours bloqué ?</a>
+      <a href="#s8">Questions fréquentes</a>
+    </nav>
+    <div class="prose">
+      <section class="step rv" id="s1">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>D’où viennent les programmes ?</h2>
+          <p>Les chaînes et les programmes arrivent par deux chemins séparés. La liste M3U donne les chaînes. Un
+          second fichier, au format XMLTV, donne les programmes. Voici à quoi ressemble une émission dans ce
+          fichier :</p>
+          <pre tabindex="0"><code>&lt;programme channel="locale.fr"
+  start="20270104210000 +0100"
+  stop="20270104223000 +0100"&gt;
+  &lt;title&gt;Le grand débat&lt;/title&gt;
+&lt;/programme&gt;</code></pre>
+          <p>Cet exemple est inventé. Deux détails expliquent presque tout le reste.</p>
+          <ul>
+            <li><code>channel</code> est le repère de la chaîne. Il devrait être le même que le <code>tvg-id</code>
+            écrit dans la liste M3U. Sinon, Néora compare les noms, mais ne devine pas : dans le doute, la chaîne
+            reste sans programme.</li>
+            <li><code>start</code> donne l’année, le mois, le jour et l’heure, puis l’écart avec l’heure universelle.
+            À l’heure française, c’est <code>+0100</code> l’hiver et <code>+0200</code> l’été.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="step rv" id="s2">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Le guide est en avance ou en retard</h2>
+          <p>L’écart avec l’heure universelle est faux ou absent. Cela arrive souvent au changement d’heure, ou quand
+          le guide a été mal préparé.</p>
+          <ul>
+            <li>Vérifiez d’abord l’heure de la TV elle-même, dans ses réglages. Elle doit être automatique.</li>
+            <li>Dans Néora, ouvrez <strong>Mes abonnements</strong>, votre abonnement, <strong>Réglages
+            avancés</strong>, puis <strong>Décalage du guide</strong>.</li>
+            <li>Essayez une heure dans un sens. Regardez une chaîne dont vous connaissez l’émission en cours. Si c’est
+            pire, essayez dans l’autre sens.</li>
+          </ul>
+          <p>Le réglage va de trois heures en moins à trois heures en plus, par demi-heure, et s’applique à tout
+          l’abonnement. Si une seule chaîne est décalée, n’y touchez pas : vous dérégleriez toutes les autres. Passez
+          au point suivant.</p>
+          <figure class="shot detail"><img src="../assets/img/e-decalage.webp" width="880" height="1137" alt="Le réglage « Décalage du guide » de Néora, de trois heures en moins à trois heures en plus" loading="lazy" decoding="async"></figure>
+        </div>
+      </section>
+      <section class="step rv" id="s3">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Une chaîne montre les programmes d’une autre</h2>
+          <p>Son repère est mauvais dans la liste ou dans le guide. Vous pouvez la relier vous-même au bon
+          programme.</p>
+          <ul>
+            <li>Ouvrez les <strong>Options de la chaîne</strong>, puis <strong>Programme du guide</strong>.</li>
+            <li>Tapez le nom de la chaîne, puis choisissez la bonne dans la liste proposée. Néora montre ce qu’elle
+            diffuse en ce moment, pour vérifier.</li>
+          </ul>
+          <p>Le même geste sert quand une chaîne n’a aucun programme alors que ses voisines en ont.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s4">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Le guide est complètement vide</h2>
+          <p>Cherchez dans cet ordre.</p>
+          <ul>
+            <li><strong>Votre fournisseur ne donne pas de guide.</strong> Certaines listes n’en ont pas. Demandez-lui
+            son adresse XMLTV, puis ajoutez-la : <strong>Mes abonnements</strong>, votre abonnement,
+            <strong>Modifier</strong>. Quand un fournisseur envoie les programmes chaîne par chaîne, Néora les affiche
+            quand même.</li>
+            <li><strong>L’adresse ne répond plus.</strong> Ouvrez-la sur un ordinateur. Vous devez voir un texte qui
+            commence par <code>&lt;?xml</code>, ou recevoir un fichier compressé qui finit par <code>.gz</code>. Une
+            page d’erreur veut dire que l’adresse est morte. Néora ne lit pas les fichiers en <code>.xz</code>.</li>
+            <li><strong>Le fichier est périmé.</strong> Cherchez les dates dans <code>start</code>. Si elles sont
+            toutes passées, personne ne le met plus à jour.</li>
+            <li><strong>Les repères ne correspondent pas.</strong> Comparez un <code>tvg-id</code> de votre liste avec
+            un <code>channel</code> du guide. Une seule lettre différente peut suffire.</li>
+          </ul>
+          <p>Néora recharge le guide tout seul, la nuit ou quand vous quittez l’application. Pour ne pas attendre
+          après une correction : <strong>Mes abonnements</strong>, votre abonnement, <strong>Actualiser le
+          catalogue</strong>.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s5">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Utiliser plusieurs guides à la fois</h2>
+          <p>Un guide couvre bien les chaînes nationales, un autre les chaînes locales ? Néora accepte plusieurs
+          guides XMLTV pour un même abonnement, sans aucun achat. Écrivez leurs adresses dans le même champ, séparées
+          par un espace. Vous pouvez ensuite choisir le bon programme, chaîne par chaîne.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s6">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Où trouver un guide XMLTV ?</h2>
+          <p>Demandez d’abord à votre fournisseur. C’est lui qui connaît les repères de ses chaînes, donc son guide a
+          le plus de chances de correspondre.</p>
+          <p>Des sites publient aussi des guides, parfois tenus par des bénévoles. Regardez qui les édite, si les
+          dates sont à jour et ce que leurs conditions permettent. Néora ne fournit aucun guide et n’en recommande
+          aucun.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s7">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Toujours bloqué ?</h2>
+          <p>Pour un abonnement ajouté avec un identifiant ou un lien, ouvrez <strong>Mes abonnements</strong>, votre abonnement, puis <strong>Vérifier l’abonnement</strong>.
+          Néora contrôle la connexion, le fournisseur et le compte, et dit si un guide est chargé. Sur un téléphone,
+          <strong>Partager le résultat</strong> prépare un résumé sans adresse ni identifiant, à envoyer à votre
+          fournisseur.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s8">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Questions fréquentes</h2>
+          <h3>Quelle est la différence entre M3U et XMLTV ?</h3>
+          <p>La liste M3U dit où se trouvent les chaînes. Le guide XMLTV dit ce qu’elles diffusent et à quelle heure.
+          L’un marche sans l’autre, mais c’est moins confortable.</p>
+          <h3>Pourquoi le guide s’arrête-t-il après quelques jours ?</h3>
+          <p>Néora garde au plus trois jours de programmes d’avance, pour rester léger sur une petite box. La suite
+          arrive avec la mise à jour suivante.</p>
+          <h3>Faut-il corriger le décalage à chaque changement d’heure ?</h3>
+          <p>Non, si l’écart écrit dans le guide est juste. S’il ne l’est pas, ajustez le décalage ce jour-là et
+          signalez-le à votre fournisseur.</p>
+        </div>
+      </section>
+    </div>
+  </div>
+  <div class="sign">
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dguide-tv-vide-ou-decale">Voir sur Google Play</a>
+    <p>Publié par <a href="../a-propos.html">Robin Fuchs, auteur de Néora Play</a>. Mis à jour le <time datetime="2026-12-28">28 décembre 2026</time>.</p>
+  </div>
+  <a class="next" href="jellyfin-android-tv.html"><div><small>Guide suivant</small><b>Jellyfin sur Android TV</b></div><div class="arche" aria-hidden="true"><div class="in"><img src="../assets/img/a-chateau.webp" width="720" height="940" alt="" decoding="async" loading="lazy"></div><i class="pt"></i></div></a>
+</main>
+
+<footer>
+  <div class="foot-a">
+    <p>Néora ne fournit aucun contenu : ni chaîne, ni film, ni série.</p>
+    <p>Éditeur : Robin Fuchs EI, France. Ce site n’utilise ni cookie ni outil de mesure d’audience. Le lien vers Google Play dit à Google de quelle page il vient, pour compter les installations.</p>
+    <p class="marks">Android TV, Google TV, Google Play et Google Cast sont des marques de Google LLC. Jellyfin est un projet indépendant, sans lien avec Néora.</p>
+  </div>
+  <nav aria-label="Pied de page">
+    <a href="../installer.html">Installer</a>
+    <a href="../prix.html">Prix</a>
+    <a href="../guides.html">Guides</a>
+    <a href="../aide.html">Aide</a>
+    <a href="../a-propos.html">Qui est derrière Néora</a>
+    <a href="../confidentialite.html">Confidentialité</a>
+    <a href="../accessibilite.html">Accessibilité</a>
+    <a href="../conditions-premium.html">Conditions de Premium</a>
+    <a href="../mentions-legales.html">Mentions légales</a>
+  </nav>
+</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Créer ses propres chaînes TV avec Tunarr et ses vidéos</title>
+<meta name="description" content="Tunarr, un outil libre, transforme vos films et vos vidéos de famille en chaînes avec leur guide TV. Voici comment les lire dans Néora Play.">
+<link rel="canonical" href="https://neoraplay.fr/guides/vos-videos-en-chaines.html">
+<meta name="theme-color" content="#111418">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Néora Play">
+<meta property="og:title" content="Créer ses propres chaînes TV avec Tunarr et ses vidéos">
+<meta property="og:description" content="Tunarr, un outil libre, transforme vos films et vos vidéos de famille en chaînes avec leur guide TV. Voici comment les lire dans Néora Play.">
+<meta property="og:url" content="https://neoraplay.fr/guides/vos-videos-en-chaines.html">
+<meta property="og:image" content="https://neoraplay.fr/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L’arche de Néora, ouverte sur l’image d’un film">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<link rel="preload" href="../assets/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/roboto.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.lang='fr';document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce),(max-height: 379px)').matches)document.documentElement.classList.add('anim')</script>
+
+</head>
+<body class="sub">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="nav" id="nav">
+  <a class="brand" href="../index.html" aria-label="Néora Play, accueil"><svg viewBox="90.5 111.5 325 325" aria-hidden="true" fill="none"><path class="arc" pathLength="1" d="M166 390V276a76 76 0 0 1 152 0v114" stroke="#EEEFE9" stroke-width="58" stroke-linecap="round"/><circle class="ring" cx="338" cy="160" r="50" stroke="#D6F465" stroke-opacity=".35" stroke-width="7"/><circle class="dot" cx="338" cy="160" r="31" fill="#D6F465"/></svg><b>NÉORA</b><small>PLAY</small></a>
+  <nav class="links" aria-label="Pages">
+    <a href="../installer.html">Installer</a>
+    <a href="../prix.html">Prix</a>
+    <a href="../guides.html" aria-current="true">Guides</a>
+    <a href="../aide.html">Aide</a>
+    <a class="btn glass" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dvos-videos-en-chaines">Voir sur Google Play</a>
+  </nav>
+  <button class="burger disc" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <div class="bar" id="bar" aria-hidden="true"><i></i><b></b></div>
+</header>
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menu">
+    <a href="../index.html">Accueil</a>
+    <a href="../installer.html">Installer</a>
+    <a href="../prix.html">Prix</a>
+    <a href="../guides.html" aria-current="true">Guides</a>
+    <a href="../aide.html">Aide</a>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dvos-videos-en-chaines">Voir sur Google Play</a>
+  </nav>
+</div>
+<main id="contenu">
+  <header class="page-head pic ecran" style="--tint:230 170 90"><div class="arche" aria-hidden="true"><div class="in"><img src="../assets/img/a-plateau.webp" width="720" height="940" alt="" decoding="async" fetchpriority="high"></div><svg class="trace" viewBox="0 0 720 940" preserveAspectRatio="none"><path pathLength="1" vector-effect="non-scaling-stroke" d="M1 922V360a359 359 0 0 1 718 0v562a18 18 0 0 1-18 18H19a18 18 0 0 1-18-18"/></svg><i class="pt"></i></div>
+    <h1 aria-label="Vos vidéos en chaînes"><span class="w"><i>Vos</i></span> <span class="w"><i>vidéos</i></span> <span class="w"><i>en</i></span> <span class="w"><i>chaînes</i></span></h1>
+    <p>
+      Un outil libre peut transformer vos propres vidéos en chaînes, avec leur
+      guide TV. Vous allumez, ça joue, comme à la télévision.
+    </p>
+  <div class="tv"><img src="../assets/img/tv-chaines.webp" srcset="../assets/img/tv-chaines-m.webp 960w, ../assets/img/tv-chaines.webp 1920w" sizes="(max-width: 900px) 92vw, 56vw" width="1920" height="1080" alt="La liste des chaînes de Néora Play, avec un aperçu" decoding="async" fetchpriority="high"></div></header>
+  <div class="article">
+    <nav class="toc" aria-label="Étapes">
+      <a href="#e1">Installer Tunarr</a>
+      <a href="#e2">Créer vos chaînes</a>
+      <a href="#e3">Copier les deux adresses</a>
+      <a href="#e4">Les ajouter à Néora</a>
+    </nav>
+    <div class="prose">
+      <section class="step rv" id="e1">
+        <div class="n" aria-hidden="true">1</div>
+        <div>
+          <h2>Installer Tunarr sur votre serveur</h2>
+          <p>
+            <a href="https://tunarr.com/">Tunarr</a> est un logiciel libre qui
+            crée des chaînes à partir de vos fichiers ou de votre serveur de
+            vidéos. Installez-le en suivant sa documentation, de préférence sur
+            la machine qui héberge déjà vos vidéos. Son interface s’ouvre ensuite
+            dans un navigateur, sur le port 8000.
+          </p>
+          <div class="box">
+            <strong>Un outil indépendant</strong>Tunarr n’a aucun lien avec
+            Néora. Pour l’installer ou le dépanner, reportez-vous à son équipe
+            et à sa documentation.
+          </div>
+        </div>
+      </section>
+      <section class="step rv" id="e2">
+        <div class="n" aria-hidden="true">2</div>
+        <div>
+          <h2>Créer vos chaînes</h2>
+          <p>
+            Dans Tunarr, connectez votre serveur, puis créez une chaîne et
+            choisissez les films ou les séries qu’elle diffuse. Par exemple, une
+            chaîne pour vos vidéos de vacances et une autre pour vos films.
+          </p>
+        </div>
+      </section>
+      <section class="step rv" id="e3">
+        <div class="n" aria-hidden="true">3</div>
+        <div>
+          <h2>Copier les deux adresses</h2>
+          <p>
+            Tunarr fournit une liste M3U et un guide XMLTV. Remplacez
+            <strong>ADRESSE</strong> par l’adresse de votre serveur sur le
+            réseau, par exemple 192.168.1.20.
+          </p>
+          <div class="line">
+            <code tabindex="0">http://ADRESSE:8000/api/channels.m3u</code
+            ><button
+              class="mini"
+              type="button"
+              data-copy="http://ADRESSE:8000/api/channels.m3u" aria-label="Copier l’adresse de la liste"
+            >
+              Copier
+            </button>
+          </div>
+          <div class="line">
+            <code tabindex="0">http://ADRESSE:8000/api/xmltv.xml</code
+            ><button
+              class="mini"
+              type="button"
+              data-copy="http://ADRESSE:8000/api/xmltv.xml" aria-label="Copier l’adresse du guide TV"
+            >
+              Copier
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="step rv" id="e4">
+        <div class="n" aria-hidden="true">4</div>
+        <div>
+          <h2>Les ajouter à Néora</h2>
+          <p>
+            Sur une TV neuve, choisissez <strong>Avec un lien</strong> dès le premier écran ; ensuite, ce choix est dans <strong>Mes abonnements</strong>. Écrivez la première adresse dans
+            « Lien de l’abonnement » et la seconde dans « Guide TV »
+            (facultatif), rangé sous <strong>Plus d’options</strong> selon la
+            version. Puis choisissez <strong>Vérifier et ajouter</strong>.
+          </p>
+          <figure class="shot detail"><img src="../assets/img/e-lien.webp" width="880" height="1137" alt="Le panneau « Avec un lien » de Néora : le lien de l’abonnement, puis « Plus d’options » pour le nom et le guide TV" loading="lazy" decoding="async"></figure>
+          <p>
+            Vos vidéos arrivent sous forme de chaînes qui se suivent, comme à la
+            télévision. Pour choisir un titre précis dans votre bibliothèque,
+            <a href="jellyfin-android-tv.html">reliez plutôt Jellyfin à Néora</a>.
+          </p>
+        </div>
+      </section>
+    </div>
+  </div>
+  <div class="sign">
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dvos-videos-en-chaines">Voir sur Google Play</a>
+    <p>Publié par <a href="../a-propos.html">Robin Fuchs, auteur de Néora Play</a>. Mis à jour le <time datetime="2026-12-28">28 décembre 2026</time>.</p>
+  </div>
+  <a class="next" href="chaines-diffusion-libre.html"><div><small>Guide suivant</small><b>Les chaînes diffusées librement</b></div><div class="arche" aria-hidden="true"><div class="in"><img src="../assets/img/a-route.webp" width="720" height="940" alt="" decoding="async" loading="lazy"></div><i class="pt"></i></div></a>
+</main>
+
+<footer>
+  <div class="foot-a">
+    <p>Néora ne fournit aucun contenu : ni chaîne, ni film, ni série.</p>
+    <p>Éditeur : Robin Fuchs EI, France. Ce site n’utilise ni cookie ni outil de mesure d’audience. Le lien vers Google Play dit à Google de quelle page il vient, pour compter les installations.</p>
+    <p class="marks">Android TV, Google TV, Google Play et Google Cast sont des marques de Google LLC. Jellyfin est un projet indépendant, sans lien avec Néora.</p>
+  </div>
+  <nav aria-label="Pied de page">
+    <a href="../installer.html">Installer</a>
+    <a href="../prix.html">Prix</a>
+    <a href="../guides.html">Guides</a>
+    <a href="../aide.html">Aide</a>
+    <a href="../a-propos.html">Qui est derrière Néora</a>
+    <a href="../confidentialite.html">Confidentialité</a>
+    <a href="../accessibilite.html">Accessibilité</a>
+    <a href="../conditions-premium.html">Conditions de Premium</a>
+    <a href="../mentions-legales.html">Mentions légales</a>
+  </nav>
+</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>
