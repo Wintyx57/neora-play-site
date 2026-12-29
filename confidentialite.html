@@ -53,7 +53,7 @@
 <main id="contenu">
   <header class="page-head">
     <h1 aria-label="Confidentialité"><span class="w"><i>Confidentialité</i></span></h1>
-    <p>En vigueur le 14 décembre 2026 · Éditeur et responsable du traitement&nbsp;: Robin Fuchs EI (nom commercial Renard Polaire, France), coordonnées dans les <a href="mentions-legales.html">mentions légales</a> · <a href="#en" lang="en">English version</a></p>
+    <p>En vigueur le 29 décembre 2026 · Éditeur et responsable du traitement&nbsp;: Robin Fuchs EI (nom commercial Renard Polaire, France), coordonnées dans les <a href="mentions-legales.html">mentions légales</a> · <a href="#en" lang="en">English version</a></p>
   </header>
   <div class="article">
     <nav class="toc long" aria-label="Sommaire">
@@ -175,8 +175,10 @@
           Ces serveurs voient l’adresse IP de l’appareil. Si une adresse
           commence par http://, la connexion, identifiants compris, n’est pas
           chiffrée. Un serveur Jellyfin reçoit aussi l’endroit où vous vous êtes
-          arrêté. Ce fournisseur est un tiers indépendant de Néora, avec sa
-          propre politique.
+          arrêté, le modèle de l’appareil et un numéro tiré au hasard, propre à
+          cette installation de Néora, qui lui permet de reconnaître l’appareil.
+          Ce fournisseur est un tiers indépendant de Néora, avec sa propre
+          politique.
         </li>
         <li>
           <strong>TMDB</strong> (facultatif, avec votre propre clé)&nbsp;: Néora
@@ -209,9 +211,10 @@
           que Google décrit comme anonymes. Quand vous choisissez une TV
           (Chromecast, TV connectée DLNA), Néora lui transmet l’adresse de la
           vidéo, qui peut contenir les identifiants de votre abonnement, pour
-          qu’elle la lise elle-même. De même, si vous choisissez de lire avec
-          une autre application (réglage «&nbsp;Lecteur externe&nbsp;»), Néora
-          lui transmet cette adresse&nbsp;; jamais depuis un profil enfant.
+          qu’elle la lise elle-même. Vers une TV connectée DLNA, cet envoi passe
+          en clair sur votre Wi-Fi. De même, si vous choisissez de lire avec une
+          autre application (réglage «&nbsp;Lecteur externe&nbsp;»), Néora lui
+          transmet cette adresse&nbsp;; jamais depuis un profil enfant.
         </li>
         <li>
           <strong>Votre réseau local</strong>&nbsp;: la télécommande sur
@@ -264,7 +267,9 @@
         </li>
         <li>
           Service au premier plan&nbsp;: finir un téléchargement ou un
-          enregistrement, ou garder le son d’une radio écran éteint.
+          enregistrement, ou garder le son d’une radio quand vous quittez Néora
+          ou éteignez l’écran (sur téléphone et tablette, aussi celui d’une
+          chaîne si vous le choisissez dans Réglages).
         </li>
         <li>
           Alarmes exactes et démarrage de l’appareil&nbsp;: lancer à l’heure un
@@ -366,7 +371,7 @@
       <div lang="en">
         <p class="date">
           Effective
-          14 December 2026
+          29 December 2026
           · Publisher and data controller: Robin Fuchs EI (trade name Renard
           Polaire, France), contact details in the
           <a href="mentions-legales.html">legal notice</a>. If the two versions
@@ -461,8 +466,10 @@
             or when you leave the app) and for scheduled recordings. These
             servers see the device’s IP address. An http:// address is not
             encrypted, login included. A Jellyfin server also learns where you
-            stopped. This provider is a third party, independent of Néora, with
-            its own policy.
+            stopped, the device’s model and a random number specific to this
+            installation of Néora, which lets it recognise the device. This
+            provider is a third party, independent of Néora, with its own
+            policy.
           </li>
           <li>
             <strong>TMDB</strong> (optional, with your own key): Néora sends
@@ -493,7 +500,8 @@
             Google technical logs that Google describes as anonymous. When you
             pick a TV (Chromecast, DLNA smart TV), Néora hands it the video’s
             address, which may contain your subscription’s login, so that it
-            plays it itself. Likewise, if you choose to play with another app
+            plays it itself. To a DLNA smart TV, this is sent unencrypted over
+            your Wi-Fi. Likewise, if you choose to play with another app
             (“External player” setting), Néora hands it that address; never from
             a child profile.
           </li>
@@ -541,8 +549,10 @@
             background playback.
           </li>
           <li>
-            Foreground service: finish a download or recording, or keep a radio
-            playing with the screen off.
+            Foreground service: finish a download or recording, or keep a
+            radio’s sound playing when you leave Néora or turn the screen off
+            (on phones and tablets, a channel’s sound too if you choose so in
+            Settings).
           </li>
           <li>
             Exact alarms and start at boot: reminders and scheduled recordings
