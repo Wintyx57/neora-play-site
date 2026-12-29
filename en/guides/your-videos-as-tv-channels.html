@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Make your own TV channels with Tunarr and your videos</title>
+<meta name="description" content="Tunarr, an open-source tool, turns your movies and home videos into channels with their own TV guide. Here is how to play them in Néora Play.">
+<link rel="canonical" href="https://neoraplay.fr/en/guides/your-videos-as-tv-channels.html">
+<link rel="alternate" hreflang="en" href="https://neoraplay.fr/en/guides/your-videos-as-tv-channels.html">
+<link rel="alternate" hreflang="fr" href="https://neoraplay.fr/guides/vos-videos-en-chaines.html">
+<link rel="alternate" hreflang="x-default" href="https://neoraplay.fr/en/guides/your-videos-as-tv-channels.html">
+<meta name="theme-color" content="#111418">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Néora Play">
+<meta property="og:title" content="Make your own TV channels with Tunarr and your videos">
+<meta property="og:description" content="Tunarr, an open-source tool, turns your movies and home videos into channels with their own TV guide. Here is how to play them in Néora Play.">
+<meta property="og:url" content="https://neoraplay.fr/en/guides/your-videos-as-tv-channels.html">
+<meta property="og:image" content="https://neoraplay.fr/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Néora arch, framing a picture from a movie">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/icon-180.png">
+<link rel="preload" href="../../assets/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/roboto.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css">
+<script>document.documentElement.lang='en';document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce),(max-height: 379px)').matches)document.documentElement.classList.add('anim')</script>
+
+</head>
+<body class="sub">
+<a class="skip" href="#contenu">Skip to content</a>
+<header class="nav" id="nav">
+  <a class="brand" href="../index.html" aria-label="Néora Play, home"><svg viewBox="90.5 111.5 325 325" aria-hidden="true" fill="none"><path class="arc" pathLength="1" d="M166 390V276a76 76 0 0 1 152 0v114" stroke="#EEEFE9" stroke-width="58" stroke-linecap="round"/><circle class="ring" cx="338" cy="160" r="50" stroke="#D6F465" stroke-opacity=".35" stroke-width="7"/><circle class="dot" cx="338" cy="160" r="31" fill="#D6F465"/></svg><b>NÉORA</b><small>PLAY</small></a>
+  <nav class="links" aria-label="Pages">
+    <a href="../install.html">Install</a>
+    <a href="../pricing.html">Pricing</a>
+    <a href="../guides.html" aria-current="true">Guides</a>
+    <a href="../help.html">Help</a>
+    <a class="lang" href="../../guides/vos-videos-en-chaines.html" hreflang="fr" lang="fr"><span aria-hidden="true">FR</span><span class="vh">Français</span></a>
+    <a class="btn glass" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Den-your-videos-as-tv-channels">Get it on Google Play</a>
+  </nav>
+  <button class="burger disc" id="burger" type="button" aria-label="Open the menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <div class="bar" id="bar" aria-hidden="true"><i></i><b></b></div>
+</header>
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menu">
+    <a href="../index.html">Home</a>
+    <a href="../install.html">Install</a>
+    <a href="../pricing.html">Pricing</a>
+    <a href="../guides.html" aria-current="true">Guides</a>
+    <a href="../help.html">Help</a>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Den-your-videos-as-tv-channels">Get it on Google Play</a>
+    <a class="lang" href="../../guides/vos-videos-en-chaines.html" hreflang="fr" lang="fr">Français</a>
+  </nav>
+</div>
+<main id="contenu">
+  <header class="page-head pic ecran" style="--tint:230 170 90"><div class="arche" aria-hidden="true"><div class="in"><img src="../../assets/img/a-plateau.webp" width="720" height="940" alt="" decoding="async" fetchpriority="high"></div><svg class="trace" viewBox="0 0 720 940" preserveAspectRatio="none"><path pathLength="1" vector-effect="non-scaling-stroke" d="M1 922V360a359 359 0 0 1 718 0v562a18 18 0 0 1-18 18H19a18 18 0 0 1-18-18"/></svg><i class="pt"></i></div>
+    <h1 aria-label="Your videos as TV channels"><span class="w"><i>Your</i></span> <span class="w"><i>videos</i></span> <span class="w"><i>as</i></span> <span class="w"><i>TV</i></span> <span class="w"><i>channels</i></span></h1>
+    <p>An open-source tool can turn your own videos into channels, with their own TV guide. Open a channel and something is already playing, like regular TV.</p>
+  <div class="tv"><img src="../../assets/img/tv-chaines-en.webp" srcset="../../assets/img/tv-chaines-en-m.webp 960w, ../../assets/img/tv-chaines-en.webp 1920w" sizes="(max-width: 900px) 92vw, 56vw" width="1920" height="1080" alt="The channel list in Néora Play, with a preview" decoding="async" fetchpriority="high"></div></header>
+  <div class="article">
+    <nav class="toc" aria-label="Steps">
+      <a href="#e1">Install Tunarr</a>
+      <a href="#e2">Create your channels</a>
+      <a href="#e3">Copy both addresses</a>
+      <a href="#e4">Add them to Néora</a>
+    </nav>
+    <div class="prose">
+      <section class="step rv" id="e1">
+        <div class="n" aria-hidden="true">1</div>
+        <div>
+          <h2>Install Tunarr on your server</h2>
+          <p><a href="https://tunarr.com/">Tunarr</a> is open-source software that builds channels from your files or your
+          media server. Install it by following its documentation, preferably on the machine that already holds your videos.
+          Its interface then opens in a browser, on port 8000.</p>
+          <div class="box">
+            <strong>An independent tool</strong>Tunarr is not affiliated with Néora. For help installing or fixing it, see its documentation or ask its team.
+          </div>
+        </div>
+      </section>
+      <section class="step rv" id="e2">
+        <div class="n" aria-hidden="true">2</div>
+        <div>
+          <h2>Create your channels</h2>
+          <p>In Tunarr, connect your server, then create a channel and choose the movies or series it airs. For example, one
+          channel for your vacation videos and another for your movies.</p>
+        </div>
+      </section>
+      <section class="step rv" id="e3">
+        <div class="n" aria-hidden="true">3</div>
+        <div>
+          <h2>Copy both addresses</h2>
+          <p>Tunarr gives you an M3U playlist and an XMLTV guide. Replace <strong>ADDRESS</strong> with your server’s address
+          on the network, for example 192.168.1.20.</p>
+          <div class="line"><code tabindex="0">http://ADDRESS:8000/api/channels.m3u</code><button class="mini" type="button" data-copy="http://ADDRESS:8000/api/channels.m3u" aria-label="Copy the playlist address">Copy</button></div>
+          <div class="line"><code tabindex="0">http://ADDRESS:8000/api/xmltv.xml</code><button class="mini" type="button" data-copy="http://ADDRESS:8000/api/xmltv.xml" aria-label="Copy the TV guide address">Copy</button></div>
+        </div>
+      </section>
+      <section class="step rv" id="e4">
+        <div class="n" aria-hidden="true">4</div>
+        <div>
+          <h2>Add them to Néora</h2>
+          <p>On a new TV, choose <strong>With a link</strong> on the first screen. After that, you’ll find it in <strong>My subscriptions</strong>. Type the first address in <strong>Subscription link</strong> and the second in <strong>TV guide (optional)</strong>, found under <strong>More options</strong> in some versions. Then choose <strong>Check and add</strong>.</p>
+          <figure class="shot detail"><img src="../../assets/img/e-lien-en.webp" width="880" height="1137" alt="The “With a link” panel in Néora: the subscription link, then “More options” for the name and the TV guide" loading="lazy" decoding="async"></figure>
+          <p>Your videos show up as channels, with one video playing after another, like regular TV. To pick a specific title from
+          your library, <a href="../guides/jellyfin-android-tv.html">connect Jellyfin to Néora instead</a>.</p>
+        </div>
+      </section>
+    </div>
+  </div>
+  <div class="sign">
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Den-your-videos-as-tv-channels">Get it on Google Play</a>
+    <p>Published by <a href="../about.html">Robin Fuchs, creator of Néora Play</a>. Updated <time datetime="2026-12-29">December 29, 2026</time>.</p>
+  </div>
+  <a class="next" href="../guides/official-live-streams.html"><div><small>Next guide</small><b>Official live streams</b></div><div class="arche" aria-hidden="true"><div class="in"><img src="../../assets/img/a-route.webp" width="720" height="940" alt="" decoding="async" loading="lazy"></div><i class="pt"></i></div></a>
+</main>
+
+<footer>
+  <div class="foot-a">
+    <p>Néora provides no content: no channels, no movies, no series.</p>
+    <p>Publisher: Robin Fuchs EI, France. This site uses no cookies and no analytics. The link to Google Play tells Google which page it came from, to count installs.</p>
+    <p class="marks">Android TV, Google TV, Google Play and Google Cast are trademarks of Google LLC. Jellyfin is an independent project, not affiliated with Néora.</p>
+  </div>
+  <nav aria-label="Footer">
+    <a href="../install.html">Install</a>
+    <a href="../pricing.html">Pricing</a>
+    <a href="../guides.html">Guides</a>
+    <a href="../help.html">Help</a>
+    <a href="../about.html">Who is behind Néora</a>
+    <a href="../privacy.html">Privacy</a>
+    <a href="../accessibility.html">Accessibility</a>
+    <a href="../premium-terms.html">Premium terms</a>
+    <a href="../legal-notice.html">Legal notice</a>
+    <a class="lang" href="../../guides/vos-videos-en-chaines.html" hreflang="fr" lang="fr">Français</a>
+  </nav>
+</footer>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

@@ -1,12 +1,14 @@
 // Les scènes de l'accueil. Le défilement reste natif : seuls les mouvements le suivent, avec un léger amorti.
 (function () {
   var root = document.documentElement;
+  var en = document.documentElement.lang === "en", L = function (fr, eng) { return en ? eng : fr; }; // la page dit sa langue
+  var here = document.currentScript.src; // les images et l'arche sont rangées à côté de ce fichier
   var $ = function (id) { return document.getElementById(id); };
   var all = function (s, el) { return [].slice.call((el || document).querySelectorAll(s)); };
   all(".w").forEach(function (w, i) { w.style.setProperty("--i", i); });
 
   // Au téléphone, les programmes d'une heure se font glisser : ils se parcourent alors aussi au clavier.
-  function reach() { all(".cells").forEach(function (c) { if (getComputedStyle(c).overflowX === "auto") { c.tabIndex = 0; c.setAttribute("aria-label", "Programmes de " + c.previousElementSibling.querySelector("b").textContent); } else c.removeAttribute("tabindex"); }); }
+  function reach() { all(".cells").forEach(function (c) { if (getComputedStyle(c).overflowX === "auto") { c.tabIndex = 0; c.setAttribute("aria-label", L("Programmes de ", "Programs at ") + c.previousElementSibling.querySelector("b").textContent); } else c.removeAttribute("tabindex"); }); }
   reach(); addEventListener("resize", reach);
 
   if (!root.classList.contains("anim")) return;
@@ -85,7 +87,7 @@
   }
   function film(open) { // l'image a tout l'écran, comme sur la page d'un film
     railpin.classList.toggle("open", open);
-    ok.setAttribute("aria-label", open ? "Revenir à la rangée" : "Ouvrir le film");
+    ok.setAttribute("aria-label", open ? L("Revenir à la rangée", "Back to the row") : L("Ouvrir le film", "Open the movie"));
   }
   function press() { film(!railpin.classList.contains("open")); }
   function ends() { prev.setAttribute("aria-disabled", on === 0); next.setAttribute("aria-disabled", on === N - 1); }
@@ -235,7 +237,7 @@
     b.addEventListener("click", function () {
       stopped = !stopped;
       all("video").forEach(function (v) { if (stopped) v.pause(); else if (v.parentNode.dataset.want === "true") v.play().then(function () { v.parentNode.classList.add("on"); }, function () {}); });
-      all(".pause").forEach(function (o) { o.classList.toggle("off", stopped); o.setAttribute("aria-label", stopped ? "Relancer la vidéo" : "Mettre la vidéo en pause"); });
+      all(".pause").forEach(function (o) { o.classList.toggle("off", stopped); o.setAttribute("aria-label", stopped ? L("Relancer la vidéo", "Play the video") : L("Mettre la vidéo en pause", "Pause the video")); });
     });
   });
 
@@ -328,7 +330,7 @@
   (function () {
     var c = document.createElement("canvas"), n = navigator;
     if (!c.getContext("webgl2") || (n.connection && n.connection.saveData) || (n.deviceMemory && n.deviceMemory < 3)) return plain();
-    var base = function (f) { return new URL("assets/" + f, document.baseURI).href; };
+    var base = function (f) { return new URL(f, here).href; };
     Promise.all([import(base("three.module.min.js")), import(base("arche.js"))]).then(function (m) {
       var canvas = $("gl");
       var made = m[1].createArche(m[0], canvas, [

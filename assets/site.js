@@ -1,6 +1,7 @@
 // Commun à toutes les pages : menu, apparition, progression de lecture, boutons Copier, recherche de l'aide.
 (function () {
   var root = document.documentElement;
+  var en = document.documentElement.lang === "en", L = function (fr, eng) { return en ? eng : fr; }; // la page dit sa langue
   var isHome = document.body.classList.contains("home");
   var anim = root.classList.contains("anim");
   var $ = function (id) {
@@ -14,7 +15,7 @@
     burger.setAttribute("aria-expanded", open);
     burger.setAttribute(
       "aria-label",
-      open ? "Fermer le menu" : "Ouvrir le menu",
+      open ? L("Fermer le menu", "Close the menu") : L("Ouvrir le menu", "Open the menu"),
     );
     root.classList.toggle("menu-open", open);
     document.querySelectorAll("main, footer").forEach(function (el) {
@@ -71,12 +72,12 @@
       // Le navigateur refuse : l'adresse est sélectionnée, prête à copier.
       var code = b.parentNode.querySelector("code");
       if (code) getSelection().selectAllChildren(code);
-      say("Sélectionné", false);
+      say(L("Sélectionné", "Selected"), false);
     }
     b.addEventListener("click", function () {
       if (!navigator.clipboard) return byHand();
       navigator.clipboard.writeText(b.getAttribute("data-copy")).then(function () {
-        say("Copié", true);
+        say(L("Copié", "Copied"), true);
       }, byHand);
     });
   });
@@ -88,14 +89,16 @@
       groups = [].slice.call(document.querySelectorAll(".faq section")),
       count = $("count"),
       fold = function (s) {
-        return s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+        return s.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/’/g, "'").toLowerCase();
       };
     q.addEventListener("input", function () {
       var term = fold(q.value.trim()),
         found = 0,
         only = null;
       items.forEach(function (d) {
-        var hit = !term || fold(d.textContent).indexOf(term) >= 0;
+        // data-mots : ce que l'on tape et que la réponse n'écrit pas (« EPG », « buffering »…). Plusieurs mots : tous présents, dans n'importe quel ordre.
+        var text = fold(d.textContent + " " + (d.dataset.mots || ""));
+        var hit = term.split(/\s+/).every(function (w) { return text.indexOf(w) >= 0; });
         d.hidden = !hit;
         if (hit) found++, (only = d);
         if (d.dataset.auto) { d.open = false; delete d.dataset.auto; }
@@ -109,7 +112,7 @@
         root.classList.add("cherche-on");
         scrollTo({ top: q.getBoundingClientRect().top + scrollY - $("nav").offsetHeight - 24, behavior: anim ? "smooth" : "auto" });
       } else if (!term) root.classList.remove("cherche-on");
-      count.textContent = !term ? "" : found > 1 ? found + " réponses" : found ? "1 réponse" : "Aucune réponse trouvée. Essayez un autre mot, ou écrivez-moi en bas de page.";
+      count.textContent = !term ? "" : found > 1 ? found + L(" réponses", " answers") : found ? L("1 réponse", "1 answer") : L("Aucune réponse trouvée. Essayez un autre mot, ou écrivez-moi en bas de page.", "No answer found. Try another word, or write to me: my address is at the bottom of the page.");
     });
   }
 

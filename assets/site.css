@@ -211,9 +211,14 @@ h2 { font-size: clamp(42px, 6.4vw, 104px); line-height: 1.12; }
 .menu.open a:nth-child(4) { transition-delay: 120ms; }
 .menu.open a:nth-child(5) { transition-delay: 160ms; }
 .menu-open body { overflow: hidden; }
+/* L'autre langue : une page jumelle, jamais une rubrique. Sans point citron. */
+.links a.lang { padding-inline: 12px; margin-right: -8px; letter-spacing: 0.4px; }
+.links a.lang::after, .menu a.lang::after { content: none; }
+.menu a.lang { margin-top: 14px; padding: 12px 0; font: 500 18px / 24px var(--body); letter-spacing: 0; color: var(--sec); }
 @media (max-height: 520px) and (orientation: landscape) {
   .menu nav { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; }
   .menu a:not(.btn) { justify-self: start; font-size: 44px; }
+  .menu a.lang { margin-top: 0; font-size: 18px; }
   .menu .btn { align-self: center; justify-self: start; margin-top: 0; }
 }
 @media (min-width: 901px) { .nav::before { bottom: -12px; -webkit-mask-image: linear-gradient(180deg, #000 72%, transparent); mask-image: linear-gradient(180deg, #000 72%, transparent); } }

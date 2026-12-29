@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>TV guide empty or an hour off? Fix XMLTV and EPG issues</title>
+<meta name="description" content="Programs an hour early, the wrong channel or an empty guide: where the problem comes from, how to read an XMLTV file and what to change.">
+<link rel="canonical" href="https://neoraplay.fr/en/guides/tv-guide-empty-or-wrong-time.html">
+<link rel="alternate" hreflang="en" href="https://neoraplay.fr/en/guides/tv-guide-empty-or-wrong-time.html">
+<link rel="alternate" hreflang="fr" href="https://neoraplay.fr/guides/guide-tv-vide-ou-decale.html">
+<link rel="alternate" hreflang="x-default" href="https://neoraplay.fr/en/guides/tv-guide-empty-or-wrong-time.html">
+<meta name="theme-color" content="#111418">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Néora Play">
+<meta property="og:title" content="TV guide empty or an hour off? Fix XMLTV and EPG issues">
+<meta property="og:description" content="Programs an hour early, the wrong channel or an empty guide: where the problem comes from, how to read an XMLTV file and what to change.">
+<meta property="og:url" content="https://neoraplay.fr/en/guides/tv-guide-empty-or-wrong-time.html">
+<meta property="og:image" content="https://neoraplay.fr/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Néora arch, framing a picture from a movie">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/icon-180.png">
+<link rel="preload" href="../../assets/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/roboto.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css">
+<script>document.documentElement.lang='en';document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce),(max-height: 379px)').matches)document.documentElement.classList.add('anim')</script>
+
+</head>
+<body class="sub">
+<a class="skip" href="#contenu">Skip to content</a>
+<header class="nav" id="nav">
+  <a class="brand" href="../index.html" aria-label="Néora Play, home"><svg viewBox="90.5 111.5 325 325" aria-hidden="true" fill="none"><path class="arc" pathLength="1" d="M166 390V276a76 76 0 0 1 152 0v114" stroke="#EEEFE9" stroke-width="58" stroke-linecap="round"/><circle class="ring" cx="338" cy="160" r="50" stroke="#D6F465" stroke-opacity=".35" stroke-width="7"/><circle class="dot" cx="338" cy="160" r="31" fill="#D6F465"/></svg><b>NÉORA</b><small>PLAY</small></a>
+  <nav class="links" aria-label="Pages">
+    <a href="../install.html">Install</a>
+    <a href="../pricing.html">Pricing</a>
+    <a href="../guides.html" aria-current="true">Guides</a>
+    <a href="../help.html">Help</a>
+    <a class="lang" href="../../guides/guide-tv-vide-ou-decale.html" hreflang="fr" lang="fr"><span aria-hidden="true">FR</span><span class="vh">Français</span></a>
+    <a class="btn glass" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Den-tv-guide-empty-or-wrong-time">Get it on Google Play</a>
+  </nav>
+  <button class="burger disc" id="burger" type="button" aria-label="Open the menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <div class="bar" id="bar" aria-hidden="true"><i></i><b></b></div>
+</header>
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menu">
+    <a href="../index.html">Home</a>
+    <a href="../install.html">Install</a>
+    <a href="../pricing.html">Pricing</a>
+    <a href="../guides.html" aria-current="true">Guides</a>
+    <a href="../help.html">Help</a>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Den-tv-guide-empty-or-wrong-time">Get it on Google Play</a>
+    <a class="lang" href="../../guides/guide-tv-vide-ou-decale.html" hreflang="fr" lang="fr">Français</a>
+  </nav>
+</div>
+<main id="contenu">
+  <header class="page-head pic ecran" style="--tint:110 150 170"><div class="arche" aria-hidden="true"><div class="in"><img src="../../assets/img/a-orage.webp" width="720" height="940" alt="" decoding="async" fetchpriority="high"></div><svg class="trace" viewBox="0 0 720 940" preserveAspectRatio="none"><path pathLength="1" vector-effect="non-scaling-stroke" d="M1 922V360a359 359 0 0 1 718 0v562a18 18 0 0 1-18 18H19a18 18 0 0 1-18-18"/></svg><i class="pt"></i></div>
+    <h1 aria-label="TV guide empty or at the wrong time"><span class="w"><i>TV</i></span> <span class="w"><i>guide</i></span> <span class="w"><i>empty</i></span> <span class="w"><i>or</i></span> <span class="w"><i>at</i></span> <span class="w"><i>the</i></span> <span class="w"><i>wrong</i></span> <span class="w"><i>time</i></span></h1>
+    <p>The guide lists the movie an hour early, shows another channel’s programs, or shows nothing at all. Those are three
+    different problems, with three different fixes. Start by finding out which one is yours.</p>
+  <div class="tv"><img src="../../assets/img/tv-programmes-en.webp" srcset="../../assets/img/tv-programmes-en-m.webp 960w, ../../assets/img/tv-programmes-en.webp 1920w" sizes="(max-width: 900px) 92vw, 56vw" width="1920" height="1080" alt="The Néora Play TV guide: one row per channel, and the current time" decoding="async" fetchpriority="high"></div></header>
+  <div class="article">
+    <nav class="toc" aria-label="Contents">
+      <a href="#s1">Where do the listings come from?</a>
+      <a href="#s2">Early or late</a>
+      <a href="#s3">Wrong programs</a>
+      <a href="#s4">Empty guide</a>
+      <a href="#s5">More than one guide</a>
+      <a href="#s6">Where to find a guide</a>
+      <a href="#s7">Still stuck?</a>
+      <a href="#s8">Common questions</a>
+    </nav>
+    <div class="prose">
+      <section class="step rv" id="s1">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Where do the listings come from?</h2>
+          <p>Channels and programs arrive by two separate routes. The M3U playlist gives the channels. A second file, in the
+          XMLTV format, gives the programs. This is the EPG (electronic program guide). Here is what one program looks
+          like in that file:</p>
+          <pre tabindex="0"><code>&lt;programme channel="local.tv"
+  start="20270104210000 -0500"
+  stop="20270104223000 -0500"&gt;
+  &lt;title&gt;The Big Debate&lt;/title&gt;
+&lt;/programme&gt;</code></pre>
+          <p>This example is made up. Two details explain almost everything else.</p>
+          <ul>
+            <li><code>channel</code> is the channel’s ID. It should match the <code>tvg-id</code> written in the M3U
+            playlist. If it doesn’t, Néora compares the names, but it doesn’t guess: when in doubt, the channel gets no
+            listings.</li>
+            <li><code>start</code> gives the year, month, day and time, then the offset from universal time. In New York it
+            is <code>-0500</code> in winter and <code>-0400</code> in summer; in London, <code>+0000</code> and
+            <code>+0100</code>.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="step rv" id="s2">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>The guide runs early or late</h2>
+          <p>The offset from universal time is wrong or missing. This often happens when daylight saving time starts or ends, or when the guide was put together badly.</p>
+          <ul>
+            <li>First check the time on the TV itself, in its settings. It should be set automatically.</li>
+            <li>In Néora, open <strong>My subscriptions</strong>, your subscription, <strong>Advanced settings</strong>, then
+            <strong>Guide time shift</strong>.</li>
+            <li>Try one hour in one direction. Look at a channel where you know what is on. If it got worse, try the other
+            direction.</li>
+          </ul>
+          <p>The setting goes from three hours earlier to three hours later, in half-hour steps, and applies to the whole
+          subscription. If only one channel is off, leave it alone: you would throw off all the others. Go to the next
+          point.</p>
+          <figure class="shot detail"><img src="../../assets/img/e-decalage-en.webp" width="880" height="1137" alt="The “Guide time shift” setting in Néora, from three hours earlier to three hours later" loading="lazy" decoding="async"></figure>
+        </div>
+      </section>
+      <section class="step rv" id="s3">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>A channel shows another channel’s programs</h2>
+          <p>Its ID is wrong in the playlist or in the guide. You can link it to the right listings yourself.</p>
+          <ul>
+            <li>Open <strong>Channel options</strong>, then <strong>Guide listing</strong>.</li>
+            <li>Type the name of the channel, then pick the right one from the list. Néora shows what it is airing now, so
+            you can check.</li>
+          </ul>
+          <p>Do the same when a channel has no listings while its neighbors do.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s4">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>The guide is completely empty</h2>
+          <p>Look in this order.</p>
+          <ul>
+            <li><strong>Your provider didn’t give you a guide.</strong> Some playlists come without one. Ask your provider for an XMLTV address, then add it: <strong>My subscriptions</strong>, your subscription, <strong>Edit</strong>. When a provider sends the
+            listings channel by channel, Néora shows them anyway.</li>
+            <li><strong>The address no longer answers.</strong> Open it on a computer. You should see text that starts with
+            <code>&lt;?xml</code>, or get a compressed file that ends in <code>.gz</code>. An error page means the
+            address is dead. Néora doesn’t read <code>.xz</code> files.</li>
+            <li><strong>The file is out of date.</strong> Look at the dates in <code>start</code>. If they are all in the
+            past, nobody updates it anymore.</li>
+            <li><strong>The IDs don’t match.</strong> Compare a <code>tvg-id</code> in your playlist with a
+            <code>channel</code> in the guide. A single different letter can be enough.</li>
+          </ul>
+          <p>Néora reloads the guide on its own, at night or when you leave the app. To avoid waiting after a fix: <strong>My
+          subscriptions</strong>, your subscription, <strong>Refresh catalog</strong>.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s5">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Use more than one guide</h2>
+          <p>Does one guide cover the national channels and another the local ones? Néora accepts more than one XMLTV guide for a single subscription, with nothing to buy. Type their addresses in the same field, separated by a space. You can
+          then choose the right listings, channel by channel.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s6">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Where do I find an XMLTV guide?</h2>
+          <p>Ask your provider first. They know the IDs of their channels, so their guide is the most likely to match.</p>
+          <p>Some websites publish guides too, sometimes run by volunteers. Look at who publishes them, whether the dates are
+          current and what their terms allow. Néora provides no guide and recommends none.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s7">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Still stuck?</h2>
+          <p>For a subscription added with a login or a link, open <strong>My subscriptions</strong>, your subscription, then
+          <strong>Check subscription</strong>. Néora checks the connection, the provider and the account, and tells you
+          whether a guide is loaded. On a phone, <strong>Share the result</strong> prepares a summary with no address and no
+          login details, ready to send to your provider.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s8">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Common questions</h2>
+          <h3>What is the difference between M3U and XMLTV?</h3>
+          <p>The M3U playlist says where the channels are. The XMLTV guide says what they air and when. Channels play without a guide, but it’s less convenient.</p>
+          <h3>Why does the guide stop after a few days?</h3>
+          <p>Néora keeps three days of upcoming programs at most, to stay light on a small box. The rest comes with the next
+          update.</p>
+          <h3>Do I have to adjust the guide every time daylight saving time starts or ends?</h3>
+          <p>Not if the offset written in the guide is right. If it’s wrong, change the time shift that day and tell your provider.</p>
+        </div>
+      </section>
+    </div>
+  </div>
+  <div class="sign">
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Den-tv-guide-empty-or-wrong-time">Get it on Google Play</a>
+    <p>Published by <a href="../about.html">Robin Fuchs, creator of Néora Play</a>. Updated <time datetime="2026-12-29">December 29, 2026</time>.</p>
+  </div>
+  <a class="next" href="../guides/jellyfin-android-tv.html"><div><small>Next guide</small><b>Jellyfin on Android TV</b></div><div class="arche" aria-hidden="true"><div class="in"><img src="../../assets/img/a-chateau.webp" width="720" height="940" alt="" decoding="async" loading="lazy"></div><i class="pt"></i></div></a>
+</main>
+
+<footer>
+  <div class="foot-a">
+    <p>Néora provides no content: no channels, no movies, no series.</p>
+    <p>Publisher: Robin Fuchs EI, France. This site uses no cookies and no analytics. The link to Google Play tells Google which page it came from, to count installs.</p>
+    <p class="marks">Android TV, Google TV, Google Play and Google Cast are trademarks of Google LLC. Jellyfin is an independent project, not affiliated with Néora.</p>
+  </div>
+  <nav aria-label="Footer">
+    <a href="../install.html">Install</a>
+    <a href="../pricing.html">Pricing</a>
+    <a href="../guides.html">Guides</a>
+    <a href="../help.html">Help</a>
+    <a href="../about.html">Who is behind Néora</a>
+    <a href="../privacy.html">Privacy</a>
+    <a href="../accessibility.html">Accessibility</a>
+    <a href="../premium-terms.html">Premium terms</a>
+    <a href="../legal-notice.html">Legal notice</a>
+    <a class="lang" href="../../guides/guide-tv-vide-ou-decale.html" hreflang="fr" lang="fr">Français</a>
+  </nav>
+</footer>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

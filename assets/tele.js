@@ -2,28 +2,30 @@
 (function () {
   var $ = function (id) { return document.getElementById(id); }, tv = $("devtv"), tel = $("devph"), devs = $("devs");
   if (!tv || !tel) return;
+  var en = document.documentElement.lang === "en", L = function (fr, eng) { return en ? eng : fr; }; // la page dit sa langue
   var root = document.documentElement, anim = root.classList.contains("anim");
   var small = Math.max(screen.width, screen.height) < 1000;
+  var here = document.currentScript.src; // les images sont rangées à côté de ce fichier
   // image, chaîne, programme, début, fin, suivant, lettres, couleur du logo, lumière de l'image
   var C = [
-    ["debat", "Méridien Info", "Le Débat", "20:30", "22:00", "Édition de la nuit", "MI", "#3fc653", "58 108 214"],
-    ["entretien", "Monde Direct", "Le Grand Entretien", "20:30", "21:30", "Édition spéciale", "MD", "#dcd94c", "126 156 212"],
-    ["journal", "Région Info", "Le Journal", "20:30", "21:00", "Routes de France", "RI", "#96dd4e", "150 134 190"],
-    ["tennis", "Virage Sport", "Tennis\u00a0: Open d’Automne", "19:00", "22:00", "Judo\u00a0: Open d’Hiver", "VS", "#41d3cf", "214 112 62"],
-    ["finale", "Grand Stade", "Football\u00a0: la Grande Finale", "20:00", "22:00", "Le Club du Dimanche", "GS", "#4ba2e2", "92 156 110"],
-    ["moto", "Moto Max", "Moto\u00a0: Grand Prix des Lacs", "20:30", "22:00", "Auto\u00a0: les 6 Heures du Lac", "MM", "#7f7cf0", "226 128 104"],
-    ["vaisseau", "Grand Écran", "Grand classique", "20:00", "22:10", "Garde de nuit", "GÉ", "#b07cf0", "54 132 214"],
-    ["noir", "Minuit Ciné", "Film noir", "20:30", "22:15", "Thriller", "MC", "#e774dc", "206 92 78"],
-    ["elephants", "Méridien Nature", "La marche des géants", "20:00", "21:15", "Cités de pierre", "MN", "#f0a24a", "240 134 48"],
-    ["inventeurs", "Kids Tempo", "Les Petits Inventeurs", "20:30", "21:00", "L’heure du conte", "KT", "#ef6a4c", "226 172 104"],
-    ["contes", "Dessins Animés", "Contes animés", "20:20", "21:05", "Les Petits Inventeurs", "DA", "#efb04a", "226 146 104"],
-    ["concert", "Grande Scène", "Le grand concert", "20:00", "22:00", "Danse sous les étoiles", "SC", "#ee5f97", "160 96 220"],
+    ["debat", L("Méridien Info", "Longitude News"), L("Le Débat", "The Debate"), "20:30", "22:00", L("Édition de la nuit", "Late Edition"), L("MI", "LN"), "#3fc653", "58 108 214"],
+    ["entretien", L("Monde Direct", "World Live"), L("Le Grand Entretien", "The Big Interview"), "20:30", "21:30", L("Édition spéciale", "Special Edition"), L("MD", "WL"), "#dcd94c", "126 156 212"],
+    ["journal", L("Région Info", "Regional News"), L("Le Journal", "The News"), "20:30", "21:00", L("Routes de France", "Roads of France"), L("RI", "RN"), "#96dd4e", "150 134 190"],
+    ["tennis", L("Virage Sport", "Corner Sports"), L("Tennis\u00a0: Open d’Automne", "Tennis: Autumn Open"), "19:00", "22:00", L("Judo\u00a0: Open d’Hiver", "Judo: Winter Open"), L("VS", "CS"), "#41d3cf", "214 112 62"],
+    ["finale", L("Grand Stade", "Grand Stadium"), L("Football\u00a0: la Grande Finale", "Soccer: The Grand Final"), "20:00", "22:00", L("Le Club du Dimanche", "Sunday Club"), "GS", "#4ba2e2", "92 156 110"],
+    ["moto", "Moto Max", L("Moto\u00a0: Grand Prix des Lacs", "Moto: Lakes Grand Prix"), "20:30", "22:00", L("Auto\u00a0: les 6 Heures du Lac", "Racing: 6 Hours of the Lake"), "MM", "#7f7cf0", "226 128 104"],
+    ["vaisseau", L("Grand Écran", "Big Screen"), L("Grand classique", "Great Classic"), "20:00", "22:10", L("Garde de nuit", "The Night Ward"), L("GÉ", "BS"), "#b07cf0", "54 132 214"],
+    ["noir", L("Minuit Ciné", "Midnight Cinema"), "Film noir", "20:30", "22:15", "Thriller", "MC", "#e774dc", "206 92 78"],
+    ["elephants", L("Méridien Nature", "Longitude Nature"), L("La marche des géants", "March of the Giants"), "20:00", "21:15", L("Cités de pierre", "Cities of Stone"), L("MN", "NA"), "#f0a24a", "240 134 48"],
+    ["inventeurs", "Kids Tempo", L("Les Petits Inventeurs", "The Little Inventors"), "20:30", "21:00", L("L’heure du conte", "Story Time"), "KT", "#ef6a4c", "226 172 104"],
+    ["contes", L("Dessins Animés", "Cartoon Time"), L("Contes animés", "Animated Tales"), "20:20", "21:05", L("Les Petits Inventeurs", "The Little Inventors"), L("DA", "CT"), "#efb04a", "226 146 104"],
+    ["concert", L("Grande Scène", "Main Stage"), L("Le grand concert", "The Big Concert"), "20:00", "22:00", L("Danse sous les étoiles", "Starlight Ballroom"), L("SC", "MS"), "#ee5f97", "160 96 220"],
   ];
   var min = function (h) { return +h.slice(0, 2) * 60 + +h.slice(3); }, NOW = min("20:47");
   var left = function (c) { return min(c[4]) - NOW; };
-  var stays = function (c) { var m = left(c); return "reste " + (m < 60 ? m + " min" : "1 h " + ("0" + (m - 60)).slice(-2)); };
+  var stays = function (c) { var m = left(c); var h = m < 60 ? m + " min" : L("1 h ", "1h ") + ("0" + (m - 60)).slice(-2) + L("", "m"); return L("reste " + h, h + " left"); };
   var done = function (c) { return Math.round((100 * (NOW - min(c[3]))) / (min(c[4]) - min(c[3]))) + "%"; };
-  var pic = function (i) { return "assets/img/" + C[i][0] + (small ? "-m" : "") + ".webp"; };
+  var pic = function (i) { return new URL("img/" + C[i][0] + (small ? "-m" : "") + ".webp", here).href; };
   var svg = function (d, fill) { return '<svg viewBox="0 0 24 24" aria-hidden="true" ' + (fill ? 'fill="currentColor"' : 'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"') + ">" + d + "</svg>"; };
   var I = {
     back: svg('<path d="m15 5-7 7 7 7"/>'), star: svg('<path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/>'),
@@ -42,8 +44,8 @@
   var said = function (c, bar) { return '<div class="dit"><strong>' + c[2] + "</strong><span>" + c[1] + "  ·  " + stays(c) + "</span>" + (bar ? '<i class="fil" style="--l:' + done(c) + '"></i>' : "") + "</div>"; };
   ec.innerHTML =
     '<div class="voile"></div><div class="ban"><div class="qui"><div class="case"><i class="logo"></i></div><div><div class="nom"></div><b class="titre"></b><div class="temps"></div></div></div><i class="fil"></i><div class="suite2"></div><div class="mode"></div></div>' +
-    '<div class="liste-tv"><b>TOUTES</b><div class="suiv">' + C.map(function (c, i) { return '<div class="rang">' + vue(i, 1) + said(c, 1) + "</div>"; }).join("") + "</div></div>" +
-    '<div class="mur"><div class="haut">' + document.querySelector(".brand svg").outerHTML + '<b>NÉORA</b><span>Accueil</span><span class="ici">Direct</span><span>Films</span><span>Séries</span></div><div class="corps"><div class="apercu"></div><div class="grille">' +
+    '<div class="liste-tv"><b>' + L("TOUTES", "ALL") + '</b><div class="suiv">' + C.map(function (c, i) { return '<div class="rang">' + vue(i, 1) + said(c, 1) + "</div>"; }).join("") + "</div></div>" +
+    '<div class="mur"><div class="haut">' + document.querySelector(".brand svg").outerHTML + '<b>NÉORA</b><span>' + L("Accueil", "Home") + '</span><span class="ici">' + L("Direct", "Live TV") + "</span><span>" + L("Films", "Movies") + "</span><span>" + L("Séries", "Series") + '</span></div><div class="corps"><div class="apercu"></div><div class="grille">' +
     C.map(function (c, i) { return '<div class="tuile">' + vue(i, 1) + said(c) + "</div>"; }).join("") + "</div></div></div>" +
     '<div class="opt"></div><div class="vol"><span></span><i></i><em></em></div><div class="puce"></div><div class="tape"></div><div class="mot"></div>';
   tv.appendChild(ec);
@@ -83,8 +85,8 @@
     b.querySelector(".titre").textContent = c[2];
     b.querySelector(".temps").textContent = c[3] + " – " + c[4] + "   ·   " + stays(c);
     b.querySelector(".fil").style.setProperty("--l", done(c));
-    b.querySelector(".suite2").textContent = "Ensuite   " + c[4] + "   " + c[5];
-    b.querySelector(".mode").innerHTML = "←  liste des chaînes<i>·</i>↑ ↓  zapper<i>·</i>→  " + C[last][1] + "<i>·</i>OK  options";
+    b.querySelector(".suite2").textContent = L("Ensuite", "Next") + "   " + c[4] + "   " + c[5];
+    b.querySelector(".mode").innerHTML = L("←  liste des chaînes<i>·</i>↑ ↓  zapper", "←  channel list<i>·</i>↑ ↓  change channel") + "<i>·</i>→  " + C[last][1] + "<i>·</i>OK  options";
     show("b", ms || 4200);
   }
   function tune(i) {
@@ -96,7 +98,7 @@
   function live() { held = false; late = 0; chip(); }
   function chip() {
     ec.classList.toggle("p", held || late > 0);
-    q(".puce").innerHTML = held ? I.pause + "EN PAUSE  ·  " + clock(late) : late ? I.play + "DIFFÉRÉ  ·  − " + clock(late) : q(".puce").innerHTML;
+    q(".puce").innerHTML = held ? I.pause + L("EN PAUSE", "PAUSED") + "  ·  " + clock(late) : late ? I.play + L("DIFFÉRÉ", "DELAYED") + "  ·  − " + clock(late) : q(".puce").innerHTML;
     tv.classList.toggle("fige", held);
   }
   function pause() { held = !held; if (held && !late) late = 1; chip(); banner(3000); }
@@ -115,10 +117,10 @@
     if (m === "list" || m === "wall") at = ch;
     if (m === "opt") {
       at = 0;
-      opts = [["Chaîne précédente", C[last][1], I.back, function () { tune(last); }]];
-      if (late) opts.push(["Revenir au direct", "Vous regardez avec " + clock(late) + " de retard", I.live, function () { live(); word("Retour au direct"); }]);
-      opts.push([favs[ch] ? "Retirer des favoris" : "Ajouter aux favoris", "", I.star, function () { favs[ch] = !favs[ch]; stars(); word(favs[ch] ? C[ch][1] + " ajoutée aux favoris" : "Retirée des favoris"); }]);
-      opts.push(held ? ["Reprendre", "", I.play, pause] : ["Mettre le direct en pause", "La chaîne continue d’être enregistrée sur l’appareil", I.pause, pause]);
+      opts = [[L("Chaîne précédente", "Previous channel"), C[last][1], I.back, function () { tune(last); }]];
+      if (late) opts.push([L("Revenir au direct", "Back to live"), L("Vous regardez avec " + clock(late) + " de retard", "You’re watching " + clock(late) + " behind live"), I.live, function () { live(); word(L("Retour au direct", "Back to live")); }]);
+      opts.push([favs[ch] ? L("Retirer des favoris", "Remove from Favorites") : L("Ajouter aux favoris", "Add to Favorites"), "", I.star, function () { favs[ch] = !favs[ch]; stars(); word(favs[ch] ? C[ch][1] + L(" ajoutée aux favoris", " added to Favorites") : L("Retirée des favoris", "Removed from Favorites")); }]);
+      opts.push(held ? [L("Reprendre", "Resume"), "", I.play, pause] : [L("Mettre le direct en pause", "Pause live TV"), L("La chaîne continue d’être enregistrée sur l’appareil", "The channel keeps recording on the device"), I.pause, pause]);
     }
     draw();
   }
@@ -164,14 +166,14 @@
     after("tape", 1300, function () {
       var no = +typed, had = typed; typed = ""; q(".tape").textContent = "";
       if (!had) return;
-      if (C[no - 1]) tune(no - 1); else word("Pas de chaîne " + no);
+      if (C[no - 1]) tune(no - 1); else word(L("Pas de chaîne ", "No channel ") + no);
       if (taken) tell();
     });
   }
   // Ce que l'écran montre, dit à voix haute aux lecteurs d'écran
   function tell() {
     var c = C[mode === "full" || mode === "opt" ? ch : at];
-    ear.textContent = news + (mode === "opt" ? "Options, " + opts[at][0] : (mode === "list" ? "Liste des chaînes, " : mode === "wall" ? "Toutes les chaînes, " : held ? "En pause, " : "") + c[1] + ", " + c[2]); news = "";
+    ear.textContent = news + (mode === "opt" ? "Options, " + opts[at][0] : (mode === "list" ? L("Liste des chaînes, ", "Channel list, ") : mode === "wall" ? L("Toutes les chaînes, ", "All channels, ") : held ? L("En pause, ", "Paused, ") : "") + c[1] + ", " + c[2]); news = "";
   }
   function light(k) {
     var b = tel.querySelector('[data-k="' + k + '"]'); if (!b) return;
@@ -186,7 +188,7 @@
     if (!auto) { taken = true; devs.classList.add("vif"); after("vif", 160, function () { devs.classList.remove("vif"); }); }
     light(k); act(k);
     if (auto) return;
-    if (k === "volup" || k === "voldown") ear.textContent = "Volume " + vol; else if (k === "mute") ear.textContent = mute ? "Son coupé" : "Son rétabli"; else if (!/^(\d|del|grid)$/.test(k)) tell();
+    if (k === "volup" || k === "voldown") ear.textContent = "Volume " + vol; else if (k === "mute") ear.textContent = mute ? L("Son coupé", "Sound off") : L("Son rétabli", "Sound on"); else if (!/^(\d|del|grid)$/.test(k)) tell();
   }
 
   // Les doigts et le clavier
