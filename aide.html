@@ -3,17 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Aide | Néora Play</title>
+<title>Aide : IPTV qui saccade, pas de son, guide vide | Néora Play</title>
 <meta name="description" content="Les réponses aux questions fréquentes sur Néora Play : lecture, abonnements, téléphone et TV, Néora Premium.">
 <link rel="canonical" href="https://neoraplay.fr/aide.html">
 <link rel="alternate" hreflang="fr" href="https://neoraplay.fr/aide.html">
 <link rel="alternate" hreflang="en" href="https://neoraplay.fr/en/help.html">
+<link rel="alternate" hreflang="de" href="https://neoraplay.fr/de/hilfe.html">
+<link rel="alternate" hreflang="es" href="https://neoraplay.fr/es/ayuda.html">
+<link rel="alternate" hreflang="it" href="https://neoraplay.fr/it/aiuto.html">
+<link rel="alternate" hreflang="pt" href="https://neoraplay.fr/pt/ajuda.html">
 <link rel="alternate" hreflang="x-default" href="https://neoraplay.fr/en/help.html">
 <meta name="theme-color" content="#111418">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Néora Play">
-<meta property="og:title" content="Aide | Néora Play">
+<meta property="og:title" content="Aide : IPTV qui saccade, pas de son, guide vide | Néora Play">
 <meta property="og:description" content="Les réponses aux questions fréquentes sur Néora Play : lecture, abonnements, téléphone et TV, Néora Premium.">
 <meta property="og:url" content="https://neoraplay.fr/aide.html">
 <meta property="og:image" content="https://neoraplay.fr/assets/og.jpg">
@@ -21,6 +25,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="L’arche de Néora, ouverte sur l’image d’un film">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
 <link rel="preload" href="assets/anton.woff2" as="font" type="font/woff2" crossorigin>
@@ -38,7 +43,7 @@
     <a href="prix.html">Prix</a>
     <a href="guides.html">Guides</a>
     <a href="aide.html" aria-current="page">Aide</a>
-    <a class="lang" href="en/help.html" hreflang="en" lang="en"><span aria-hidden="true">EN</span><span class="vh">English</span></a>
+    <details class="langue"><summary aria-label="Langue : Français">FR</summary><div><a href="en/help.html" hreflang="en" lang="en">English</a><a href="de/hilfe.html" hreflang="de" lang="de">Deutsch</a><a href="es/ayuda.html" hreflang="es" lang="es">Español</a><a href="it/aiuto.html" hreflang="it" lang="it">Italiano</a><a href="pt/ajuda.html" hreflang="pt" lang="pt">Português</a></div></details>
     <a class="btn glass" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Daide">Voir sur Google Play</a>
   </nav>
   <button class="burger disc" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
@@ -52,7 +57,7 @@
     <a href="guides.html">Guides</a>
     <a href="aide.html" aria-current="page">Aide</a>
     <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Daide">Voir sur Google Play</a>
-    <a class="lang" href="en/help.html" hreflang="en" lang="en">English</a>
+    <p class="langues"><a href="en/help.html" hreflang="en" lang="en">English</a> <a href="de/hilfe.html" hreflang="de" lang="de">Deutsch</a> <a href="es/ayuda.html" hreflang="es" lang="es">Español</a> <a href="it/aiuto.html" hreflang="it" lang="it">Italiano</a> <a href="pt/ajuda.html" hreflang="pt" lang="pt">Português</a></p>
   </nav>
 </div>
 <main id="contenu">
@@ -64,10 +69,10 @@
   <div class="faq">
     <section class="rv">
       <h2>Lecture</h2>
-      <details data-mots="buffering bloque figée saccade lag écran noir mémoire tampon lente"><summary>Une chaîne ne marche pas ou coupe</summary><div class="rep"><p>Les chaînes viennent du serveur de votre fournisseur. Quand une chaîne reste noire ou coupe, elle est le plus souvent en panne chez lui : essayez une autre qualité (options de la chaîne › Qualité de l’image) ou réessayez plus tard. « Vérifier l’abonnement » dit si le problème vient du réseau, du fournisseur ou du compte.</p><figure class="shot detail"><img src="assets/img/e-verifier.webp" width="880" height="1137" alt="Le panneau « Vérification » de Néora : connexion Internet, serveur du fournisseur, compte, connexions simultanées et guide TV" loading="lazy" decoding="async"></figure></div></details>
-      <details data-mots="erreur 403 connexion maximum écrans simultanés"><summary>« Trop de connexions » ou chaîne refusée</summary><div class="rep"><p>Votre abonnement n’autorise qu’un certain nombre d’écrans à la fois. Si un autre appareil ou une autre appli regarde avec le même compte, le fournisseur refuse la chaîne. Arrêtez la lecture ailleurs, puis relancez.</p></div></details>
+      <details data-mots="buffering bug bloque figée saccade lag écran noir mémoire tampon lente"><summary>Une chaîne coupe, saccade ou bugge</summary><div class="rep"><p>Les chaînes viennent du serveur de votre fournisseur. Quand une chaîne reste noire ou coupe, elle est le plus souvent en panne chez lui : essayez une autre qualité (options de la chaîne › Qualité de l’image) ou réessayez plus tard. « Vérifier l’abonnement » dit si le problème vient du réseau, du fournisseur ou du compte. <a href="guides/iptv-saccade-coupe.html">Trouver la cause en trois essais</a>.</p><figure class="shot detail"><img src="assets/img/e-verifier.webp" width="880" height="1137" alt="Le panneau « Vérification » de Néora : connexion Internet, serveur du fournisseur, compte, connexions simultanées et guide TV" loading="lazy" decoding="async"></figure></div></details>
+      <details data-mots="refusée 401 404 502 connexion maximum écrans simultanés"><summary>Trop de connexions, erreur 403 ou 458</summary><div class="rep"><p>Votre abonnement n’autorise qu’un certain nombre d’écrans à la fois. Si un autre appareil ou une autre appli regarde avec le même compte, le fournisseur refuse la chaîne. Arrêtez la lecture ailleurs, puis relancez. <a href="guides/erreurs-iptv.html">Ce que veut dire chaque numéro d’erreur</a>.</p></div></details>
       <details data-mots="epg xmltv programme horaire heure été hiver fuseau"><summary>Le guide est vide ou décalé</summary><div class="rep"><p>Le guide vient du fournisseur. S’il est en avance ou en retard, corrigez-le : Mes abonnements › votre abonnement › Réglages avancés › Décalage du guide. Si une chaîne montre les programmes d’une autre, ou aucun : Options de la chaîne › Programme du guide. S’il est vide, le fournisseur n’en donne pas : Néora affiche alors les programmes chaîne par chaîne, quand il les fournit. <a href="guides/guide-tv-vide-ou-decale.html">Le guide complet</a>.</p><figure class="shot detail"><img src="assets/img/e-decalage.webp" width="880" height="1137" alt="Le réglage « Décalage du guide » de Néora, de trois heures en moins à trois heures en plus" loading="lazy" decoding="async"></figure></div></details>
-      <details data-mots="audio muet piste volume"><summary>Pas de son, ou une autre langue</summary><div class="rep"><p>Néora décode lui-même le son multicanal : le volume de la TV marche toujours. Si une chaîne reste muette ou parle une autre langue, choisissez une autre piste pendant la lecture : « Langue audio » dans les options de la chaîne, « Audio et sous-titres » pendant un film. Néora retient votre choix.</p><figure class="shot detail"><img src="assets/img/e-options.webp" width="880" height="1137" alt="Les options d’une chaîne dans Néora, avec « Langue audio » et « Sous-titres »" loading="lazy" decoding="async"></figure></div></details>
+      <details data-mots="audio muet piste volume"><summary>Pas de son, écran noir ou une autre langue</summary><div class="rep"><p>Néora décode lui-même le son multicanal : le volume de la TV marche toujours. Si une chaîne reste muette ou parle une autre langue, choisissez une autre piste pendant la lecture : « Langue audio » dans les options de la chaîne, « Audio et sous-titres » pendant un film. Néora retient votre choix. <a href="guides/ecran-noir-ou-pas-de-son.html">Écran noir, ou pas de son : quoi vérifier</a>.</p><figure class="shot detail"><img src="assets/img/e-options.webp" width="880" height="1137" alt="Les options d’une chaîne dans Néora, avec « Langue audio » et « Sous-titres »" loading="lazy" decoding="async"></figure></div></details>
     </section>
     <section class="rv">
       <h2>Abonnements</h2>
@@ -96,6 +101,7 @@
     <p>Néora ne fournit aucun contenu : ni chaîne, ni film, ni série.</p>
     <p>Éditeur : Robin Fuchs EI, France. Ce site n’utilise ni cookie ni outil de mesure d’audience. Le lien vers Google Play dit à Google de quelle page il vient, pour compter les installations.</p>
     <p class="marks">Android TV, Google TV, Google Play et Google Cast sont des marques de Google LLC. Jellyfin est un projet indépendant, sans lien avec Néora.</p>
+  <p class="langues"><span class="vh">Langue :</span><a href="en/help.html" hreflang="en" lang="en">English</a> <a href="de/hilfe.html" hreflang="de" lang="de">Deutsch</a> <a href="es/ayuda.html" hreflang="es" lang="es">Español</a> <a href="it/aiuto.html" hreflang="it" lang="it">Italiano</a> <a href="pt/ajuda.html" hreflang="pt" lang="pt">Português</a></p>
   </div>
   <nav aria-label="Pied de page">
     <a href="installer.html">Installer</a>
@@ -107,7 +113,6 @@
     <a href="accessibilite.html">Accessibilité</a>
     <a href="conditions-premium.html">Conditions de Premium</a>
     <a href="mentions-legales.html">Mentions légales</a>
-    <a class="lang" href="en/help.html" hreflang="en" lang="en">English</a>
   </nav>
 </footer>
 <script src="assets/site.js"></script>

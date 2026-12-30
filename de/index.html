@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Néora Play: IPTV-Player für Android TV und Google TV</title>
+<meta name="description" content="TV-Player für M3U-Listen, TV-Abos und Jellyfin-Server, auf Android TV, Google TV, Handy und Tablet. Ohne Werbung. Néora liefert keine Inhalte.">
+<link rel="canonical" href="https://neoraplay.fr/de/">
+<link rel="alternate" hreflang="fr" href="https://neoraplay.fr/">
+<link rel="alternate" hreflang="en" href="https://neoraplay.fr/en/">
+<link rel="alternate" hreflang="de" href="https://neoraplay.fr/de/">
+<link rel="alternate" hreflang="es" href="https://neoraplay.fr/es/">
+<link rel="alternate" hreflang="it" href="https://neoraplay.fr/it/">
+<link rel="alternate" hreflang="pt" href="https://neoraplay.fr/pt/">
+<link rel="alternate" hreflang="x-default" href="https://neoraplay.fr/en/">
+<meta name="theme-color" content="#111418">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="Néora Play">
+<meta property="og:title" content="Néora Play: IPTV-Player für Android TV und Google TV">
+<meta property="og:description" content="TV-Player für M3U-Listen, TV-Abos und Jellyfin-Server, auf Android TV, Google TV, Handy und Tablet. Ohne Werbung. Néora liefert keine Inhalte.">
+<meta property="og:url" content="https://neoraplay.fr/de/">
+<meta property="og:image" content="https://neoraplay.fr/assets/og-de.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Der Bogen von Néora, dahinter ein Bild aus einem Film">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<link rel="preload" href="../assets/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/roboto.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.lang='de';document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce),(max-height: 379px)').matches)document.documentElement.classList.add('anim')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://neoraplay.fr/#app","name":"Néora Play","alternateName":"Neora Play","operatingSystem":"Android","applicationCategory":"MultimediaApplication","inLanguage":"de","description":"TV-Player für M3U-Listen, TV-Abos und Jellyfin-Server, auf Android TV, Google TV, Handy und Tablet. Ohne Werbung. Néora liefert keine Inhalte.","url":"https://neoraplay.fr/de/","image":"https://neoraplay.fr/assets/icon-192.png","installUrl":"https://play.google.com/store/apps/details?id=com.neora.player","sameAs":"https://play.google.com/store/apps/details?id=com.neora.player","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@id":"https://neoraplay.fr/#robin"}},{"@type":"Person","@id":"https://neoraplay.fr/#robin","name":"Robin Fuchs","url":"https://neoraplay.fr/de/ueber-neora.html"}]}</script>
+</head>
+<body class="home">
+<a class="skip" href="#contenu">Zum Inhalt springen</a>
+<header class="nav" id="nav">
+  <a class="brand" href="index.html" aria-label="Néora Play, Startseite"><svg viewBox="90.5 111.5 325 325" aria-hidden="true" fill="none"><path class="arc" pathLength="1" d="M166 390V276a76 76 0 0 1 152 0v114" stroke="#EEEFE9" stroke-width="58" stroke-linecap="round"/><circle class="ring" cx="338" cy="160" r="50" stroke="#D6F465" stroke-opacity=".35" stroke-width="7"/><circle class="dot" cx="338" cy="160" r="31" fill="#D6F465"/></svg><b>NÉORA</b><small>PLAY</small></a>
+  <nav class="links" aria-label="Seiten">
+    <a href="installieren.html">Installieren</a>
+    <a href="preise.html">Preise</a>
+    <a href="anleitungen.html">Anleitungen</a>
+    <a href="hilfe.html">Hilfe</a>
+    <details class="langue"><summary aria-label="Sprache: Deutsch">DE</summary><div><a href="../index.html" hreflang="fr" lang="fr">Français</a><a href="../en/index.html" hreflang="en" lang="en">English</a><a href="../es/index.html" hreflang="es" lang="es">Español</a><a href="../it/index.html" hreflang="it" lang="it">Italiano</a><a href="../pt/index.html" hreflang="pt" lang="pt">Português</a></div></details>
+    <a class="btn glass" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dde">Jetzt bei Google Play</a>
+  </nav>
+  <button class="burger disc" id="burger" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <div class="bar" id="bar" aria-hidden="true"><i></i><b></b></div>
+</header>
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menü">
+    <a href="index.html" aria-current="page">Startseite</a>
+    <a href="installieren.html">Installieren</a>
+    <a href="preise.html">Preise</a>
+    <a href="anleitungen.html">Anleitungen</a>
+    <a href="hilfe.html">Hilfe</a>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dde">Jetzt bei Google Play</a>
+    <p class="langues"><a href="../index.html" hreflang="fr" lang="fr">Français</a> <a href="../en/index.html" hreflang="en" lang="en">English</a> <a href="../es/index.html" hreflang="es" lang="es">Español</a> <a href="../it/index.html" hreflang="it" lang="it">Italiano</a> <a href="../pt/index.html" hreflang="pt" lang="pt">Português</a></p>
+  </nav>
+</div>
+<main id="contenu">
+  <section class="scene s-open" data-scene="open">
+    <div class="pin" id="openpin">
+      <canvas id="gl" aria-hidden="true"></canvas>
+      <div class="slot" id="slot" aria-hidden="true">
+        <svg viewBox="100 108 312 312" fill="none">
+          <defs><clipPath id="porte"><path d="M193 421V276a49 49 0 0 1 98 0v145Z"/></clipPath></defs>
+          <image href="../assets/img/fond-1001-m.webp" x="-46" y="222" width="356" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#porte)"/>
+          <path d="M166 390V276a76 76 0 0 1 152 0v114" stroke="#EEEFE9" stroke-width="58" stroke-linecap="round"/>
+          <circle cx="338" cy="160" r="50" stroke="#D6F465" stroke-opacity=".35" stroke-width="7"/>
+          <circle cx="338" cy="160" r="31" fill="#D6F465"/>
+        </svg>
+      </div>
+      <div class="copy" id="copy">
+        <h1 aria-label="Der Premium-Player fürs TV, der nichts über dich weiß."><span class="w"><i>Der</i></span> <span class="w"><i>Premium-</i></span><br class="bd" /><span class="w"><i>Player</i></span> <span class="w"><i>fürs</i></span> <span class="w"><i>TV,</i></span><br class="bd" /> <span class="w"><i>der</i></span> <span class="w"><i>nichts</i></span><br class="bd" /> <span class="w"><i>über</i></span> <span class="w"><i>dich</i></span> <span class="w"><i>weiß</i></span><span class="dot-end now" aria-hidden="true"></span></h1>
+        <p class="lead">Néora liefert keine Inhalte: keine Sender, keine Filme, keine Serien.<span>Ein IPTV-Player für dein TV-Abo, deine M3U-Liste oder deinen Jellyfin-Server, auf Android TV, Google TV, Handy und Tablet.</span></p>
+        <a class="btn big" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dde">Jetzt bei Google Play</a>
+      </div>
+      <div class="stage" id="stage">
+        <figure class="tv" id="tv">
+          <img src="../assets/img/fond-1001.webp" srcset="../assets/img/fond-1001-m.webp 960w, ../assets/img/fond-1001.webp 1672w, ../assets/img/fond-1001-g.webp 2560w" sizes="100vw" width="1672" height="941" alt="" class="base" fetchpriority="low" decoding="async" />
+          <img src="../assets/img/tv-accueil-de.webp" srcset="../assets/img/tv-accueil-de-m.webp 960w, ../assets/img/tv-accueil-de.webp 1920w" sizes="100vw" width="1920" height="1080" alt="Die Startseite von Néora Play auf einem Fernseher: der Film „Feuerschneise“, für die Demo erfunden, im Vollbild" class="ui" loading="lazy" decoding="async" />
+          <video data-src="../assets/video/tv-accueil-de.mp4" muted loop playsinline preload="none" aria-label="Aufnahme der App auf einem Fernseher: Die Fernbedienung wandert durch die Reihen der Startseite"></video>
+        </figure>
+        <figure class="tel" id="tel">
+          <img src="../assets/img/fond-1001.webp" srcset="../assets/img/fond-1001-m.webp 960w, ../assets/img/fond-1001.webp 1672w, ../assets/img/fond-1001-g.webp 2560w" sizes="100vw" width="1672" height="941" alt="" class="base" fetchpriority="low" style="object-position:82% 50%" decoding="async" />
+          <img src="../assets/img/tel-accueil-en.webp" width="720" height="1600" alt="Die Startseite von Néora Play auf einem Handy, mit einem für die Demo erfundenen Film" class="ui" loading="lazy" decoding="async" />
+          <video data-src="../assets/video/tel-accueil-en.mp4" muted loop playsinline preload="none" aria-label="Aufnahme der App auf einem Handy: Die Startseite scrollt"></video>
+        </figure>
+        <div class="cap" id="cap"><p><strong>Alles an einem Ort</strong><span>Live-TV, TV-Programm, Filme und Serien aus deinem Abo, auf einem einzigen Bildschirm.</span></p><button class="disc pause" type="button" aria-label="Video anhalten"><svg class="halt" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1.2"/><rect x="14" y="5" width="4" height="14" rx="1.2"/></svg><svg class="play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a.9.9 0 0 0 1.4.7l10-6.8a.9.9 0 0 0 0-1.4l-10-6.8a.9.9 0 0 0-1.4.7z"/></svg></button></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="lede rv">
+    <h2>Gemacht für die Fernbedienung</h2>
+    <p>Gedacht fürs Sofa: Was ausgewählt ist, erkennst du quer durchs Wohnzimmer.</p>
+  </div>
+  <section class="scene s-rail" data-scene="rail" aria-label="Demo: durch eine Reihe mit Filmen blättern">
+    <div class="pin" id="railpin">
+      <div class="backs" id="backs" aria-hidden="true">
+        <img style="--k:1.14" src="../assets/img/fond-1001.webp" width="1672" height="941" alt="" decoding="async" class="on" loading="lazy" />
+        <img data-src="../assets/img/fond-1002.webp" data-m="../assets/img/fond-1002-m.webp" width="1672" height="941" alt="" decoding="async" />
+        <img style="--k:1.23" data-src="../assets/img/fond-1008.webp" data-m="../assets/img/fond-1008-m.webp" width="1672" height="941" alt="" decoding="async" />
+        <img data-src="../assets/img/fond-1007.webp" data-m="../assets/img/fond-1007-m.webp" width="1672" height="941" alt="" decoding="async" />
+        <img data-src="../assets/img/fond-1009.webp" data-m="../assets/img/fond-1009-m.webp" width="1672" height="941" alt="" decoding="async" />
+        <img data-src="../assets/img/fond-1006.webp" data-m="../assets/img/fond-1006-m.webp" width="1672" height="941" alt="" decoding="async" />
+        <img data-src="../assets/img/fond-1003.webp" data-m="../assets/img/fond-1003-m.webp" width="1672" height="941" alt="" decoding="async" />
+        <img data-src="../assets/img/fond-1004.webp" data-m="../assets/img/fond-1004-m.webp" width="1672" height="941" alt="" decoding="async" />
+      </div>
+      <div class="films" id="films" data-nosnippet>
+        <p class="film on"><b>Feuerschneise</b><em>2021 · ★ 8,9 · Action, Abenteuer</em><span>Nach zwanzig Jahren bei der Feuerwehr kämpft Léa Marchal um das Tal ihrer Kindheit: gegen das Feuer und gegen den Mann, der es gelegt hat.</span></p>
+        <p class="film"><b>Operation Mitternacht</b><em>2015 · ★ 8,1 · Action, Thriller</em><span>Ein Konvoi verschwindet spurlos. Eine Eliteeinheit hat eine Nacht, um ihn zu finden.</span></p>
+        <p class="film"><b>Wilde Flucht</b><em>2018 · ★ 7,8 · Action, Thriller</em><span>Zwei Brüder überqueren zu Fuß die Alpen, um ihren Vater zu finden. Ihre Verfolger wollen, dass er verschollen bleibt.</span></p>
+        <p class="film"><b>Die stillen Wächter</b><em>2024 · ★ 8,6 · Action, Abenteuer</em><span>Sie beschützen die Stadt, ohne dass jemand davon weiß. Bis einer von ihnen eines Nachts die Seiten wechselt.</span></p>
+        <p class="film"><b>Donnerschlag</b><em>2025 · ★ 7,0 · Action, Abenteuer</em><span>Ein kaltgestellter Testpilot kehrt für einen Einsatz zurück, an den sich sonst niemand wagt.</span></p>
+        <p class="film"><b>Rote Zone</b><em>2017 · ★ 9,4 · Action, Thriller</em><span>Ein Sturm hat die Stadt von der Außenwelt abgeschnitten. Eine Agentin muss einen Zeugen zur letzten Brücke bringen, die noch offen ist.</span></p>
+        <p class="film"><b>Der letzte Konvoi</b><em>2022 · ★ 7,3 · Action, Abenteuer</em><span>Sechs Lastwagen, drei Grenzen und eine Fracht, die niemand öffnen darf. Für Sam ist es die letzte Fahrt.</span></p>
+        <p class="film"><b>Die letzte Frist</b><em>2016 · ★ 6,5 · Action, Thriller</em><span>Claire Voss verhandelt wie keine andere. Jetzt hat sie vier Stunden, um einen Mann umzustimmen, der nichts mehr zu verlieren hat.</span></p>
+      </div>
+      <div class="railbox" data-nosnippet>
+        <div class="lane" id="lane"><ul class="rail" id="rail" aria-hidden="true" tabindex="-1">
+          <li class="poster on"><img src="../assets/img/affiche-1001.webp" width="480" height="720" alt="" loading="lazy" decoding="async" /><b>Feuer&shy;schneise</b><i class="sheen"></i></li>
+          <li class="poster"><img src="../assets/img/affiche-1002.webp" width="480" height="720" alt="" loading="lazy" decoding="async" /><b>Operation Mitternacht</b><i class="sheen"></i></li>
+          <li class="poster"><img src="../assets/img/affiche-1008.webp" width="480" height="720" alt="" loading="lazy" decoding="async" /><b>Wilde Flucht</b><i class="sheen"></i></li>
+          <li class="poster"><img src="../assets/img/affiche-1007.webp" width="480" height="720" alt="" loading="lazy" decoding="async" /><b>Die stillen Wächter</b><i class="sheen"></i></li>
+          <li class="poster"><img src="../assets/img/affiche-1009.webp" width="480" height="720" alt="" loading="lazy" decoding="async" /><b>Donner&shy;schlag</b><i class="sheen"></i></li>
+          <li class="poster"><img src="../assets/img/affiche-1006.webp" width="480" height="720" alt="" loading="lazy" decoding="async" /><b>Rote Zone</b><i class="sheen"></i></li>
+          <li class="poster"><img src="../assets/img/affiche-1003.webp" width="480" height="720" alt="" loading="lazy" decoding="async" /><b>Der letzte Konvoi</b><i class="sheen"></i></li>
+          <li class="poster"><img src="../assets/img/affiche-1004.webp" width="480" height="720" alt="" loading="lazy" decoding="async" /><b>Die letzte Frist</b><i class="sheen"></i></li>
+        </ul></div>
+        <div class="under">
+          <p class="note">Der Katalog ist für die Demo erfunden, einige Bilder sind mithilfe von KI entstanden. Néora liefert nichts davon.</p>
+          <div class="pad" role="group" aria-label="Fernbedienung">
+            <button id="prev" type="button" aria-label="Vorheriger Film"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+            <button id="ok" type="button" aria-label="Film öffnen"><span>OK</span><span>Zurück</span></button>
+            <button id="next" type="button" aria-label="Nächster Film"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="scene s-guide" data-scene="guide">
+    <div class="pin">
+      <div class="top">
+        <h2>Das TV-Programm, Stunde für Stunde</h2>
+        <p>Sieh dir eine Sendung nach der Ausstrahlung an, wenn dein Anbieter das unterstützt.</p>
+      </div>
+      <div class="hours" data-nosnippet>
+        <ol class="hrows" id="hrows">
+          <li class="hrow on">
+            <div class="hour"><b>18:19</b><small>LIVE</small></div>
+            <ul class="cells">
+              <li class="cell"><div class="pic"><img src="../assets/img/p-meteo-2.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Das Wetter</strong><span>Nordstern Info · noch 11 Min.</span><i class="left" style="--l:63%"></i></li>
+              <li class="cell"><div class="pic"><img src="../assets/img/p-g-tennis.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Tennis: Herbst-Open</strong><span>Sportkurve · noch 41 Min.</span><i class="left" style="--l:54%"></i></li>
+              <li class="cell"><div class="pic"><img src="../assets/img/p-film-2.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Film noir</strong><span>Midnight Cinema · noch 41 Min.</span><i class="left" style="--l:54%"></i></li>
+              <li class="cell"><div class="pic"><img src="../assets/img/p-g-moto.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Moto: Großer Preis am See</strong><span>Großes Stadion · noch 11 Min.</span><i class="left" style="--l:82%"></i></li>
+              <li class="cell"><div class="pic"><img src="../assets/img/p-docs-4.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Tiefblaue Nacht</strong><span>Nordstern Natur · noch 11 Min.</span><i class="left" style="--l:40%"></i></li>
+            </ul>
+          </li>
+          <li class="hrow">
+            <div class="hour"><b>18:30</b></div>
+            <ul class="cells">
+              <li class="cell"><div class="pic"><img src="../assets/img/p-live.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Nachrichten</strong><span>Global Live · 18:30</span></li>
+              <li class="cell"><div class="pic"><img src="../assets/img/p-football-1.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Fußball: Das große Finale</strong><span>Großes Stadion · 18:30</span></li>
+              <li class="cell"><div class="pic"><img src="../assets/img/p-jeunesse-1.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Gezeichnete Märchen</strong><span>Trickland · 18:30</span></li>
+              <li class="cell"><div class="pic"><img src="../assets/img/p-film-3.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Der Film um halb sieben</strong><span>Kino Familie · 18:30</span></li>
+              <li class="cell"><div class="pic"><img src="../assets/img/p-sport-4.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Die Sonntagsrunde</strong><span>Moto Max · 18:30</span></li>
+            </ul>
+          </li>
+          <li class="hrow">
+            <div class="hour"><b>19:00</b></div>
+            <ul class="cells">
+              <li class="cell"><div class="pic"><img src="../assets/img/p-velo.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Radtour der Woche</strong><span>Region Info · 19:00</span></li>
+              <li class="cell"><div class="pic"><img src="../assets/img/p-info-2.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Sondersendung</strong><span>Global Live · 19:00</span></li>
+              <li class="cell"><div class="pic"><img src="../assets/img/p-basket.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Basketball: Nordliga</strong><span>Sportkurve · 19:00</span></li>
+              <li class="cell"><div class="pic"><img src="../assets/img/p-docs-6.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Burgen im Nebel</strong><span>Nordstern Natur · 19:00</span></li>
+              <li class="cell"><div class="pic"><img src="../assets/img/p-film-6.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Thriller</strong><span>Midnight Cinema · 19:00</span></li>
+            </ul>
+          </li>
+          <li class="hrow">
+            <div class="hour"><b>20:00</b></div>
+            <ul class="cells">
+              <li class="cell"><div class="pic"><img src="../assets/img/p-film-1.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Der Film am Abend</strong><span>Großes Kino · 20:00</span></li>
+              <li class="cell"><div class="pic"><img src="../assets/img/p-rugby-2.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Rugby: Das Spitzenspiel</strong><span>Großes Stadion · 20:00</span></li>
+              <li class="cell"><div class="pic"><img src="../assets/img/p-musique-2.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Das große Konzert</strong><span>Große Bühne · 20:00</span></li>
+              <li class="cell"><div class="pic"><img src="../assets/img/p-docs-3.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Städte aus Stein</strong><span>Nordstern Natur · 20:00</span></li>
+              <li class="cell"><div class="pic"><img src="../assets/img/p-info-3.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Nachrichten</strong><span>Global Live · 20:00</span></li>
+            </ul>
+          </li>
+          <li class="hrow">
+            <div class="hour"><b>21:00</b></div>
+            <ul class="cells">
+              <li class="cell"><div class="pic"><img src="../assets/img/p-divertissement-3.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Tanz unter Sternen</strong><span>Große Bühne · 21:00</span></li>
+              <li class="cell"><div class="pic"><img src="../assets/img/p-serie-3.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Nachtdienst</strong><span>Großes Kino · 21:00</span></li>
+              <li class="cell"><div class="pic"><img src="../assets/img/p-combat-2.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Judo: Winter-Cup</strong><span>Sportkurve · 21:00</span></li>
+              <li class="cell"><div class="pic"><img src="../assets/img/p-magazine-2.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Das Rezept am Abend</strong><span>Region Info · 21:00</span></li>
+              <li class="cell"><div class="pic"><img src="../assets/img/p-musique-3.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Electro-Nacht</strong><span>Große Bühne · 21:00</span></li>
+            </ul>
+          </li>
+          <li class="hrow">
+            <div class="hour"><b>22:00</b></div>
+            <ul class="cells">
+              <li class="cell"><div class="pic"><img src="../assets/img/p-divertissement-5.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Stand-up am Freitag</strong><span>Große Bühne · 22:00</span></li>
+              <li class="cell"><div class="pic"><img src="../assets/img/p-serie-4.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Die Dame aus der Villa</strong><span>Kino Familie · 22:00</span></li>
+              <li class="cell"><div class="pic"><img src="../assets/img/p-auto.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Motorsport: 6 Stunden am See</strong><span>Moto Max · 22:00</span></li>
+              <li class="cell"><div class="pic"><img src="../assets/img/p-info-5.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Das Streitgespräch</strong><span>Global Live · 22:00</span></li>
+              <li class="cell"><div class="pic"><img src="../assets/img/p-docs-1.webp" width="640" height="360" alt="" loading="lazy" decoding="async"></div><strong>Die Wanderung der Riesen</strong><span>Nordstern Natur · 22:00</span></li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="scene s-multi" data-scene="multi">
+    <div class="pin">
+      <div class="quad" id="quad">
+        <figure class="on"><img src="../assets/img/stade.webp" srcset="../assets/img/stade-m.webp 800w, ../assets/img/stade.webp 1400w, ../assets/img/stade-g.webp 2560w" sizes="100vw" width="1400" height="788" alt="" loading="lazy" decoding="async" /><figcaption>Großes Stadion</figcaption></figure>
+        <figure><img src="../assets/img/vaisseau.webp" srcset="../assets/img/vaisseau-m.webp 800w, ../assets/img/vaisseau.webp 1400w" sizes="60vw" width="1400" height="788" alt="" loading="lazy" decoding="async" /><figcaption>Großes Kino</figcaption></figure>
+        <figure><img src="../assets/img/elephants.webp" srcset="../assets/img/elephants-m.webp 800w, ../assets/img/elephants.webp 1400w" sizes="60vw" width="1400" height="788" alt="" loading="lazy" decoding="async" /><figcaption>Nordstern Natur</figcaption></figure>
+        <figure><img src="../assets/img/concert.webp" srcset="../assets/img/concert-m.webp 800w, ../assets/img/concert.webp 1400w" sizes="60vw" width="1400" height="788" alt="" loading="lazy" decoding="async" /><figcaption>Große Bühne</figcaption></figure>
+      </div>
+      <i class="tv ringtv" id="ringtv" aria-hidden="true"></i>
+      <div class="txt" id="multitxt">
+        <h2>Bis zu vier Sender gleichzeitig</h2>
+        <p>Mit Néora Premium. Wie viele es sind, hängt von deinem Gerät ab und davon, wie viele Verbindungen dein Abo erlaubt.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="scene s-dev" data-scene="dev">
+    <div class="pin">
+      <div class="dev">
+        <div class="txt" id="devtext">
+          <h2>TV zuerst.<br />Handy inklusive.</h2>
+          <p>Mit Néora Premium wird dein Handy zur Fernbedienung für den Fernseher. Ein Kauf gilt für alle Geräte, auf denen Néora mit deinem Google-Konto über Google Play installiert wurde.</p>
+        </div>
+        <i id="devat" aria-hidden="true"></i>
+        <div class="devs" id="devs">
+          <div class="cadre">
+            <figure class="tv" id="devtv" role="img" aria-label="Der Fernsehbildschirm: Néora Play im Vollbild, mit erfundenen Sendern"><div class="plan on"><img src="../assets/img/finale.webp" srcset="../assets/img/finale-m.webp 800w, ../assets/img/finale.webp 1400w" sizes="(max-width: 900px) 100vw, 62vw" width="1400" height="788" alt="" loading="lazy" decoding="async" /></div></figure>
+            <div class="sous"><button class="disc pause" type="button" aria-label="Video anhalten"><svg class="halt" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1.2"/><rect x="14" y="5" width="4" height="14" rx="1.2"/></svg><svg class="play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a.9.9 0 0 0 1.4.7l10-6.8a.9.9 0 0 0 0-1.4l-10-6.8a.9.9 0 0 0-1.4.7z"/></svg></button><p><b>Du bist dran: Die Fernbedienung steuert den Bildschirm.</b> <span>Die App, hier nachgebaut mit erfundenen Sendern.</span></p></div>
+          </div>
+          <div class="tel tele" id="devph" role="group" aria-label="Die Néora-Fernbedienung zum Ausprobieren">
+            <div class="tl">
+              <div class="heure" aria-hidden="true"><span>20:47</span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 19.5 2 8.2a15 15 0 0 1 20 0z"/></svg></div>
+              <p class="lien">TV im Wohnzimmer</p>
+              <div class="pave"><i class="lueur" aria-hidden="true"></i>
+                <div class="zones"><button type="button" data-k="up" aria-label="Nach oben"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 14 5-5 5 5"/></svg></button><button type="button" data-k="left" aria-label="Nach links"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 7-5 5 5 5"/></svg></button><button type="button" data-k="ok" aria-label="OK"><span class="aide">Tippe auf den Rand<br /> oder in die Mitte</span></button><button type="button" data-k="right" aria-label="Nach rechts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 7 5 5-5 5"/></svg></button><button type="button" data-k="down" aria-label="Nach unten"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button></div>
+                <div class="chiffres"><button class="touche" type="button" data-k="1"><span>1</span></button><button class="touche" type="button" data-k="2"><span>2</span></button><button class="touche" type="button" data-k="3"><span>3</span></button><button class="touche" type="button" data-k="4"><span>4</span></button><button class="touche" type="button" data-k="5"><span>5</span></button><button class="touche" type="button" data-k="6"><span>6</span></button><button class="touche" type="button" data-k="7"><span>7</span></button><button class="touche" type="button" data-k="8"><span>8</span></button><button class="touche" type="button" data-k="9"><span>9</span></button><button class="touche" type="button" data-k="0"><span>0</span></button><button class="touche" type="button" data-k="del" aria-label="Löschen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+              </div>
+              <div class="ronds"><button class="touche" type="button" data-k="back" aria-label="Zurück"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.5 5.5-6.5 6.5 6.5 6.5"/></svg></button><button class="touche" type="button" data-k="menu" aria-label="Optionen"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="1.9"/><circle cx="12" cy="12" r="1.9"/><circle cx="19" cy="12" r="1.9"/></svg></button><button class="touche" type="button" data-k="play" aria-label="Wiedergabe oder Pause"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a.9.9 0 0 0 1.4.7l10-6.8a.9.9 0 0 0 0-1.4l-10-6.8a.9.9 0 0 0-1.4.7z"/></svg></button><button class="touche" type="button" data-k="grid" aria-label="Zahlen" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="6.4" height="6.4" rx="2"/><rect x="13.6" y="4" width="6.4" height="6.4" rx="2"/><rect x="4" y="13.6" width="6.4" height="6.4" rx="2"/><rect x="13.6" y="13.6" width="6.4" height="6.4" rx="2"/></svg></button></div>
+              <div class="caps"><button class="touche" type="button" data-k="voldown"><span>Leiser</span></button><button class="touche" type="button" data-k="mute"><span>Stumm</span></button><button class="touche" type="button" data-k="volup"><span>Lauter</span></button><button class="touche" type="button" data-k="chdown"><span>Sender −</span></button><button class="touche" type="button" data-k="last"><span>Vorherige</span></button><button class="touche" type="button" data-k="chup"><span>Sender +</span></button></div>
+            </div>
+          </div>
+          <p class="vh" id="teledit" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="scene s-reg" data-scene="reg">
+    <div class="pin" id="regpin">
+      <div class="reg" id="reg">
+        <h2>Der Rest geht uns nichts an</h2>
+        <div class="row"><span class="k">Néora-Konto</span><span class="v"><i>Keins</i></span></div>
+        <div class="row"><span class="k">Werbung</span><span class="v"><i>Keine</i></span></div>
+        <div class="row"><span class="k">Nutzungsanalyse</span><span class="v"><i>Keine</i></span></div>
+        <div class="row"><span class="k">Daten, die die App an ihren Herausgeber sendet</span><span class="v"><i>Keine</i></span></div>
+        <p class="foot" id="regfoot">Dein Anbieter, Google und die Dienste, die du selbst verbindest, erhalten, was sie brauchen, und Google teilt dem Herausgeber deine Käufe mit: <a href="../en/privacy.html" hreflang="en">alle Einzelheiten, verständlich erklärt (auf Englisch)</a>.</p>
+      </div>
+      <div class="flood" id="flood" aria-hidden="true"></div>
+      <div class="say" id="say">
+        <h2><span>Néora</span> <span>liefert</span> <span>keine</span> <span>Inhalte.</span></h2>
+        <p>Keine Sender, keine Filme, keine Serien. Die App ist am Anfang leer und spielt nur die Abos ab, die du selbst hinzufügst. Füge nur solche hinzu, die du auch nutzen darfst.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="part" id="lire">
+    <h2 class="rv">Was Néora abspielt</h2>
+    <div class="lit">
+      <fieldset id="lits">
+        <legend class="vh">Wähle, was der Bildschirm zeigt</legend>
+        <label class="rv"><input type="radio" name="lit" checked><strong>Dein TV-Abo</strong><span>Mit den Zugangsdaten von deinem Anbieter.</span></label>
+        <label class="rv"><input type="radio" name="lit"><strong>Deine M3U-Liste</strong><span>Eine Datei oder eine Webadresse, dazu das TV-Programm, falls du eins hast.</span></label>
+        <label class="rv"><input type="radio" name="lit"><strong>Dein Jellyfin-Server</strong><span>Deine Filme und Serien. Nicht das Live-TV von Jellyfin.</span></label>
+      </fieldset>
+      <div class="sur rv">
+        <div class="tv"><img src="../assets/img/tv-arrivee-de.webp" srcset="../assets/img/tv-arrivee-de-m.webp 960w, ../assets/img/tv-arrivee-de.webp 1920w" sizes="(max-width: 900px) 92vw, 54vw" width="1920" height="1080" alt="Der erste Bildschirm von Néora auf dem Fernseher, ausgewählt ist „Mit Zugangsdaten“" loading="lazy" decoding="async"><img src="../assets/img/tv-choix-lien-de.webp" srcset="../assets/img/tv-choix-lien-de-m.webp 960w, ../assets/img/tv-choix-lien-de.webp 1920w" sizes="(max-width: 900px) 92vw, 54vw" width="1920" height="1080" alt="Der erste Bildschirm von Néora auf dem Fernseher, ausgewählt ist „Mit einem Link“" loading="lazy" decoding="async"><img src="../assets/img/tv-choix-autre-de.webp" srcset="../assets/img/tv-choix-autre-de-m.webp 960w, ../assets/img/tv-choix-autre-de.webp 1920w" sizes="(max-width: 900px) 92vw, 54vw" width="1920" height="1080" alt="Der erste Bildschirm von Néora auf dem Fernseher, ausgewählt ist „Andere“" loading="lazy" decoding="async"></div>
+        <div class="pan">
+          <img src="../assets/img/e-identifiant-de.webp" width="880" height="1137" alt="Das Fenster „Mit Zugangsdaten“: Serveradresse, Benutzername, Passwort" loading="lazy" decoding="async">
+          <img src="../assets/img/e-lien-de.webp" width="880" height="1137" alt="Das Fenster „Mit einem Link“: der Abo-Link, bereit zum Prüfen" loading="lazy" decoding="async">
+          <img src="../assets/img/e-jellyfin-de.webp" width="880" height="1137" alt="Das Fenster „Jellyfin-Server“: Name und Serveradresse, darunter Quick Connect und Verbinden" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </div>
+    <p class="suite rv">Du brauchst Android 7 oder neuer, mit Google Play. <a href="installieren.html">Gerät prüfen und auf dem Fernseher installieren</a></p>
+  </section>
+
+  <section class="part" id="prix">
+    <div class="cost">
+      <h2 class="rv">Was es kostet</h2>
+      <div>
+        <dl class="tarifs">
+          <div class="rv"><dt>Mit einer einzigen Quelle, ohne Zeitlimit</dt><dd>0 €</dd></div>
+          <div class="rv"><dt>Néora Premium, monatlich</dt><dd>1,99 €</dd></div>
+          <div class="rv"><dt>Néora Premium, jährlich, mit 7 Tagen Testphase</dt><dd>15,99 €</dd></div>
+          <div class="rv"><dt>Néora Premium auf Lebenszeit, einmalige Zahlung</dt><dd>24,99 €</dd></div>
+        </dl>
+        <p class="suite rv">Preise in Frankreich, inklusive Mehrwertsteuer; Google Play zeigt dir vor dem Kauf den Preis für dein Land. Die Testphase gilt nur für dein erstes Abo. Kündigst du nicht vor ihrem Ende, wird der Jahrespreis abgebucht, danach jedes Jahr erneut. Das Monatsabo verlängert sich jeden Monat. <a href="preise.html">Was Premium zusätzlich kann</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="part" id="guides">
+    <h2 class="rv">So geht’s los</h2>
+    <div class="guides">
+      <div id="glist">
+        <a class="g rv" href="guides/m3u-liste-android-tv.html"><div><strong>M3U-Liste auf Android TV abspielen</strong><span>Als Datei oder Link, und was du prüfst, wenn nichts erscheint.</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+        <a class="g rv" href="guides/iptv-player-wechseln.html"><div><strong>IPTV-Player wechseln</strong><span>Was du mitnimmst, was du neu einrichtest und in welcher Reihenfolge.</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+        <a class="g rv" href="guides/iptv-einrichten-handy.html"><div><strong>Den Fernseher vom Handy aus einrichten</strong><span>Du tippst auf dem Handy, und es erscheint auf dem Fernseher.</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+        <a class="g rv" href="guides/epg-funktioniert-nicht.html"><div><strong>TV-Programm (EPG) leer oder verschoben</strong><span>Finde heraus, woran es liegt, und behebe es.</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+        <a class="g rv" href="guides/jellyfin-android-tv.html"><div><strong>Jellyfin auf Android TV</strong><span>Wie du deinen Server verbindest und was Néora nicht kann.</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+        <a class="g rv" href="guides/eigene-tv-sender-tunarr.html"><div><strong>Deine Videos als TV-Sender</strong><span>Mach aus deinen eigenen Videos Sender, mit einem Open-Source-Programm.</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+        <a class="g rv" href="guides/offizielle-livestreams.html"><div><strong>Offizielle Livestreams</strong><span>Füge hinzu, was Sender selbst ins Netz stellen.</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+      </div>
+      <div class="arche" id="garche" aria-hidden="true"><div class="in"><img src="../assets/img/a-regie.webp" width="720" height="940" alt="" loading="lazy" class="on" decoding="async" /><img src="../assets/img/a-travaux.webp" width="720" height="940" alt="" loading="lazy" decoding="async" /><img src="../assets/img/a-salon.webp" width="720" height="940" alt="" loading="lazy" decoding="async" /><img src="../assets/img/a-orage.webp" width="720" height="940" alt="" loading="lazy" decoding="async" /><img src="../assets/img/a-cinema.webp" width="720" height="940" alt="" loading="lazy" decoding="async" /><img src="../assets/img/a-plateau.webp" width="720" height="940" alt="" loading="lazy" decoding="async" /><img src="../assets/img/a-route.webp" width="720" height="940" alt="" loading="lazy" decoding="async" /></div><i class="pt"></i></div>
+    </div>
+  </section>
+
+  <section class="end" id="fin">
+    <picture><source media="(max-width: 900px) and (orientation: portrait)" srcset="../assets/img/salon-m.webp" /><img src="../assets/img/salon.webp" width="1600" height="901" alt="" loading="lazy" decoding="async" /></picture>
+    <h2 class="rv">Deine Abos sehen endlich gut aus<span class="dot-end" aria-hidden="true"></span></h2>
+    <a class="btn big rv" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dde">Jetzt bei Google Play</a>
+  </section>
+</main>
+
+<footer>
+  <div class="foot-a">
+    <p>Néora liefert keine Inhalte: keine Sender, keine Filme, keine Serien.</p>
+    <p>Herausgeber: Robin Fuchs EI, Frankreich. Diese Website nutzt keine Cookies und keine Analyse-Tools. Der Link zu Google Play teilt Google mit, von welcher Seite er kommt, damit Installationen gezählt werden können.</p>
+    <p class="marks">Android TV, Google TV, Google Play und Google Cast sind Marken von Google LLC. Jellyfin ist ein unabhängiges Projekt und steht in keiner Verbindung zu Néora.</p>
+  <p class="langues"><span class="vh">Sprache:</span><a href="../index.html" hreflang="fr" lang="fr">Français</a> <a href="../en/index.html" hreflang="en" lang="en">English</a> <a href="../es/index.html" hreflang="es" lang="es">Español</a> <a href="../it/index.html" hreflang="it" lang="it">Italiano</a> <a href="../pt/index.html" hreflang="pt" lang="pt">Português</a></p>
+  </div>
+  <nav aria-label="Fußzeile">
+    <a href="installieren.html">Installieren</a>
+    <a href="preise.html">Preise</a>
+    <a href="anleitungen.html">Anleitungen</a>
+    <a href="hilfe.html">Hilfe</a>
+    <a href="ueber-neora.html">Wer hinter Néora steckt</a>
+    <a href="../en/privacy.html" hreflang="en">Datenschutz (auf Englisch)</a>
+    <a href="../en/accessibility.html" hreflang="en">Barrierefreiheit (auf Englisch)</a>
+    <a href="../en/premium-terms.html" hreflang="en">Premium-Bedingungen (auf Englisch)</a>
+    <a href="../en/legal-notice.html" hreflang="en">Impressum (auf Englisch)</a>
+  </nav>
+</footer>
+<script src="../assets/mots-de.js"></script>
+<script src="../assets/site.js"></script>
+<script src="../assets/home.js"></script>
+<script src="../assets/tele.js"></script>
+</body>
+</html>

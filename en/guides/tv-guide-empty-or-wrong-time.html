@@ -3,31 +3,36 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>TV guide empty or an hour off? Fix XMLTV and EPG issues</title>
+<title>EPG not working? Fix an empty or wrong-time TV guide</title>
 <meta name="description" content="Programs an hour early, the wrong channel or an empty guide: where the problem comes from, how to read an XMLTV file and what to change.">
 <link rel="canonical" href="https://neoraplay.fr/en/guides/tv-guide-empty-or-wrong-time.html">
-<link rel="alternate" hreflang="en" href="https://neoraplay.fr/en/guides/tv-guide-empty-or-wrong-time.html">
 <link rel="alternate" hreflang="fr" href="https://neoraplay.fr/guides/guide-tv-vide-ou-decale.html">
+<link rel="alternate" hreflang="en" href="https://neoraplay.fr/en/guides/tv-guide-empty-or-wrong-time.html">
+<link rel="alternate" hreflang="de" href="https://neoraplay.fr/de/guides/epg-funktioniert-nicht.html">
+<link rel="alternate" hreflang="es" href="https://neoraplay.fr/es/guides/guia-epg-no-funciona.html">
+<link rel="alternate" hreflang="it" href="https://neoraplay.fr/it/guides/guida-tv-epg-vuota.html">
+<link rel="alternate" hreflang="pt" href="https://neoraplay.fr/pt/guides/epg-vazio-ou-horario-errado.html">
 <link rel="alternate" hreflang="x-default" href="https://neoraplay.fr/en/guides/tv-guide-empty-or-wrong-time.html">
 <meta name="theme-color" content="#111418">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Néora Play">
-<meta property="og:title" content="TV guide empty or an hour off? Fix XMLTV and EPG issues">
+<meta property="og:title" content="EPG not working? Fix an empty or wrong-time TV guide">
 <meta property="og:description" content="Programs an hour early, the wrong channel or an empty guide: where the problem comes from, how to read an XMLTV file and what to change.">
 <meta property="og:url" content="https://neoraplay.fr/en/guides/tv-guide-empty-or-wrong-time.html">
-<meta property="og:image" content="https://neoraplay.fr/assets/og.jpg">
+<meta property="og:image" content="https://neoraplay.fr/assets/og-en.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The Néora arch, framing a picture from a movie">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../assets/icon-180.png">
 <link rel="preload" href="../../assets/anton.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/roboto.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/site.css">
 <script>document.documentElement.lang='en';document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce),(max-height: 379px)').matches)document.documentElement.classList.add('anim')</script>
-
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"EPG not working? Fix an empty or wrong-time TV guide","description":"Programs an hour early, the wrong channel or an empty guide: where the problem comes from, how to read an XMLTV file and what to change.","inLanguage":"en","image":"https://neoraplay.fr/assets/og-en.jpg","datePublished":"2026-12-29","dateModified":"2026-12-30","author":{"@type":"Person","@id":"https://neoraplay.fr/#robin","name":"Robin Fuchs","url":"https://neoraplay.fr/en/about.html"},"mainEntityOfPage":"https://neoraplay.fr/en/guides/tv-guide-empty-or-wrong-time.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://neoraplay.fr/en/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://neoraplay.fr/en/guides.html"},{"@type":"ListItem","position":3,"name":"EPG not working? Fix an empty or wrong-time TV guide"}]}]}</script>
 </head>
 <body class="sub">
 <a class="skip" href="#contenu">Skip to content</a>
@@ -38,7 +43,7 @@
     <a href="../pricing.html">Pricing</a>
     <a href="../guides.html" aria-current="true">Guides</a>
     <a href="../help.html">Help</a>
-    <a class="lang" href="../../guides/guide-tv-vide-ou-decale.html" hreflang="fr" lang="fr"><span aria-hidden="true">FR</span><span class="vh">Français</span></a>
+    <details class="langue"><summary aria-label="Language: English">EN</summary><div><a href="../../guides/guide-tv-vide-ou-decale.html" hreflang="fr" lang="fr">Français</a><a href="../../de/guides/epg-funktioniert-nicht.html" hreflang="de" lang="de">Deutsch</a><a href="../../es/guides/guia-epg-no-funciona.html" hreflang="es" lang="es">Español</a><a href="../../it/guides/guida-tv-epg-vuota.html" hreflang="it" lang="it">Italiano</a><a href="../../pt/guides/epg-vazio-ou-horario-errado.html" hreflang="pt" lang="pt">Português</a></div></details>
     <a class="btn glass" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Den-tv-guide-empty-or-wrong-time">Get it on Google Play</a>
   </nav>
   <button class="burger disc" id="burger" type="button" aria-label="Open the menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
@@ -52,18 +57,18 @@
     <a href="../guides.html" aria-current="true">Guides</a>
     <a href="../help.html">Help</a>
     <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Den-tv-guide-empty-or-wrong-time">Get it on Google Play</a>
-    <a class="lang" href="../../guides/guide-tv-vide-ou-decale.html" hreflang="fr" lang="fr">Français</a>
+    <p class="langues"><a href="../../guides/guide-tv-vide-ou-decale.html" hreflang="fr" lang="fr">Français</a> <a href="../../de/guides/epg-funktioniert-nicht.html" hreflang="de" lang="de">Deutsch</a> <a href="../../es/guides/guia-epg-no-funciona.html" hreflang="es" lang="es">Español</a> <a href="../../it/guides/guida-tv-epg-vuota.html" hreflang="it" lang="it">Italiano</a> <a href="../../pt/guides/epg-vazio-ou-horario-errado.html" hreflang="pt" lang="pt">Português</a></p>
   </nav>
 </div>
 <main id="contenu">
-  <header class="page-head pic ecran" style="--tint:110 150 170"><div class="arche" aria-hidden="true"><div class="in"><img src="../../assets/img/a-orage.webp" width="720" height="940" alt="" decoding="async" fetchpriority="high"></div><svg class="trace" viewBox="0 0 720 940" preserveAspectRatio="none"><path pathLength="1" vector-effect="non-scaling-stroke" d="M1 922V360a359 359 0 0 1 718 0v562a18 18 0 0 1-18 18H19a18 18 0 0 1-18-18"/></svg><i class="pt"></i></div>
+  <header class="page-head pic ecran" style="--tint:110 150 170"><div class="arche" aria-hidden="true"><div class="in"><picture><source media="(min-width: 901px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img src="../../assets/img/a-orage.webp" width="720" height="940" alt="" decoding="async" fetchpriority="high"></picture></div><svg class="trace" viewBox="0 0 720 940" preserveAspectRatio="none"><path pathLength="1" vector-effect="non-scaling-stroke" d="M1 922V360a359 359 0 0 1 718 0v562a18 18 0 0 1-18 18H19a18 18 0 0 1-18-18"/></svg><i class="pt"></i></div>
     <h1 aria-label="TV guide empty or at the wrong time"><span class="w"><i>TV</i></span> <span class="w"><i>guide</i></span> <span class="w"><i>empty</i></span> <span class="w"><i>or</i></span> <span class="w"><i>at</i></span> <span class="w"><i>the</i></span> <span class="w"><i>wrong</i></span> <span class="w"><i>time</i></span></h1>
     <p>The guide lists the movie an hour early, shows another channel’s programs, or shows nothing at all. Those are three
     different problems, with three different fixes. Start by finding out which one is yours.</p>
-  <div class="tv"><img src="../../assets/img/tv-programmes-en.webp" srcset="../../assets/img/tv-programmes-en-m.webp 960w, ../../assets/img/tv-programmes-en.webp 1920w" sizes="(max-width: 900px) 92vw, 56vw" width="1920" height="1080" alt="The Néora Play TV guide: one row per channel, and the current time" decoding="async" fetchpriority="high"></div></header>
+  <div class="tv"><picture><source media="(max-width: 900px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img src="../../assets/img/tv-programmes-en.webp" srcset="../../assets/img/tv-programmes-en-m.webp 960w, ../../assets/img/tv-programmes-en.webp 1920w" sizes="56vw" width="1920" height="1080" alt="The Néora Play TV guide: one row per channel, and the current time" decoding="async" fetchpriority="high"></picture></div></header>
   <div class="article">
     <nav class="toc" aria-label="Contents">
-      <a href="#s1">Where do the listings come from?</a>
+      <a href="#s1">What is the EPG?</a>
       <a href="#s2">Early or late</a>
       <a href="#s3">Wrong programs</a>
       <a href="#s4">Empty guide</a>
@@ -76,9 +81,9 @@
       <section class="step rv" id="s1">
         <div class="n" aria-hidden="true"></div>
         <div>
-          <h2>Where do the listings come from?</h2>
-          <p>Channels and programs arrive by two separate routes. The M3U playlist gives the channels. A second file, in the
-          XMLTV format, gives the programs. This is the EPG (electronic program guide). Here is what one program looks
+          <h2>What is the EPG?</h2>
+          <p>It’s the TV guide: the grid that says what’s on, and when. EPG stands for “electronic program guide.” Channels and programs arrive by two separate routes. The M3U playlist gives the channels. A second file, in the
+          XMLTV format, gives the programs. Here is what one program looks
           like in that file:</p>
           <pre tabindex="0"><code>&lt;programme channel="local.tv"
   start="20270104210000 -0500"
@@ -178,6 +183,15 @@
         <div class="n" aria-hidden="true"></div>
         <div>
           <h2>Common questions</h2>
+          <h3>How do I add an EPG to my IPTV?</h3>
+          <p>With a login, it usually arrives by itself. With an M3U playlist, ask your provider for its XMLTV address and paste it in
+          <strong>My subscriptions</strong>, your subscription, <strong>Edit</strong>.</p>
+          <h3>What does “time shift” mean?</h3>
+          <p>Moving the time. Depending on the app, it’s either correcting the hour of the guide, or watching a channel later than it
+          airs. In Néora, the first is called <strong>Guide time shift</strong>.</p>
+          <h3>“No information” on a single channel</h3>
+          <p>Its ID is missing from the guide. <a href="#s3">Link it by hand</a>, or accept that it has none: many small channels publish
+          no listings.</p>
           <h3>What is the difference between M3U and XMLTV?</h3>
           <p>The M3U playlist says where the channels are. The XMLTV guide says what they air and when. Channels play without a guide, but it’s less convenient.</p>
           <h3>Why does the guide stop after a few days?</h3>
@@ -191,7 +205,7 @@
   </div>
   <div class="sign">
     <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Den-tv-guide-empty-or-wrong-time">Get it on Google Play</a>
-    <p>Published by <a href="../about.html">Robin Fuchs, creator of Néora Play</a>. Updated <time datetime="2026-12-29">December 29, 2026</time>.</p>
+    <p>Published by <a href="../about.html">Robin Fuchs, creator of Néora Play</a>. Updated <time datetime="2026-12-30">December 30, 2026</time>.</p>
   </div>
   <a class="next" href="../guides/jellyfin-android-tv.html"><div><small>Next guide</small><b>Jellyfin on Android TV</b></div><div class="arche" aria-hidden="true"><div class="in"><img src="../../assets/img/a-chateau.webp" width="720" height="940" alt="" decoding="async" loading="lazy"></div><i class="pt"></i></div></a>
 </main>
@@ -201,6 +215,7 @@
     <p>Néora provides no content: no channels, no movies, no series.</p>
     <p>Publisher: Robin Fuchs EI, France. This site uses no cookies and no analytics. The link to Google Play tells Google which page it came from, to count installs.</p>
     <p class="marks">Android TV, Google TV, Google Play and Google Cast are trademarks of Google LLC. Jellyfin is an independent project, not affiliated with Néora.</p>
+  <p class="langues"><span class="vh">Language:</span><a href="../../guides/guide-tv-vide-ou-decale.html" hreflang="fr" lang="fr">Français</a> <a href="../../de/guides/epg-funktioniert-nicht.html" hreflang="de" lang="de">Deutsch</a> <a href="../../es/guides/guia-epg-no-funciona.html" hreflang="es" lang="es">Español</a> <a href="../../it/guides/guida-tv-epg-vuota.html" hreflang="it" lang="it">Italiano</a> <a href="../../pt/guides/epg-vazio-ou-horario-errado.html" hreflang="pt" lang="pt">Português</a></p>
   </div>
   <nav aria-label="Footer">
     <a href="../install.html">Install</a>
@@ -212,7 +227,6 @@
     <a href="../accessibility.html">Accessibility</a>
     <a href="../premium-terms.html">Premium terms</a>
     <a href="../legal-notice.html">Legal notice</a>
-    <a class="lang" href="../../guides/guide-tv-vide-ou-decale.html" hreflang="fr" lang="fr">Français</a>
   </nav>
 </footer>
 <script src="../../assets/site.js"></script>

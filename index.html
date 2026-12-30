@@ -8,6 +8,10 @@
 <link rel="canonical" href="https://neoraplay.fr/">
 <link rel="alternate" hreflang="fr" href="https://neoraplay.fr/">
 <link rel="alternate" hreflang="en" href="https://neoraplay.fr/en/">
+<link rel="alternate" hreflang="de" href="https://neoraplay.fr/de/">
+<link rel="alternate" hreflang="es" href="https://neoraplay.fr/es/">
+<link rel="alternate" hreflang="it" href="https://neoraplay.fr/it/">
+<link rel="alternate" hreflang="pt" href="https://neoraplay.fr/pt/">
 <link rel="alternate" hreflang="x-default" href="https://neoraplay.fr/en/">
 <meta name="theme-color" content="#111418">
 <meta property="og:type" content="website">
@@ -21,13 +25,14 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="L’arche de Néora, ouverte sur l’image d’un film">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
 <link rel="preload" href="assets/anton.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/roboto.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
 <script>document.documentElement.lang='fr';document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce),(max-height: 379px)').matches)document.documentElement.classList.add('anim')</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Néora Play","operatingSystem":"Android","applicationCategory":"MultimediaApplication","inLanguage":"fr","description":"Lecteur français pour vos listes M3U et votre serveur Jellyfin, sur Android TV, Google TV, téléphone et tablette. Sans publicité. Aucun contenu fourni.","url":"https://neoraplay.fr/","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Person","name":"Robin Fuchs"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://neoraplay.fr/#site","name":"Néora Play","alternateName":["Neora Play","neoraplay.fr"],"url":"https://neoraplay.fr/","publisher":{"@id":"https://neoraplay.fr/#robin"}},{"@type":"SoftwareApplication","@id":"https://neoraplay.fr/#app","name":"Néora Play","alternateName":"Neora Play","operatingSystem":"Android","applicationCategory":"MultimediaApplication","inLanguage":"fr","description":"Lecteur français pour vos listes M3U et votre serveur Jellyfin, sur Android TV, Google TV, téléphone et tablette. Sans publicité. Aucun contenu fourni.","url":"https://neoraplay.fr/","image":"https://neoraplay.fr/assets/icon-192.png","installUrl":"https://play.google.com/store/apps/details?id=com.neora.player","sameAs":"https://play.google.com/store/apps/details?id=com.neora.player","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@id":"https://neoraplay.fr/#robin"}},{"@type":"Person","@id":"https://neoraplay.fr/#robin","name":"Robin Fuchs","url":"https://neoraplay.fr/a-propos.html"}]}</script>
 </head>
 <body class="home">
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -38,7 +43,7 @@
     <a href="prix.html">Prix</a>
     <a href="guides.html">Guides</a>
     <a href="aide.html">Aide</a>
-    <a class="lang" href="en/index.html" hreflang="en" lang="en"><span aria-hidden="true">EN</span><span class="vh">English</span></a>
+    <details class="langue"><summary aria-label="Langue : Français">FR</summary><div><a href="en/index.html" hreflang="en" lang="en">English</a><a href="de/index.html" hreflang="de" lang="de">Deutsch</a><a href="es/index.html" hreflang="es" lang="es">Español</a><a href="it/index.html" hreflang="it" lang="it">Italiano</a><a href="pt/index.html" hreflang="pt" lang="pt">Português</a></div></details>
     <a class="btn glass" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Daccueil">Voir sur Google Play</a>
   </nav>
   <button class="burger disc" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
@@ -52,7 +57,7 @@
     <a href="guides.html">Guides</a>
     <a href="aide.html">Aide</a>
     <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Daccueil">Voir sur Google Play</a>
-    <a class="lang" href="en/index.html" hreflang="en" lang="en">English</a>
+    <p class="langues"><a href="en/index.html" hreflang="en" lang="en">English</a> <a href="de/index.html" hreflang="de" lang="de">Deutsch</a> <a href="es/index.html" hreflang="es" lang="es">Español</a> <a href="it/index.html" hreflang="it" lang="it">Italiano</a> <a href="pt/index.html" hreflang="pt" lang="pt">Português</a></p>
   </nav>
 </div>
 <main id="contenu">
@@ -70,7 +75,7 @@
       </div>
       <div class="copy" id="copy">
         <h1 aria-label="Le lecteur TV premium, français, qui ne sait rien de vous."><span class="w"><i>Le</i></span> <span class="w"><i>lecteur</i></span> <span class="w"><i>TV</i></span><br class="bd" /> <span class="w"><i>premium,</i></span> <span class="w"><i>français,</i></span><br class="bd" /> <span class="w"><i>qui</i></span> <span class="w"><i>ne</i></span> <span class="w"><i>sait</i></span> <span class="w"><i>rien</i></span><br class="bd" /> <span class="w"><i>de</i></span> <span class="w"><i>vous</i></span><span class="dot-end now" aria-hidden="true"></span></h1>
-        <p class="lead">Néora ne fournit aucun contenu : ni chaîne, ni film, ni série.<span>Il lit votre abonnement TV, votre liste M3U ou votre serveur Jellyfin, sur Android TV, Google TV, téléphone et tablette.</span></p>
+        <p class="lead">Néora ne fournit aucun contenu : ni chaîne, ni film, ni série.<span>C’est un lecteur IPTV : il lit votre abonnement TV, votre liste M3U ou votre serveur Jellyfin, sur Android TV, Google TV, téléphone et tablette.</span></p>
         <a class="btn big" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Daccueil">Voir sur Google Play</a>
       </div>
       <div class="stage" id="stage">
@@ -105,7 +110,7 @@
         <img data-src="assets/img/fond-1003.webp" data-m="assets/img/fond-1003-m.webp" width="1672" height="941" alt="" decoding="async" />
         <img data-src="assets/img/fond-1004.webp" data-m="assets/img/fond-1004-m.webp" width="1672" height="941" alt="" decoding="async" />
       </div>
-      <div class="films" id="films">
+      <div class="films" id="films" data-nosnippet>
         <p class="film on"><b>Ligne de Feu</b><em>2021 · ★ 8,9 · Action, Aventure</em><span>Pompière depuis vingt ans, Léa Marchal affronte l’incendie qui menace sa vallée natale, et l’homme qui l’a allumé.</span></p>
         <p class="film"><b>Opération Minuit</b><em>2015 · ★ 8,1 · Action, Thriller</em><span>Un convoi disparaît sans laisser de trace. Une équipe d’élite a une nuit pour le retrouver.</span></p>
         <p class="film"><b>Échappée Sauvage</b><em>2018 · ★ 7,8 · Action, Thriller</em><span>Deux frères traversent les Alpes à pied pour retrouver leur père, poursuivis par ceux qui veulent qu’il reste introuvable.</span></p>
@@ -115,7 +120,7 @@
         <p class="film"><b>Le Dernier Convoi</b><em>2022 · ★ 7,3 · Action, Aventure</em><span>Six camions, trois frontières et une cargaison que personne ne doit ouvrir. Pour Sam, c’est le dernier voyage.</span></p>
         <p class="film"><b>Point de Rupture</b><em>2016 · ★ 6,5 · Action, Thriller</em><span>Négociatrice hors pair, Claire Voss a quatre heures pour convaincre un homme qui n’a plus rien à perdre.</span></p>
       </div>
-      <div class="railbox">
+      <div class="railbox" data-nosnippet>
         <div class="lane" id="lane"><ul class="rail" id="rail" aria-hidden="true" tabindex="-1">
           <li class="poster on"><img src="assets/img/affiche-1001.webp" width="480" height="720" alt="" loading="lazy" decoding="async" /><b>Ligne de Feu</b><i class="sheen"></i></li>
           <li class="poster"><img src="assets/img/affiche-1002.webp" width="480" height="720" alt="" loading="lazy" decoding="async" /><b>Opération Minuit</b><i class="sheen"></i></li>
@@ -144,7 +149,7 @@
         <h2>Le guide TV, heure par heure</h2>
         <p>Revoyez un programme quand votre fournisseur le propose.</p>
       </div>
-      <div class="hours">
+      <div class="hours" data-nosnippet>
         <ol class="hrows" id="hrows">
           <li class="hrow on">
             <div class="hour"><b>18:19</b><small>EN DIRECT</small></div>
@@ -340,6 +345,7 @@
     <p>Néora ne fournit aucun contenu : ni chaîne, ni film, ni série.</p>
     <p>Éditeur : Robin Fuchs EI, France. Ce site n’utilise ni cookie ni outil de mesure d’audience. Le lien vers Google Play dit à Google de quelle page il vient, pour compter les installations.</p>
     <p class="marks">Android TV, Google TV, Google Play et Google Cast sont des marques de Google LLC. Jellyfin est un projet indépendant, sans lien avec Néora.</p>
+  <p class="langues"><span class="vh">Langue :</span><a href="en/index.html" hreflang="en" lang="en">English</a> <a href="de/index.html" hreflang="de" lang="de">Deutsch</a> <a href="es/index.html" hreflang="es" lang="es">Español</a> <a href="it/index.html" hreflang="it" lang="it">Italiano</a> <a href="pt/index.html" hreflang="pt" lang="pt">Português</a></p>
   </div>
   <nav aria-label="Pied de page">
     <a href="installer.html">Installer</a>
@@ -351,7 +357,6 @@
     <a href="accessibilite.html">Accessibilité</a>
     <a href="conditions-premium.html">Conditions de Premium</a>
     <a href="mentions-legales.html">Mentions légales</a>
-    <a class="lang" href="en/index.html" hreflang="en" lang="en">English</a>
   </nav>
 </footer>
 <script src="assets/site.js"></script>

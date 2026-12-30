@@ -6,8 +6,12 @@
 <title>Néora Play: IPTV and M3U player for Android TV</title>
 <meta name="description" content="A TV player for your M3U playlists and your Jellyfin server, on Android TV, Google TV, phone and tablet. No ads. No content provided.">
 <link rel="canonical" href="https://neoraplay.fr/en/">
-<link rel="alternate" hreflang="en" href="https://neoraplay.fr/en/">
 <link rel="alternate" hreflang="fr" href="https://neoraplay.fr/">
+<link rel="alternate" hreflang="en" href="https://neoraplay.fr/en/">
+<link rel="alternate" hreflang="de" href="https://neoraplay.fr/de/">
+<link rel="alternate" hreflang="es" href="https://neoraplay.fr/es/">
+<link rel="alternate" hreflang="it" href="https://neoraplay.fr/it/">
+<link rel="alternate" hreflang="pt" href="https://neoraplay.fr/pt/">
 <link rel="alternate" hreflang="x-default" href="https://neoraplay.fr/en/">
 <meta name="theme-color" content="#111418">
 <meta property="og:type" content="website">
@@ -16,18 +20,19 @@
 <meta property="og:title" content="Néora Play: IPTV and M3U player for Android TV">
 <meta property="og:description" content="A TV player for your M3U playlists and your Jellyfin server, on Android TV, Google TV, phone and tablet. No ads. No content provided.">
 <meta property="og:url" content="https://neoraplay.fr/en/">
-<meta property="og:image" content="https://neoraplay.fr/assets/og.jpg">
+<meta property="og:image" content="https://neoraplay.fr/assets/og-en.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The Néora arch, framing a picture from a movie">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/icon-180.png">
 <link rel="preload" href="../assets/anton.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/roboto.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/site.css">
 <script>document.documentElement.lang='en';document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce),(max-height: 379px)').matches)document.documentElement.classList.add('anim')</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Néora Play","operatingSystem":"Android","applicationCategory":"MultimediaApplication","inLanguage":"en","description":"A TV player for your M3U playlists and your Jellyfin server, on Android TV, Google TV, phone and tablet. No ads. No content provided.","url":"https://neoraplay.fr/en/","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Person","name":"Robin Fuchs"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://neoraplay.fr/#app","name":"Néora Play","alternateName":"Neora Play","operatingSystem":"Android","applicationCategory":"MultimediaApplication","inLanguage":"en","description":"A TV player for your M3U playlists and your Jellyfin server, on Android TV, Google TV, phone and tablet. No ads. No content provided.","url":"https://neoraplay.fr/en/","image":"https://neoraplay.fr/assets/icon-192.png","installUrl":"https://play.google.com/store/apps/details?id=com.neora.player","sameAs":"https://play.google.com/store/apps/details?id=com.neora.player","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@id":"https://neoraplay.fr/#robin"}},{"@type":"Person","@id":"https://neoraplay.fr/#robin","name":"Robin Fuchs","url":"https://neoraplay.fr/en/about.html"}]}</script>
 </head>
 <body class="home">
 <a class="skip" href="#contenu">Skip to content</a>
@@ -38,7 +43,7 @@
     <a href="pricing.html">Pricing</a>
     <a href="guides.html">Guides</a>
     <a href="help.html">Help</a>
-    <a class="lang" href="../index.html" hreflang="fr" lang="fr"><span aria-hidden="true">FR</span><span class="vh">Français</span></a>
+    <details class="langue"><summary aria-label="Language: English">EN</summary><div><a href="../index.html" hreflang="fr" lang="fr">Français</a><a href="../de/index.html" hreflang="de" lang="de">Deutsch</a><a href="../es/index.html" hreflang="es" lang="es">Español</a><a href="../it/index.html" hreflang="it" lang="it">Italiano</a><a href="../pt/index.html" hreflang="pt" lang="pt">Português</a></div></details>
     <a class="btn glass" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Den">Get it on Google Play</a>
   </nav>
   <button class="burger disc" id="burger" type="button" aria-label="Open the menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
@@ -52,7 +57,7 @@
     <a href="guides.html">Guides</a>
     <a href="help.html">Help</a>
     <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Den">Get it on Google Play</a>
-    <a class="lang" href="../index.html" hreflang="fr" lang="fr">Français</a>
+    <p class="langues"><a href="../index.html" hreflang="fr" lang="fr">Français</a> <a href="../de/index.html" hreflang="de" lang="de">Deutsch</a> <a href="../es/index.html" hreflang="es" lang="es">Español</a> <a href="../it/index.html" hreflang="it" lang="it">Italiano</a> <a href="../pt/index.html" hreflang="pt" lang="pt">Português</a></p>
   </nav>
 </div>
 <main id="contenu">
@@ -70,7 +75,7 @@
       </div>
       <div class="copy" id="copy">
         <h1 aria-label="The premium TV player that knows nothing about you."><span class="w"><i>The</i></span> <span class="w"><i>premium</i></span><br class="bd" /> <span class="w"><i>TV</i></span> <span class="w"><i>player</i></span> <span class="w"><i>that</i></span><br class="bd" /> <span class="w"><i>knows</i></span> <span class="w"><i>nothing</i></span><br class="bd" /> <span class="w"><i>about</i></span> <span class="w"><i>you</i></span><span class="dot-end now" aria-hidden="true"></span></h1>
-        <p class="lead">Néora provides no content: no channels, no movies, no series.<span>It plays your TV subscription, your M3U playlist or your Jellyfin server, on Android TV, Google TV, phone and tablet.</span></p>
+        <p class="lead">Néora provides no content: no channels, no movies, no series.<span>It’s an IPTV player: it plays your TV subscription, your M3U playlist or your Jellyfin server, on Android TV, Google TV, phone and tablet.</span></p>
         <a class="btn big" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Den">Get it on Google Play</a>
       </div>
       <div class="stage" id="stage">
@@ -105,7 +110,7 @@
         <img data-src="../assets/img/fond-1003.webp" data-m="../assets/img/fond-1003-m.webp" width="1672" height="941" alt="" decoding="async" />
         <img data-src="../assets/img/fond-1004.webp" data-m="../assets/img/fond-1004-m.webp" width="1672" height="941" alt="" decoding="async" />
       </div>
-      <div class="films" id="films">
+      <div class="films" id="films" data-nosnippet>
         <p class="film on"><b>Line of Fire</b><em>2021 · ★ 8.9 · Action, Adventure</em><span>A firefighter for twenty years, Léa Marchal faces the blaze threatening her home valley, and the man who started it.</span></p>
         <p class="film"><b>Operation Midnight</b><em>2015 · ★ 8.1 · Action, Thriller</em><span>A convoy vanishes without a trace. An elite team has one night to find it.</span></p>
         <p class="film"><b>Wild Escape</b><em>2018 · ★ 7.8 · Action, Thriller</em><span>Two brothers cross the Alps on foot to find their father, chased by those who want him to stay lost.</span></p>
@@ -115,7 +120,7 @@
         <p class="film"><b>The Last Convoy</b><em>2022 · ★ 7.3 · Action, Adventure</em><span>Six trucks, three borders and a cargo no one must open. For Sam, it’s the last run.</span></p>
         <p class="film"><b>Breaking Point</b><em>2016 · ★ 6.5 · Action, Thriller</em><span>A gifted negotiator, Claire Voss has four hours to talk down a man with nothing left to lose.</span></p>
       </div>
-      <div class="railbox">
+      <div class="railbox" data-nosnippet>
         <div class="lane" id="lane"><ul class="rail" id="rail" aria-hidden="true" tabindex="-1">
           <li class="poster on"><img src="../assets/img/affiche-1001.webp" width="480" height="720" alt="" loading="lazy" decoding="async" /><b>Line of Fire</b><i class="sheen"></i></li>
           <li class="poster"><img src="../assets/img/affiche-1002.webp" width="480" height="720" alt="" loading="lazy" decoding="async" /><b>Operation Midnight</b><i class="sheen"></i></li>
@@ -144,7 +149,7 @@
         <h2>The TV guide, hour by hour</h2>
         <p>Watch a program after it has aired, if your provider offers it.</p>
       </div>
-      <div class="hours">
+      <div class="hours" data-nosnippet>
         <ol class="hrows" id="hrows">
           <li class="hrow on">
             <div class="hour"><b>18:19</b><small>LIVE</small></div>
@@ -340,6 +345,7 @@
     <p>Néora provides no content: no channels, no movies, no series.</p>
     <p>Publisher: Robin Fuchs EI, France. This site uses no cookies and no analytics. The link to Google Play tells Google which page it came from, to count installs.</p>
     <p class="marks">Android TV, Google TV, Google Play and Google Cast are trademarks of Google LLC. Jellyfin is an independent project, not affiliated with Néora.</p>
+  <p class="langues"><span class="vh">Language:</span><a href="../index.html" hreflang="fr" lang="fr">Français</a> <a href="../de/index.html" hreflang="de" lang="de">Deutsch</a> <a href="../es/index.html" hreflang="es" lang="es">Español</a> <a href="../it/index.html" hreflang="it" lang="it">Italiano</a> <a href="../pt/index.html" hreflang="pt" lang="pt">Português</a></p>
   </div>
   <nav aria-label="Footer">
     <a href="install.html">Install</a>
@@ -351,7 +357,6 @@
     <a href="accessibility.html">Accessibility</a>
     <a href="premium-terms.html">Premium terms</a>
     <a href="legal-notice.html">Legal notice</a>
-    <a class="lang" href="../index.html" hreflang="fr" lang="fr">Français</a>
   </nav>
 </footer>
 <script src="../assets/site.js"></script>

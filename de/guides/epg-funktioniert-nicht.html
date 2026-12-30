@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>EPG funktioniert nicht? TV-Programm leer oder verschoben</title>
+<meta name="description" content="Sendungen eine Stunde zu früh, falscher Sender oder EPG leer: Woher der Fehler kommt, wie du eine XMLTV-Datei liest und was du ändern musst.">
+<link rel="canonical" href="https://neoraplay.fr/de/guides/epg-funktioniert-nicht.html">
+<link rel="alternate" hreflang="fr" href="https://neoraplay.fr/guides/guide-tv-vide-ou-decale.html">
+<link rel="alternate" hreflang="en" href="https://neoraplay.fr/en/guides/tv-guide-empty-or-wrong-time.html">
+<link rel="alternate" hreflang="de" href="https://neoraplay.fr/de/guides/epg-funktioniert-nicht.html">
+<link rel="alternate" hreflang="es" href="https://neoraplay.fr/es/guides/guia-epg-no-funciona.html">
+<link rel="alternate" hreflang="it" href="https://neoraplay.fr/it/guides/guida-tv-epg-vuota.html">
+<link rel="alternate" hreflang="pt" href="https://neoraplay.fr/pt/guides/epg-vazio-ou-horario-errado.html">
+<link rel="alternate" hreflang="x-default" href="https://neoraplay.fr/en/guides/tv-guide-empty-or-wrong-time.html">
+<meta name="theme-color" content="#111418">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="Néora Play">
+<meta property="og:title" content="EPG funktioniert nicht? TV-Programm leer oder verschoben">
+<meta property="og:description" content="Sendungen eine Stunde zu früh, falscher Sender oder EPG leer: Woher der Fehler kommt, wie du eine XMLTV-Datei liest und was du ändern musst.">
+<meta property="og:url" content="https://neoraplay.fr/de/guides/epg-funktioniert-nicht.html">
+<meta property="og:image" content="https://neoraplay.fr/assets/og-de.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Der Bogen von Néora, dahinter ein Bild aus einem Film">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/icon-180.png">
+<link rel="preload" href="../../assets/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/roboto.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css">
+<script>document.documentElement.lang='de';document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce),(max-height: 379px)').matches)document.documentElement.classList.add('anim')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"EPG funktioniert nicht? TV-Programm leer oder verschoben","description":"Sendungen eine Stunde zu früh, falscher Sender oder EPG leer: Woher der Fehler kommt, wie du eine XMLTV-Datei liest und was du ändern musst.","inLanguage":"de","image":"https://neoraplay.fr/assets/og-de.jpg","datePublished":"2026-12-29","dateModified":"2026-12-30","author":{"@type":"Person","@id":"https://neoraplay.fr/#robin","name":"Robin Fuchs","url":"https://neoraplay.fr/de/ueber-neora.html"},"mainEntityOfPage":"https://neoraplay.fr/de/guides/epg-funktioniert-nicht.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://neoraplay.fr/de/"},{"@type":"ListItem","position":2,"name":"Anleitungen","item":"https://neoraplay.fr/de/anleitungen.html"},{"@type":"ListItem","position":3,"name":"EPG funktioniert nicht? TV-Programm leer oder verschoben"}]}]}</script>
+</head>
+<body class="sub">
+<a class="skip" href="#contenu">Zum Inhalt springen</a>
+<header class="nav" id="nav">
+  <a class="brand" href="../index.html" aria-label="Néora Play, Startseite"><svg viewBox="90.5 111.5 325 325" aria-hidden="true" fill="none"><path class="arc" pathLength="1" d="M166 390V276a76 76 0 0 1 152 0v114" stroke="#EEEFE9" stroke-width="58" stroke-linecap="round"/><circle class="ring" cx="338" cy="160" r="50" stroke="#D6F465" stroke-opacity=".35" stroke-width="7"/><circle class="dot" cx="338" cy="160" r="31" fill="#D6F465"/></svg><b>NÉORA</b><small>PLAY</small></a>
+  <nav class="links" aria-label="Seiten">
+    <a href="../installieren.html">Installieren</a>
+    <a href="../preise.html">Preise</a>
+    <a href="../anleitungen.html" aria-current="true">Anleitungen</a>
+    <a href="../hilfe.html">Hilfe</a>
+    <details class="langue"><summary aria-label="Sprache: Deutsch">DE</summary><div><a href="../../guides/guide-tv-vide-ou-decale.html" hreflang="fr" lang="fr">Français</a><a href="../../en/guides/tv-guide-empty-or-wrong-time.html" hreflang="en" lang="en">English</a><a href="../../es/guides/guia-epg-no-funciona.html" hreflang="es" lang="es">Español</a><a href="../../it/guides/guida-tv-epg-vuota.html" hreflang="it" lang="it">Italiano</a><a href="../../pt/guides/epg-vazio-ou-horario-errado.html" hreflang="pt" lang="pt">Português</a></div></details>
+    <a class="btn glass" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dde-epg-funktioniert-nicht">Jetzt bei Google Play</a>
+  </nav>
+  <button class="burger disc" id="burger" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <div class="bar" id="bar" aria-hidden="true"><i></i><b></b></div>
+</header>
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menü">
+    <a href="../index.html">Startseite</a>
+    <a href="../installieren.html">Installieren</a>
+    <a href="../preise.html">Preise</a>
+    <a href="../anleitungen.html" aria-current="true">Anleitungen</a>
+    <a href="../hilfe.html">Hilfe</a>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dde-epg-funktioniert-nicht">Jetzt bei Google Play</a>
+    <p class="langues"><a href="../../guides/guide-tv-vide-ou-decale.html" hreflang="fr" lang="fr">Français</a> <a href="../../en/guides/tv-guide-empty-or-wrong-time.html" hreflang="en" lang="en">English</a> <a href="../../es/guides/guia-epg-no-funciona.html" hreflang="es" lang="es">Español</a> <a href="../../it/guides/guida-tv-epg-vuota.html" hreflang="it" lang="it">Italiano</a> <a href="../../pt/guides/epg-vazio-ou-horario-errado.html" hreflang="pt" lang="pt">Português</a></p>
+  </nav>
+</div>
+<main id="contenu">
+  <header class="page-head pic ecran" style="--tint:110 150 170"><div class="arche" aria-hidden="true"><div class="in"><picture><source media="(min-width: 901px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img src="../../assets/img/a-orage.webp" width="720" height="940" alt="" decoding="async" fetchpriority="high"></picture></div><svg class="trace" viewBox="0 0 720 940" preserveAspectRatio="none"><path pathLength="1" vector-effect="non-scaling-stroke" d="M1 922V360a359 359 0 0 1 718 0v562a18 18 0 0 1-18 18H19a18 18 0 0 1-18-18"/></svg><i class="pt"></i></div>
+    <h1 aria-label="TV-Programm (EPG) leer oder verschoben"><span class="w"><i>TV-Programm</i></span> <span class="w"><i>(EPG)</i></span> <span class="w"><i>leer</i></span> <span class="w"><i>oder</i></span> <span class="w"><i>verschoben</i></span></h1>
+    <p>Der Film steht eine Stunde zu früh im TV-Programm, ein Sender zeigt die Sendungen eines anderen, oder es ist gar nichts zu sehen. Das sind drei verschiedene Probleme mit drei verschiedenen Lösungen. Finde zuerst heraus, welches du hast.</p>
+  <div class="tv"><picture><source media="(max-width: 900px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img src="../../assets/img/tv-programmes-de.webp" srcset="../../assets/img/tv-programmes-de-m.webp 960w, ../../assets/img/tv-programmes-de.webp 1920w" sizes="56vw" width="1920" height="1080" alt="Das TV-Programm von Néora Play: eine Zeile pro Sender und die aktuelle Uhrzeit" decoding="async" fetchpriority="high"></picture></div></header>
+  <div class="article">
+    <nav class="toc" aria-label="Inhalt">
+      <a href="#s1">Was ist EPG?</a> <a href="#s2">Zu früh oder zu spät</a> <a href="#s3">Falsche Sendungen</a> <a href="#s4">Leeres TV-Programm</a> <a href="#s5">Mehrere XMLTV-Dateien</a> <a href="#s6">Wo du eine findest</a> <a href="#s7">Immer noch nicht gelöst?</a> <a href="#s8">Häufige Fragen</a>
+    </nav>
+    <div class="prose">
+      <section class="step rv" id="s1">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Was ist EPG?</h2>
+          <p>EPG ist das TV-Programm: die Übersicht, was wann läuft. Die Abkürzung steht für „Electronic Program Guide“, also elektronische Programmzeitschrift. Sender und Sendungen kommen auf zwei getrennten Wegen. Die M3U-Liste liefert die Sender. Eine zweite Datei im XMLTV-Format liefert die Sendungen. So sieht eine Sendung in dieser Datei aus:</p>
+          <pre tabindex="0"><code>&lt;programme channel="lokal.tv"
+  start="20270104210000 +0100"
+  stop="20270104223000 +0100"&gt;
+  &lt;title&gt;Die große Debatte&lt;/title&gt;
+&lt;/programme&gt;</code></pre>
+          <p>Dieses Beispiel ist erfunden. Zwei Angaben erklären fast alles andere.</p>
+          <ul>
+            <li><code>channel</code> ist die Kennung des Senders. Sie sollte mit der <code>tvg-id</code> in der M3U-Liste übereinstimmen. Tut sie das nicht, vergleicht Néora die Namen, rät aber nicht: Im Zweifel bleibt der Sender ohne Programm.</li>
+            <li><code>start</code> enthält Jahr, Monat, Tag und Uhrzeit, dann den Zeitunterschied zur Weltzeit (UTC). In Deutschland, Österreich und der Schweiz ist das im Winter <code>+0100</code> und im Sommer <code>+0200</code>.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="step rv" id="s2">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Alle Sendungen stehen zu früh oder zu spät</h2>
+          <p>Der Zeitunterschied zur Weltzeit ist falsch oder fehlt. Das passiert oft bei der Zeitumstellung oder wenn die XMLTV-Datei fehlerhaft ist.</p>
+          <ul>
+            <li>Prüfe zuerst die Uhrzeit des Fernsehers in seinen Einstellungen. Sie sollte automatisch eingestellt sein.</li>
+            <li>Öffne in Néora <strong>Meine Abos</strong>, dein Abo, <strong>Erweiterte Einstellungen</strong>, dann <strong>Programm-Zeitversatz</strong>.</li>
+            <li>Verschiebe das Programm um eine Stunde in eine Richtung. Sieh dir dabei einen Sender an, bei dem du weißt, was gerade läuft. Ist es schlimmer geworden, probiere die andere Richtung.</li>
+          </ul>
+          <p>Die Einstellung reicht von drei Stunden früher bis drei Stunden später, in Schritten von einer halben Stunde, und gilt für das ganze Abo. Ist nur ein Sender verschoben, ändere hier nichts, sonst stimmen alle anderen nicht mehr. Der nächste Punkt hilft dir dann weiter.</p>
+          <figure class="shot detail"><img src="../../assets/img/e-decalage-de.webp" width="880" height="1137" alt="Die Einstellung „Programm-Zeitversatz“ in Néora, von drei Stunden früher bis drei Stunden später" loading="lazy" decoding="async"></figure>
+        </div>
+      </section>
+      <section class="step rv" id="s3">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Ein Sender zeigt das Programm eines anderen</h2>
+          <p>Seine Kennung ist in der Liste oder im TV-Programm falsch. Du kannst ihn selbst mit dem richtigen Eintrag verknüpfen.</p>
+          <ul>
+            <li>Öffne <strong>Senderoptionen</strong>, dann <strong>Sendung aus dem TV-Programm</strong>.</li>
+            <li>Gib den Namen des Senders ein und wähle in der Liste den richtigen aus. Néora zeigt dir, was dort gerade läuft, damit du es prüfen kannst.</li>
+          </ul>
+          <p>Genauso gehst du vor, wenn ein Sender kein Programm hat, seine Nachbarn aber schon.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s4">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Das TV-Programm ist komplett leer</h2>
+          <p>Prüfe es in dieser Reihenfolge.</p>
+          <ul>
+            <li><strong>Dein Anbieter hat kein TV-Programm mitgeliefert.</strong> Das kommt bei manchen Listen vor. Frag deinen Anbieter nach einer XMLTV-Adresse und trag sie ein: <strong>Meine Abos</strong>, dein Abo, <strong>Bearbeiten</strong>. Schickt ein Anbieter die Sendungen Sender für Sender, zeigt Néora sie trotzdem an.</li>
+            <li><strong>Die Adresse antwortet nicht mehr.</strong> Öffne sie auf einem Computer. Entweder siehst du Text, der mit <code>&lt;?xml</code> beginnt, oder du erhältst eine komprimierte Datei, die auf <code>.gz</code> endet. Kommt eine Fehlerseite, gibt es die Datei dort nicht mehr. Dateien mit <code>.xz</code> liest Néora nicht.</li>
+            <li><strong>Die Datei ist veraltet.</strong> Sieh dir die Datumsangaben in <code>start</code> an. Liegen alle in der Vergangenheit, wird die Datei nicht mehr gepflegt.</li>
+            <li><strong>Die Kennungen passen nicht zusammen.</strong> Vergleiche eine <code>tvg-id</code> aus deiner Liste mit einem <code>channel</code> aus dem TV-Programm. Schon ein einziger abweichender Buchstabe kann reichen.</li>
+          </ul>
+          <p>Néora lädt das TV-Programm von selbst neu, nachts oder wenn du die App verlässt. Willst du nach einer Korrektur nicht warten: <strong>Meine Abos</strong>, dein Abo, <strong>Katalog aktualisieren</strong>.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s5">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Mehrere XMLTV-Dateien nutzen</h2>
+          <p>Eine Datei deckt die überregionalen Sender ab, eine andere die regionalen? Néora nimmt für ein einziges Abo mehrere XMLTV-Dateien an, dafür musst du nichts kaufen. Gib ihre Adressen im selben Feld ein, getrennt durch ein Leerzeichen. Danach kannst du Sender für Sender das richtige Programm wählen.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s6">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Wo finde ich eine XMLTV-Datei?</h2>
+          <p>Frag zuerst deinen Anbieter. Er weiß, welche Kennungen seine Sender haben, deshalb passt sein TV-Programm am ehesten.</p>
+          <p>Auch manche Websites veröffentlichen TV-Programme, zum Teil von Freiwilligen gepflegt. Achte darauf, wer dahintersteckt, ob das Programm aktuell ist und was die Nutzungsbedingungen erlauben. Néora liefert kein TV-Programm und empfiehlt auch keins.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s7">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Immer noch nicht gelöst?</h2>
+          <p>Hast du das Abo mit Zugangsdaten oder einem Link hinzugefügt, öffne <strong>Meine Abos</strong>, dein Abo, dann <strong>Abo prüfen</strong>. Néora prüft Verbindung, Anbieter und Konto und sagt dir, ob ein TV-Programm geladen ist. Auf dem Handy erstellt <strong>Ergebnis teilen</strong> eine Zusammenfassung ohne Adresse und ohne Zugangsdaten, die du deinem Anbieter schicken kannst.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s8">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Häufige Fragen</h2>
+          <h3>Wie füge ich EPG zu IPTV hinzu?</h3>
+          <p>Mit Zugangsdaten kommt es meistens von selbst. Bei einer M3U-Liste fragst du deinen Anbieter nach der XMLTV-Adresse und trägst sie ein: <strong>Meine Abos</strong>, dein Abo, <strong>Bearbeiten</strong>.</p>
+          <h3>Was bedeutet „Time Shift“?</h3>
+          <p>Die Zeit verschieben. Je nach App korrigierst du damit die Uhrzeit des TV-Programms, oder du schaust einen Sender später, als er sendet. In Néora heißt das Erste <strong>Programm-Zeitversatz</strong>.</p>
+          <h3>„Keine Informationen“ bei einem einzelnen Sender</h3>
+          <p>Seine Kennung fehlt im TV-Programm. <a href="#s3">Verknüpfe ihn von Hand</a>, oder nimm hin, dass er keins hat: Viele kleine Sender veröffentlichen kein Programm.</p>
+          <h3>Was ist der Unterschied zwischen M3U und XMLTV?</h3>
+          <p>Die M3U-Liste sagt, wo die Sender sind. Die XMLTV-Datei sagt, was sie wann zeigen. Sender laufen auch ohne TV-Programm, es ist nur weniger bequem.</p>
+          <h3>Warum hört das TV-Programm nach ein paar Tagen auf?</h3>
+          <p>Néora speichert höchstens die nächsten drei Tage, damit auch eine kleine TV-Box flüssig bleibt. Der Rest kommt mit der nächsten Aktualisierung.</p>
+          <h3>Muss ich das TV-Programm bei jeder Zeitumstellung anpassen?</h3>
+          <p>Nicht, wenn der Zeitunterschied zur Weltzeit darin stimmt. Ist er falsch, ändere an diesem Tag den Programm-Zeitversatz und sag deinem Anbieter Bescheid.</p>
+        </div>
+      </section>
+    </div>
+  </div>
+  <div class="sign">
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dde-epg-funktioniert-nicht">Jetzt bei Google Play</a>
+    <p>Veröffentlicht von <a href="../ueber-neora.html">Robin Fuchs, dem Macher von Néora Play</a>. Aktualisiert am <time datetime="2026-12-30">30. Dezember 2026</time>.</p>
+  </div>
+  <a class="next" href="../guides/jellyfin-android-tv.html"><div><small>Nächste Anleitung</small><b>Jellyfin auf Android TV</b></div><div class="arche" aria-hidden="true"><div class="in"><img src="../../assets/img/a-chateau.webp" width="720" height="940" alt="" decoding="async" loading="lazy"></div><i class="pt"></i></div></a>
+</main>
+
+<footer>
+  <div class="foot-a">
+    <p>Néora liefert keine Inhalte: keine Sender, keine Filme, keine Serien.</p>
+    <p>Herausgeber: Robin Fuchs EI, Frankreich. Diese Website nutzt keine Cookies und keine Analyse-Tools. Der Link zu Google Play teilt Google mit, von welcher Seite er kommt, damit Installationen gezählt werden können.</p>
+    <p class="marks">Android TV, Google TV, Google Play und Google Cast sind Marken von Google LLC. Jellyfin ist ein unabhängiges Projekt und steht in keiner Verbindung zu Néora.</p>
+  <p class="langues"><span class="vh">Sprache:</span><a href="../../guides/guide-tv-vide-ou-decale.html" hreflang="fr" lang="fr">Français</a> <a href="../../en/guides/tv-guide-empty-or-wrong-time.html" hreflang="en" lang="en">English</a> <a href="../../es/guides/guia-epg-no-funciona.html" hreflang="es" lang="es">Español</a> <a href="../../it/guides/guida-tv-epg-vuota.html" hreflang="it" lang="it">Italiano</a> <a href="../../pt/guides/epg-vazio-ou-horario-errado.html" hreflang="pt" lang="pt">Português</a></p>
+  </div>
+  <nav aria-label="Fußzeile">
+    <a href="../installieren.html">Installieren</a>
+    <a href="../preise.html">Preise</a>
+    <a href="../anleitungen.html">Anleitungen</a>
+    <a href="../hilfe.html">Hilfe</a>
+    <a href="../ueber-neora.html">Wer hinter Néora steckt</a>
+    <a href="../../en/privacy.html" hreflang="en">Datenschutz (auf Englisch)</a>
+    <a href="../../en/accessibility.html" hreflang="en">Barrierefreiheit (auf Englisch)</a>
+    <a href="../../en/premium-terms.html" hreflang="en">Premium-Bedingungen (auf Englisch)</a>
+    <a href="../../en/legal-notice.html" hreflang="en">Impressum (auf Englisch)</a>
+  </nav>
+</footer>
+<script src="../../assets/mots-de.js"></script>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

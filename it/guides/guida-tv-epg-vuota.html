@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>L’EPG non funziona? Guida TV vuota o sfasata, cosa fare</title>
+<meta name="description" content="Programmi in anticipo di un’ora, canale sbagliato o guida vuota: da dove viene il problema, come leggere un file XMLTV e cosa cambiare.">
+<link rel="canonical" href="https://neoraplay.fr/it/guides/guida-tv-epg-vuota.html">
+<link rel="alternate" hreflang="fr" href="https://neoraplay.fr/guides/guide-tv-vide-ou-decale.html">
+<link rel="alternate" hreflang="en" href="https://neoraplay.fr/en/guides/tv-guide-empty-or-wrong-time.html">
+<link rel="alternate" hreflang="de" href="https://neoraplay.fr/de/guides/epg-funktioniert-nicht.html">
+<link rel="alternate" hreflang="es" href="https://neoraplay.fr/es/guides/guia-epg-no-funciona.html">
+<link rel="alternate" hreflang="it" href="https://neoraplay.fr/it/guides/guida-tv-epg-vuota.html">
+<link rel="alternate" hreflang="pt" href="https://neoraplay.fr/pt/guides/epg-vazio-ou-horario-errado.html">
+<link rel="alternate" hreflang="x-default" href="https://neoraplay.fr/en/guides/tv-guide-empty-or-wrong-time.html">
+<meta name="theme-color" content="#111418">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="Néora Play">
+<meta property="og:title" content="L’EPG non funziona? Guida TV vuota o sfasata, cosa fare">
+<meta property="og:description" content="Programmi in anticipo di un’ora, canale sbagliato o guida vuota: da dove viene il problema, come leggere un file XMLTV e cosa cambiare.">
+<meta property="og:url" content="https://neoraplay.fr/it/guides/guida-tv-epg-vuota.html">
+<meta property="og:image" content="https://neoraplay.fr/assets/og-it.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L’arco di Néora, aperto sull’immagine di un film">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/icon-180.png">
+<link rel="preload" href="../../assets/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/roboto.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css">
+<script>document.documentElement.lang='it';document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce),(max-height: 379px)').matches)document.documentElement.classList.add('anim')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"L’EPG non funziona? Guida TV vuota o sfasata, cosa fare","description":"Programmi in anticipo di un’ora, canale sbagliato o guida vuota: da dove viene il problema, come leggere un file XMLTV e cosa cambiare.","inLanguage":"it","image":"https://neoraplay.fr/assets/og-it.jpg","datePublished":"2026-12-29","dateModified":"2026-12-30","author":{"@type":"Person","@id":"https://neoraplay.fr/#robin","name":"Robin Fuchs","url":"https://neoraplay.fr/it/chi-sono.html"},"mainEntityOfPage":"https://neoraplay.fr/it/guides/guida-tv-epg-vuota.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://neoraplay.fr/it/"},{"@type":"ListItem","position":2,"name":"Guide","item":"https://neoraplay.fr/it/guide.html"},{"@type":"ListItem","position":3,"name":"L’EPG non funziona? Guida TV vuota o sfasata, cosa fare"}]}]}</script>
+</head>
+<body class="sub">
+<a class="skip" href="#contenu">Vai al contenuto</a>
+<header class="nav" id="nav">
+  <a class="brand" href="../index.html" aria-label="Néora Play, home"><svg viewBox="90.5 111.5 325 325" aria-hidden="true" fill="none"><path class="arc" pathLength="1" d="M166 390V276a76 76 0 0 1 152 0v114" stroke="#EEEFE9" stroke-width="58" stroke-linecap="round"/><circle class="ring" cx="338" cy="160" r="50" stroke="#D6F465" stroke-opacity=".35" stroke-width="7"/><circle class="dot" cx="338" cy="160" r="31" fill="#D6F465"/></svg><b>NÉORA</b><small>PLAY</small></a>
+  <nav class="links" aria-label="Pagine">
+    <a href="../installare.html">Installa</a>
+    <a href="../prezzi.html">Prezzi</a>
+    <a href="../guide.html" aria-current="true">Guide</a>
+    <a href="../aiuto.html">Aiuto</a>
+    <details class="langue"><summary aria-label="Lingua: Italiano">IT</summary><div><a href="../../guides/guide-tv-vide-ou-decale.html" hreflang="fr" lang="fr">Français</a><a href="../../en/guides/tv-guide-empty-or-wrong-time.html" hreflang="en" lang="en">English</a><a href="../../de/guides/epg-funktioniert-nicht.html" hreflang="de" lang="de">Deutsch</a><a href="../../es/guides/guia-epg-no-funciona.html" hreflang="es" lang="es">Español</a><a href="../../pt/guides/epg-vazio-ou-horario-errado.html" hreflang="pt" lang="pt">Português</a></div></details>
+    <a class="btn glass" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dit-guida-tv-epg-vuota">Disponibile su Google Play</a>
+  </nav>
+  <button class="burger disc" id="burger" type="button" aria-label="Apri il menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <div class="bar" id="bar" aria-hidden="true"><i></i><b></b></div>
+</header>
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menu">
+    <a href="../index.html">Home</a>
+    <a href="../installare.html">Installa</a>
+    <a href="../prezzi.html">Prezzi</a>
+    <a href="../guide.html" aria-current="true">Guide</a>
+    <a href="../aiuto.html">Aiuto</a>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dit-guida-tv-epg-vuota">Disponibile su Google Play</a>
+    <p class="langues"><a href="../../guides/guide-tv-vide-ou-decale.html" hreflang="fr" lang="fr">Français</a> <a href="../../en/guides/tv-guide-empty-or-wrong-time.html" hreflang="en" lang="en">English</a> <a href="../../de/guides/epg-funktioniert-nicht.html" hreflang="de" lang="de">Deutsch</a> <a href="../../es/guides/guia-epg-no-funciona.html" hreflang="es" lang="es">Español</a> <a href="../../pt/guides/epg-vazio-ou-horario-errado.html" hreflang="pt" lang="pt">Português</a></p>
+  </nav>
+</div>
+<main id="contenu">
+  <header class="page-head pic ecran" style="--tint:110 150 170"><div class="arche" aria-hidden="true"><div class="in"><picture><source media="(min-width: 901px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img src="../../assets/img/a-orage.webp" width="720" height="940" alt="" decoding="async" fetchpriority="high"></picture></div><svg class="trace" viewBox="0 0 720 940" preserveAspectRatio="none"><path pathLength="1" vector-effect="non-scaling-stroke" d="M1 922V360a359 359 0 0 1 718 0v562a18 18 0 0 1-18 18H19a18 18 0 0 1-18-18"/></svg><i class="pt"></i></div>
+    <h1 aria-label="Guida TV vuota o sfasata"><span class="w"><i>Guida</i></span> <span class="w"><i>TV</i></span> <span class="w"><i>vuota</i></span> <span class="w"><i>o</i></span> <span class="w"><i>sfasata</i></span></h1>
+    <p>La guida annuncia il film con un’ora di anticipo, mostra i programmi di un altro canale o non mostra niente. Sono tre
+    problemi diversi, con tre soluzioni diverse. Per prima cosa, scopri qual è il tuo.</p>
+  <div class="tv"><picture><source media="(max-width: 900px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img src="../../assets/img/tv-programmes-it.webp" srcset="../../assets/img/tv-programmes-it-m.webp 960w, ../../assets/img/tv-programmes-it.webp 1920w" sizes="56vw" width="1920" height="1080" alt="La guida TV di Néora Play: una riga per canale, e l’ora attuale" decoding="async" fetchpriority="high"></picture></div></header>
+  <div class="article">
+    <nav class="toc" aria-label="Indice">
+      <a href="#s1">Cos’è l’EPG?</a>
+      <a href="#s2">In anticipo o in ritardo</a>
+      <a href="#s3">Programmi sbagliati</a>
+      <a href="#s4">Guida vuota</a>
+      <a href="#s5">Più di una guida</a>
+      <a href="#s6">Dove trovare una guida</a>
+      <a href="#s7">Non hai risolto?</a>
+      <a href="#s8">Domande frequenti</a>
+    </nav>
+    <div class="prose">
+      <section class="step rv" id="s1">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Cos’è l’EPG?</h2>
+          <p>È la guida TV: la griglia che dice cosa va in onda e quando. EPG è la sigla inglese di «guida elettronica ai
+          programmi». Canali e programmi arrivano per due strade diverse. La lista M3U contiene i canali. Un secondo file, in
+          formato XMLTV, contiene i programmi. Ecco come si presenta un programma in quel file:</p>
+          <pre tabindex="0"><code>&lt;programme channel="locale.tv"
+  start="20270104210000 +0100"
+  stop="20270104223000 +0100"&gt;
+  &lt;title&gt;Il grande dibattito&lt;/title&gt;
+&lt;/programme&gt;</code></pre>
+          <p>Questo esempio è inventato. Due dettagli spiegano quasi tutto il resto.</p>
+          <ul>
+            <li><code>channel</code> è l’identificativo del canale. Dovrebbe essere uguale al <code>tvg-id</code> scritto nella lista
+            M3U. Se non lo è, Néora confronta i nomi, ma non tira a indovinare: nel dubbio, il canale resta senza
+            programmi.</li>
+            <li><code>start</code> indica anno, mese, giorno e ora, poi la differenza rispetto all’ora universale. In Italia
+            è <code>+0100</code> d’inverno e <code>+0200</code> d’estate.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="step rv" id="s2">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>La guida è in anticipo o in ritardo</h2>
+          <p>La differenza rispetto all’ora universale è sbagliata o manca. Succede spesso al cambio dell’ora, o quando la guida è stata preparata male.</p>
+          <ul>
+            <li>Controlla prima l’ora della TV, nelle sue impostazioni. Deve essere automatica.</li>
+            <li>In Néora, apri <strong>I miei abbonamenti</strong>, il tuo abbonamento, <strong>Impostazioni avanzate</strong>, poi
+            <strong>Sfasamento della guida</strong>.</li>
+            <li>Sposta la guida di un’ora in una direzione. Poi guarda un canale di cui sai cosa c’è in onda: se è peggio, prova nell’altra.</li>
+          </ul>
+          <p>L’impostazione va da tre ore prima a tre ore dopo, a passi di mezz’ora, e vale per tutto
+          l’abbonamento. Se è sfasato un solo canale, non toccarla: sfaseresti tutti gli altri. Passa al punto
+          successivo.</p>
+          <figure class="shot detail"><img src="../../assets/img/e-decalage-it.webp" width="880" height="1137" alt="L’impostazione «Sfasamento della guida» di Néora, da tre ore prima a tre ore dopo" loading="lazy" decoding="async"></figure>
+        </div>
+      </section>
+      <section class="step rv" id="s3">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Un canale mostra i programmi di un altro</h2>
+          <p>Il suo identificativo è sbagliato, nella lista o nella guida. Puoi collegarlo tu ai programmi giusti.</p>
+          <ul>
+            <li>Apri <strong>Opzioni del canale</strong>, poi <strong>Programmi della guida</strong>.</li>
+            <li>Scrivi il nome del canale, poi scegli quello giusto nella lista. Néora mostra cosa sta trasmettendo in quel
+            momento, così puoi verificare.</li>
+          </ul>
+          <p>Fai lo stesso se un canale è senza programmi mentre quelli vicini li hanno.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s4">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>La guida è completamente vuota</h2>
+          <p>Controlla in quest’ordine.</p>
+          <ul>
+            <li><strong>Il fornitore non ti ha dato una guida.</strong> Alcune liste arrivano senza. Chiedi al fornitore un indirizzo XMLTV, poi aggiungilo: <strong>I miei abbonamenti</strong>, il tuo abbonamento, <strong>Modifica</strong>. Quando un fornitore invia i
+            programmi canale per canale, Néora li mostra comunque.</li>
+            <li><strong>L’indirizzo non risponde più.</strong> Aprilo su un computer. Dovresti vedere un testo che inizia con
+            <code>&lt;?xml</code>, o ricevere un file compresso che finisce in <code>.gz</code>. Una pagina di errore significa che
+            l’indirizzo non è più valido. Néora non legge i file <code>.xz</code>.</li>
+            <li><strong>Il file non è aggiornato.</strong> Guarda le date in <code>start</code>. Se sono tutte
+            passate, nessuno lo aggiorna più.</li>
+            <li><strong>Gli identificativi non corrispondono.</strong> Confronta un <code>tvg-id</code> della tua lista con un
+            <code>channel</code> della guida. Può bastare una sola lettera diversa.</li>
+          </ul>
+          <p>Néora ricarica la guida da sola, di notte o quando esci dall’app. Per non aspettare dopo una correzione: <strong>I miei
+          abbonamenti</strong>, il tuo abbonamento, <strong>Aggiorna il catalogo</strong>.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s5">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Usare più di una guida</h2>
+          <p>Una guida copre i canali nazionali e un’altra quelli locali? Néora accetta più guide XMLTV per lo stesso abbonamento, senza acquistare nulla. Scrivi gli indirizzi nello stesso campo, separati da uno spazio. Puoi poi
+          scegliere i programmi giusti, canale per canale.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s6">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Dove trovo una guida XMLTV?</h2>
+          <p>Chiedi prima al tuo fornitore. Conosce gli identificativi dei suoi canali, quindi la sua guida ha più probabilità di corrispondere.</p>
+          <p>Anche alcuni siti pubblicano guide, a volte curate da volontari. Guarda chi le pubblica, se le date sono aggiornate e cosa permettono le condizioni d’uso. Néora non fornisce guide e non ne consiglia nessuna.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s7">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Non hai risolto?</h2>
+          <p>Se hai aggiunto l’abbonamento con un account o con un link, apri <strong>I miei abbonamenti</strong>, il tuo abbonamento, poi
+          <strong>Verifica l’abbonamento</strong>. Néora controlla la connessione, il fornitore e l’account, e ti dice
+          se è caricata una guida. Sul telefono, <strong>Condividi il risultato</strong> prepara un riepilogo senza indirizzi né
+          credenziali, pronto da inviare al fornitore.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s8">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Domande frequenti</h2>
+          <h3>Come si mette l’EPG sull’IPTV?</h3>
+          <p>Con un account, di solito arriva da solo. Con una lista M3U, chiedi al fornitore l’indirizzo XMLTV e incollalo in
+          <strong>I miei abbonamenti</strong>, il tuo abbonamento, <strong>Modifica</strong>.</p>
+          <h3>Cosa vuol dire «time shift»?</h3>
+          <p>Uno spostamento d’orario. A seconda dell’app, vuol dire correggere l’ora della guida, oppure guardare un canale in
+          differita. In Néora, la prima funzione si chiama <strong>Sfasamento della guida</strong>.</p>
+          <h3>«Nessuna informazione» su un solo canale</h3>
+          <p>Il suo identificativo manca nella guida. <a href="#s3">Collegalo a mano</a>, oppure accetta che resti senza
+          programmi: molti piccoli canali non li pubblicano.</p>
+          <h3>Che differenza c’è tra M3U e XMLTV?</h3>
+          <p>La lista M3U dice dove sono i canali. La guida XMLTV dice cosa trasmettono e quando. I canali si vedono anche senza guida, ma è meno comodo.</p>
+          <h3>Perché la guida si ferma dopo qualche giorno?</h3>
+          <p>Néora conserva al massimo tre giorni di programmi futuri, per restare leggera anche su un piccolo TV box. Il resto
+          arriva con l’aggiornamento successivo.</p>
+          <h3>Devo correggere la guida a ogni cambio dell’ora?</h3>
+          <p>No, se la differenza scritta nella guida è giusta. Se è sbagliata, cambia lo sfasamento quel giorno e avvisa il fornitore.</p>
+        </div>
+      </section>
+    </div>
+  </div>
+  <div class="sign">
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dit-guida-tv-epg-vuota">Disponibile su Google Play</a>
+    <p>Pubblicato da <a href="../chi-sono.html">Robin Fuchs, autore di Néora Play</a>. Ultimo aggiornamento: <time datetime="2026-12-30">30 dicembre 2026</time>.</p>
+  </div>
+  <a class="next" href="../guides/jellyfin-android-tv.html"><div><small>Prossima guida</small><b>Jellyfin su Android TV</b></div><div class="arche" aria-hidden="true"><div class="in"><img src="../../assets/img/a-chateau.webp" width="720" height="940" alt="" decoding="async" loading="lazy"></div><i class="pt"></i></div></a>
+</main>
+
+<footer>
+  <div class="foot-a">
+    <p>Néora non fornisce alcun contenuto: né canali, né film, né serie TV.</p>
+    <p>Editore: Robin Fuchs EI, Francia. Questo sito non usa cookie né strumenti di analisi. Il link a Google Play comunica a Google da quale pagina arrivi, per contare le installazioni.</p>
+    <p class="marks">Android TV, Google TV, Google Play e Google Cast sono marchi di Google LLC. Jellyfin è un progetto indipendente, non affiliato a Néora.</p>
+  <p class="langues"><span class="vh">Lingua:</span><a href="../../guides/guide-tv-vide-ou-decale.html" hreflang="fr" lang="fr">Français</a> <a href="../../en/guides/tv-guide-empty-or-wrong-time.html" hreflang="en" lang="en">English</a> <a href="../../de/guides/epg-funktioniert-nicht.html" hreflang="de" lang="de">Deutsch</a> <a href="../../es/guides/guia-epg-no-funciona.html" hreflang="es" lang="es">Español</a> <a href="../../pt/guides/epg-vazio-ou-horario-errado.html" hreflang="pt" lang="pt">Português</a></p>
+  </div>
+  <nav aria-label="Piè di pagina">
+    <a href="../installare.html">Installa</a>
+    <a href="../prezzi.html">Prezzi</a>
+    <a href="../guide.html">Guide</a>
+    <a href="../aiuto.html">Aiuto</a>
+    <a href="../chi-sono.html">Chi c’è dietro Néora</a>
+    <a href="../../en/privacy.html" hreflang="en">Privacy (in inglese)</a>
+    <a href="../../en/accessibility.html" hreflang="en">Accessibilità (in inglese)</a>
+    <a href="../../en/premium-terms.html" hreflang="en">Condizioni di Premium (in inglese)</a>
+    <a href="../../en/legal-notice.html" hreflang="en">Note legali (in inglese)</a>
+  </nav>
+</footer>
+<script src="../../assets/mots-it.js"></script>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

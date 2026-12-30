@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Multiview auf Android TV: mehrere Sender gleichzeitig</title>
+<meta name="description" content="Zwei Spiele gleichzeitig auf einem Bildschirm: was dein Gerät, deine Verbindung und dein Abo dafür können müssen und wie es in Néora geht.">
+<link rel="canonical" href="https://neoraplay.fr/de/guides/multiview-android-tv.html">
+<link rel="alternate" hreflang="fr" href="https://neoraplay.fr/guides/plusieurs-chaines-a-la-fois.html">
+<link rel="alternate" hreflang="en" href="https://neoraplay.fr/en/guides/watch-several-channels-at-once.html">
+<link rel="alternate" hreflang="de" href="https://neoraplay.fr/de/guides/multiview-android-tv.html">
+<link rel="alternate" hreflang="es" href="https://neoraplay.fr/es/guides/ver-varios-canales-a-la-vez.html">
+<link rel="alternate" hreflang="it" href="https://neoraplay.fr/it/guides/vedere-piu-canali-insieme.html">
+<link rel="alternate" hreflang="pt" href="https://neoraplay.fr/pt/guides/assistir-dois-canais-ao-mesmo-tempo.html">
+<link rel="alternate" hreflang="x-default" href="https://neoraplay.fr/en/guides/watch-several-channels-at-once.html">
+<meta name="theme-color" content="#111418">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="Néora Play">
+<meta property="og:title" content="Multiview auf Android TV: mehrere Sender gleichzeitig">
+<meta property="og:description" content="Zwei Spiele gleichzeitig auf einem Bildschirm: was dein Gerät, deine Verbindung und dein Abo dafür können müssen und wie es in Néora geht.">
+<meta property="og:url" content="https://neoraplay.fr/de/guides/multiview-android-tv.html">
+<meta property="og:image" content="https://neoraplay.fr/assets/og-de.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Der Bogen von Néora, dahinter ein Bild aus einem Film">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/icon-180.png">
+<link rel="preload" href="../../assets/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/roboto.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css">
+<script>document.documentElement.lang='de';document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce),(max-height: 379px)').matches)document.documentElement.classList.add('anim')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Multiview auf Android TV: mehrere Sender gleichzeitig","description":"Zwei Spiele gleichzeitig auf einem Bildschirm: was dein Gerät, deine Verbindung und dein Abo dafür können müssen und wie es in Néora geht.","inLanguage":"de","image":"https://neoraplay.fr/assets/og-de.jpg","datePublished":"2026-12-30","dateModified":"2026-12-30","author":{"@type":"Person","@id":"https://neoraplay.fr/#robin","name":"Robin Fuchs","url":"https://neoraplay.fr/de/ueber-neora.html"},"mainEntityOfPage":"https://neoraplay.fr/de/guides/multiview-android-tv.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://neoraplay.fr/de/"},{"@type":"ListItem","position":2,"name":"Anleitungen","item":"https://neoraplay.fr/de/anleitungen.html"},{"@type":"ListItem","position":3,"name":"Multiview auf Android TV: mehrere Sender gleichzeitig"}]}]}</script>
+</head>
+<body class="sub">
+<a class="skip" href="#contenu">Zum Inhalt springen</a>
+<header class="nav" id="nav">
+  <a class="brand" href="../index.html" aria-label="Néora Play, Startseite"><svg viewBox="90.5 111.5 325 325" aria-hidden="true" fill="none"><path class="arc" pathLength="1" d="M166 390V276a76 76 0 0 1 152 0v114" stroke="#EEEFE9" stroke-width="58" stroke-linecap="round"/><circle class="ring" cx="338" cy="160" r="50" stroke="#D6F465" stroke-opacity=".35" stroke-width="7"/><circle class="dot" cx="338" cy="160" r="31" fill="#D6F465"/></svg><b>NÉORA</b><small>PLAY</small></a>
+  <nav class="links" aria-label="Seiten">
+    <a href="../installieren.html">Installieren</a>
+    <a href="../preise.html">Preise</a>
+    <a href="../anleitungen.html" aria-current="true">Anleitungen</a>
+    <a href="../hilfe.html">Hilfe</a>
+    <details class="langue"><summary aria-label="Sprache: Deutsch">DE</summary><div><a href="../../guides/plusieurs-chaines-a-la-fois.html" hreflang="fr" lang="fr">Français</a><a href="../../en/guides/watch-several-channels-at-once.html" hreflang="en" lang="en">English</a><a href="../../es/guides/ver-varios-canales-a-la-vez.html" hreflang="es" lang="es">Español</a><a href="../../it/guides/vedere-piu-canali-insieme.html" hreflang="it" lang="it">Italiano</a><a href="../../pt/guides/assistir-dois-canais-ao-mesmo-tempo.html" hreflang="pt" lang="pt">Português</a></div></details>
+    <a class="btn glass" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dde-multiview-android-tv">Jetzt bei Google Play</a>
+  </nav>
+  <button class="burger disc" id="burger" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <div class="bar" id="bar" aria-hidden="true"><i></i><b></b></div>
+</header>
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menü">
+    <a href="../index.html">Startseite</a>
+    <a href="../installieren.html">Installieren</a>
+    <a href="../preise.html">Preise</a>
+    <a href="../anleitungen.html" aria-current="true">Anleitungen</a>
+    <a href="../hilfe.html">Hilfe</a>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dde-multiview-android-tv">Jetzt bei Google Play</a>
+    <p class="langues"><a href="../../guides/plusieurs-chaines-a-la-fois.html" hreflang="fr" lang="fr">Français</a> <a href="../../en/guides/watch-several-channels-at-once.html" hreflang="en" lang="en">English</a> <a href="../../es/guides/ver-varios-canales-a-la-vez.html" hreflang="es" lang="es">Español</a> <a href="../../it/guides/vedere-piu-canali-insieme.html" hreflang="it" lang="it">Italiano</a> <a href="../../pt/guides/assistir-dois-canais-ao-mesmo-tempo.html" hreflang="pt" lang="pt">Português</a></p>
+  </nav>
+</div>
+<main id="contenu">
+  <header class="page-head pic ecran" style="--tint:120 110 255"><div class="arche" aria-hidden="true"><div class="in"><picture><source media="(min-width: 901px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img src="../../assets/img/a-regie.webp" width="720" height="940" alt="" decoding="async" fetchpriority="high"></picture></div><svg class="trace" viewBox="0 0 720 940" preserveAspectRatio="none"><path pathLength="1" vector-effect="non-scaling-stroke" d="M1 922V360a359 359 0 0 1 718 0v562a18 18 0 0 1-18 18H19a18 18 0 0 1-18-18"/></svg><i class="pt"></i></div>
+    <h1 aria-label="Mehrere Sender gleichzeitig"><span class="w"><i>Mehrere</i></span> <span class="w"><i>Sender</i></span> <span class="w"><i>gleichzeitig</i></span></h1>
+    <p>Zwei Spiele, oder das Rennen und die Nachrichten, auf demselben Bildschirm: Das nennt man Multiview. Drei Dinge müssen mitmachen: dein Abo, dein Gerät und deine Verbindung. So findest du es heraus, bevor du irgendetwas bezahlst.</p>
+  <div class="tv"><picture><source media="(max-width: 900px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img src="../../assets/img/tv-moment-de.webp" srcset="../../assets/img/tv-moment-de-m.webp 960w, ../../assets/img/tv-moment-de.webp 1920w" sizes="56vw" width="1920" height="1080" alt="Live-TV in Néora Play: was gerade läuft, Sender für Sender" decoding="async" fetchpriority="high"></picture></div></header>
+  <div class="article">
+    <nav class="toc" aria-label="Inhalt">
+      <a href="#s1">Das Abo</a> <a href="#s2">Das Gerät</a> <a href="#s3">Die Verbindung</a> <a href="#s4">So geht es in Néora</a> <a href="#s5">Ohne Premium</a> <a href="#s6">Häufige Fragen</a>
+    </nav>
+    <div class="prose">
+      <section class="step rv" id="s1">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Zuerst das Abo</h2>
+          <p>Jeder Sender auf dem Bildschirm zählt als ein Stream. Für zwei Sender brauchst du ein Abo mit zwei Verbindungen, für vier Sender eins mit vier. Daran scheitert es am häufigsten.</p>
+          <p>Nachsehen kannst du das unter <strong>Einstellungen</strong>, <strong>Abos</strong>, <strong>Abo prüfen</strong>, in der Zeile <strong>Gleichzeitige Streams</strong>. Sind es mehr, lehnt der Anbieter den zusätzlichen Sender ab und trennt manchmal auch die anderen.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s2">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Dann das Gerät</h2>
+          <p>Jeder Sender belegt einen Platz im Videochip. Eine leistungsstarke TV-Box schafft vier, ein kleiner TV-Stick manchmal zwei oder nur einen. Néora misst das und sagt es dir: „Dieses Gerät kann 2 Videos gleichzeitig abspielen.“</p>
+          <p>HD lässt mehr Platz als 4K. Wähle auf einem kleinen Gerät dieselben Sender in einer niedrigeren Qualität.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s3">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Zuletzt die Verbindung</h2>
+          <p>Die Datenraten addieren sich. Rechne grob mit 10 Mbit/s pro HD-Sender, also 40 für vier. Mit Glasfaser ist das kein Problem. Bei schwachem WLAN kann alles anfangen zu <a href="../guides/iptv-ruckelt.html">ruckeln</a>: Ein Netzwerkkabel hilft dann sehr.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s4">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>So geht es in Néora</h2>
+          <p>Multiview gehört zu <a href="../preise.html">Néora Premium</a>. Beim Jahresabo gibt es eine Testphase von sieben Tagen.</p>
+          <ol>
+            <li>Starte einen ersten Sender im Vollbild.</li>
+            <li>Öffne die Optionen, dann <strong>Multiview</strong>, und füge die anderen hinzu.</li>
+            <li>Wechsle von einem Sender zum anderen: Zu hören ist immer der, den du auswählst.</li>
+          </ol>
+          <p>Nutzt du oft dieselbe Aufteilung? Mit <strong>Diese Anordnung speichern</strong> steht sie beim nächsten Mal bereit.</p>
+        </div>
+      </section>
+      <section class="step rv" id="s5">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Ohne etwas zu kaufen</h2>
+          <ul>
+            <li><strong>Ein zweites Gerät.</strong> Ein Sender läuft auf dem Fernseher, der andere auf Handy oder Tablet. Zwei Verbindungen brauchst du auch dafür.</li>
+            <li><strong>Schnell hin- und herschalten.</strong> Mit nur einer Verbindung ist das der einzige Weg: Die Senderliste öffnet sich über dem Bild, ohne es zu unterbrechen.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="step rv" id="s6">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Häufige Fragen</h2>
+          <h3>Warum nur zwei Sender, wenn hier vier steht?</h3>
+          <p>Vier ist das Maximum von Néora. Dein Gerät oder dein Abo erlaubt vielleicht weniger. Die sieben Tage Testphase sind dafür da, dass du es bei dir zu Hause prüfst.</p>
+          <h3>Kann ich zwei Sender gleichzeitig hören?</h3>
+          <p>Nein, Ton hat nur einer: der, den du auswählst.</p>
+          <h3>Geht das auch auf dem Handy?</h3>
+          <p>Ja, aber die Bilder sind klein. Bequem wird es auf einem Fernseher oder Tablet.</p>
+        </div>
+      </section>
+    </div>
+  </div>
+  <div class="sign">
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dde-multiview-android-tv">Jetzt bei Google Play</a>
+    <p>Veröffentlicht von <a href="../ueber-neora.html">Robin Fuchs, dem Macher von Néora Play</a>. Aktualisiert am <time datetime="2026-12-30">30. Dezember 2026</time>.</p>
+  </div>
+  <a class="next" href="../guides/epg-funktioniert-nicht.html"><div><small>Nächste Anleitung</small><b>TV-Programm (EPG) leer oder verschoben</b></div><div class="arche" aria-hidden="true"><div class="in"><img src="../../assets/img/a-orage.webp" width="720" height="940" alt="" decoding="async" loading="lazy"></div><i class="pt"></i></div></a>
+</main>
+
+<footer>
+  <div class="foot-a">
+    <p>Néora liefert keine Inhalte: keine Sender, keine Filme, keine Serien.</p>
+    <p>Herausgeber: Robin Fuchs EI, Frankreich. Diese Website nutzt keine Cookies und keine Analyse-Tools. Der Link zu Google Play teilt Google mit, von welcher Seite er kommt, damit Installationen gezählt werden können.</p>
+    <p class="marks">Android TV, Google TV, Google Play und Google Cast sind Marken von Google LLC. Jellyfin ist ein unabhängiges Projekt und steht in keiner Verbindung zu Néora.</p>
+  <p class="langues"><span class="vh">Sprache:</span><a href="../../guides/plusieurs-chaines-a-la-fois.html" hreflang="fr" lang="fr">Français</a> <a href="../../en/guides/watch-several-channels-at-once.html" hreflang="en" lang="en">English</a> <a href="../../es/guides/ver-varios-canales-a-la-vez.html" hreflang="es" lang="es">Español</a> <a href="../../it/guides/vedere-piu-canali-insieme.html" hreflang="it" lang="it">Italiano</a> <a href="../../pt/guides/assistir-dois-canais-ao-mesmo-tempo.html" hreflang="pt" lang="pt">Português</a></p>
+  </div>
+  <nav aria-label="Fußzeile">
+    <a href="../installieren.html">Installieren</a>
+    <a href="../preise.html">Preise</a>
+    <a href="../anleitungen.html">Anleitungen</a>
+    <a href="../hilfe.html">Hilfe</a>
+    <a href="../ueber-neora.html">Wer hinter Néora steckt</a>
+    <a href="../../en/privacy.html" hreflang="en">Datenschutz (auf Englisch)</a>
+    <a href="../../en/accessibility.html" hreflang="en">Barrierefreiheit (auf Englisch)</a>
+    <a href="../../en/premium-terms.html" hreflang="en">Premium-Bedingungen (auf Englisch)</a>
+    <a href="../../en/legal-notice.html" hreflang="en">Impressum (auf Englisch)</a>
+  </nav>
+</footer>
+<script src="../../assets/mots-de.js"></script>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

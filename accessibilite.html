@@ -21,6 +21,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="L’arche de Néora, ouverte sur l’image d’un film">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
 <link rel="preload" href="assets/anton.woff2" as="font" type="font/woff2" crossorigin>
@@ -38,7 +39,7 @@
     <a href="prix.html">Prix</a>
     <a href="guides.html">Guides</a>
     <a href="aide.html">Aide</a>
-    <a class="lang" href="en/accessibility.html" hreflang="en" lang="en"><span aria-hidden="true">EN</span><span class="vh">English</span></a>
+    <details class="langue"><summary aria-label="Langue : Français">FR</summary><div><a href="en/accessibility.html" hreflang="en" lang="en">English</a></div></details>
     <a class="btn glass" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Daccessibilite">Voir sur Google Play</a>
   </nav>
   <button class="burger disc" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
@@ -52,20 +53,19 @@
     <a href="guides.html">Guides</a>
     <a href="aide.html">Aide</a>
     <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Daccessibilite">Voir sur Google Play</a>
-    <a class="lang" href="en/accessibility.html" hreflang="en" lang="en">English</a>
+    <p class="langues"><a href="en/accessibility.html" hreflang="en" lang="en">English</a></p>
   </nav>
 </div>
 <main id="contenu">
   <header class="page-head">
     <h1 aria-label="Accessibilité"><span class="w"><i>Accessibilité</i></span></h1>
-    <p>Néora Play sur Android, Android TV et Google TV · <a href="#en" lang="en">English version</a></p>
+    <p>Néora Play sur Android, Android TV et Google TV · <a href="en/accessibility.html" hreflang="en" lang="en">English version</a></p>
   </header>
   <div class="article">
     <nav class="toc long" aria-label="Sommaire">
       <a href="#p1">Ce qui est en place</a>
       <a href="#p2">Limites connues</a>
       <a href="#p3">Signaler un problème</a>
-      <a href="#en" lang="en">English version</a>
     </nav>
     <div class="legal prose">
       
@@ -162,100 +162,7 @@
 
       
 
-      
-
-      <h2 class="grand" id="en" lang="en">Accessibility statement</h2>
-      <div lang="en">
-        <p>
-          Written on 4 November 2026, updated on
-          14 December 2026
-          for version 1.25 of the app (Android, Android TV, Google TV). Target:
-          WCAG 2.2 level AA, as used by the European standard EN 301 549.
-          Status: <strong>partially conformant</strong>. Assessed by the
-          publisher: automated checks in every version, manual checks on
-          emulators and on an Android TV box.
-        </p>
-        <h2>What is in place</h2>
-        <ul>
-          <li>
-            Screen reader (TalkBack): every button, row and poster has a name;
-            page and section titles are announced as headings; status messages
-            (“Signal lost”, playback errors) are read when they change; long
-            press says what it does.
-          </li>
-          <li>
-            Google’s automated checks (Accessibility Test Framework) on 15
-            screens in every test run: no errors.
-          </li>
-          <li>
-            Measured contrast (WCAG 2.2): every text colour of the design above
-            4.5:1, the focus above 3:1; subtitles on a box computed to keep
-            4.5:1 over any picture.
-          </li>
-          <li>
-            Text enlarged up to 200%: nothing cut in settings, home, downloads
-            and the tab bar.
-          </li>
-          <li>
-            Touch targets of 48 dp at least; selection and focus never rely on
-            colour alone.
-          </li>
-          <li>
-            Full navigation with a remote, a keyboard and without touch
-            gestures; ivory outline on the focused element.
-          </li>
-          <li>
-            Captions and audio description: Néora follows Android’s preferences
-            (Accessibility › Captions, audio description); the user’s caption
-            style wins over Néora’s.
-          </li>
-          <li>
-            Timing: the player controls stay for the time chosen in Android
-            (Accessibility › Time to take action).
-          </li>
-          <li>
-            Motion: off when Android asks (Remove animations); the home carousel
-            stops with TalkBack.
-          </li>
-          <li>
-            Seven languages, Arabic (right-to-left) included; the app language
-            can be chosen in Android 13+ settings.
-          </li>
-        </ul>
-        <h2>Known limits</h2>
-        <ul>
-          <li>
-            Content (channels, films, subtitles, audio description) comes from
-            the user’s provider: Néora can only offer what it provides.
-          </li>
-          <li>
-            Titles under posters may be shortened with very large text (the
-            poster shows the whole title).
-          </li>
-          <li>
-            A complete listening pass with TalkBack on a TV has not yet been
-            done on a real device.
-          </li>
-          <li>
-            Trailers come from YouTube, whose player has its own accessibility.
-          </li>
-          <li>
-            The right-to-left layout (Arabic) has not yet been checked with
-            TalkBack.
-          </li>
-        </ul>
-        <h2>Report a problem</h2>
-        <p>
-          Something in your way? Write to
-          <a href="mailto:robin.fuchs1997@gmail.com"
-            >robin.fuchs1997@gmail.com</a
-          >
-          (or, in the app, Help › Report a problem). Answer within 7 days.
-        </p>
-
-        
       </div>
-    </div>
   </div>
 </main>
 
@@ -264,6 +171,7 @@
     <p>Néora ne fournit aucun contenu : ni chaîne, ni film, ni série.</p>
     <p>Éditeur : Robin Fuchs EI, France. Ce site n’utilise ni cookie ni outil de mesure d’audience. Le lien vers Google Play dit à Google de quelle page il vient, pour compter les installations.</p>
     <p class="marks">Android TV, Google TV, Google Play et Google Cast sont des marques de Google LLC. Jellyfin est un projet indépendant, sans lien avec Néora.</p>
+  <p class="langues"><span class="vh">Langue :</span><a href="en/accessibility.html" hreflang="en" lang="en">English</a></p>
   </div>
   <nav aria-label="Pied de page">
     <a href="installer.html">Installer</a>
@@ -275,7 +183,6 @@
     <a href="accessibilite.html">Accessibilité</a>
     <a href="conditions-premium.html">Conditions de Premium</a>
     <a href="mentions-legales.html">Mentions légales</a>
-    <a class="lang" href="en/accessibility.html" hreflang="en" lang="en">English</a>
   </nav>
 </footer>
 <script src="assets/site.js"></script>

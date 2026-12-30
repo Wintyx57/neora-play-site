@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>O que é IPTV, lista M3U, EPG e Xtream? Explicação simples</title>
+<meta name="description" content="O que é uma lista M3U, um EPG, um player IPTV, o replay, um User-Agent? Uma definição curta para cada termo, com um exemplo.">
+<link rel="canonical" href="https://neoraplay.fr/pt/guides/o-que-e-iptv-m3u-epg.html">
+<link rel="alternate" hreflang="fr" href="https://neoraplay.fr/guides/iptv-m3u-epg-definitions.html">
+<link rel="alternate" hreflang="en" href="https://neoraplay.fr/en/guides/what-is-iptv-m3u-epg.html">
+<link rel="alternate" hreflang="de" href="https://neoraplay.fr/de/guides/was-ist-iptv-m3u-epg.html">
+<link rel="alternate" hreflang="es" href="https://neoraplay.fr/es/guides/que-es-iptv-m3u-epg.html">
+<link rel="alternate" hreflang="it" href="https://neoraplay.fr/it/guides/cos-e-iptv-m3u-epg.html">
+<link rel="alternate" hreflang="pt" href="https://neoraplay.fr/pt/guides/o-que-e-iptv-m3u-epg.html">
+<link rel="alternate" hreflang="x-default" href="https://neoraplay.fr/en/guides/what-is-iptv-m3u-epg.html">
+<meta name="theme-color" content="#111418">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Néora Play">
+<meta property="og:title" content="O que é IPTV, lista M3U, EPG e Xtream? Explicação simples">
+<meta property="og:description" content="O que é uma lista M3U, um EPG, um player IPTV, o replay, um User-Agent? Uma definição curta para cada termo, com um exemplo.">
+<meta property="og:url" content="https://neoraplay.fr/pt/guides/o-que-e-iptv-m3u-epg.html">
+<meta property="og:image" content="https://neoraplay.fr/assets/og-pt.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="O arco do Néora, com a cena de um filme ao fundo">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/icon-180.png">
+<link rel="preload" href="../../assets/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/roboto.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css">
+<script>document.documentElement.lang='pt';document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce),(max-height: 379px)').matches)document.documentElement.classList.add('anim')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"O que é IPTV, lista M3U, EPG e Xtream? Explicação simples","description":"O que é uma lista M3U, um EPG, um player IPTV, o replay, um User-Agent? Uma definição curta para cada termo, com um exemplo.","inLanguage":"pt","image":"https://neoraplay.fr/assets/og-pt.jpg","datePublished":"2026-12-30","dateModified":"2026-12-30","author":{"@type":"Person","@id":"https://neoraplay.fr/#robin","name":"Robin Fuchs","url":"https://neoraplay.fr/pt/sobre.html"},"mainEntityOfPage":"https://neoraplay.fr/pt/guides/o-que-e-iptv-m3u-epg.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://neoraplay.fr/pt/"},{"@type":"ListItem","position":2,"name":"Guias","item":"https://neoraplay.fr/pt/guias.html"},{"@type":"ListItem","position":3,"name":"O que é IPTV, lista M3U, EPG e Xtream? Explicação simples"}]}]}</script>
+</head>
+<body class="sub">
+<a class="skip" href="#contenu">Ir para o conteúdo</a>
+<header class="nav" id="nav">
+  <a class="brand" href="../index.html" aria-label="Néora Play, início"><svg viewBox="90.5 111.5 325 325" aria-hidden="true" fill="none"><path class="arc" pathLength="1" d="M166 390V276a76 76 0 0 1 152 0v114" stroke="#EEEFE9" stroke-width="58" stroke-linecap="round"/><circle class="ring" cx="338" cy="160" r="50" stroke="#D6F465" stroke-opacity=".35" stroke-width="7"/><circle class="dot" cx="338" cy="160" r="31" fill="#D6F465"/></svg><b>NÉORA</b><small>PLAY</small></a>
+  <nav class="links" aria-label="Páginas">
+    <a href="../instalar.html">Instalar</a>
+    <a href="../precos.html">Preços</a>
+    <a href="../guias.html" aria-current="true">Guias</a>
+    <a href="../ajuda.html">Ajuda</a>
+    <details class="langue"><summary aria-label="Idioma: Português">PT</summary><div><a href="../../guides/iptv-m3u-epg-definitions.html" hreflang="fr" lang="fr">Français</a><a href="../../en/guides/what-is-iptv-m3u-epg.html" hreflang="en" lang="en">English</a><a href="../../de/guides/was-ist-iptv-m3u-epg.html" hreflang="de" lang="de">Deutsch</a><a href="../../es/guides/que-es-iptv-m3u-epg.html" hreflang="es" lang="es">Español</a><a href="../../it/guides/cos-e-iptv-m3u-epg.html" hreflang="it" lang="it">Italiano</a></div></details>
+    <a class="btn glass" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dpt-o-que-e-iptv-m3u-epg">Ver no Google Play</a>
+  </nav>
+  <button class="burger disc" id="burger" type="button" aria-label="Abrir o menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <div class="bar" id="bar" aria-hidden="true"><i></i><b></b></div>
+</header>
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menu">
+    <a href="../index.html">Início</a>
+    <a href="../instalar.html">Instalar</a>
+    <a href="../precos.html">Preços</a>
+    <a href="../guias.html" aria-current="true">Guias</a>
+    <a href="../ajuda.html">Ajuda</a>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dpt-o-que-e-iptv-m3u-epg">Ver no Google Play</a>
+    <p class="langues"><a href="../../guides/iptv-m3u-epg-definitions.html" hreflang="fr" lang="fr">Français</a> <a href="../../en/guides/what-is-iptv-m3u-epg.html" hreflang="en" lang="en">English</a> <a href="../../de/guides/was-ist-iptv-m3u-epg.html" hreflang="de" lang="de">Deutsch</a> <a href="../../es/guides/que-es-iptv-m3u-epg.html" hreflang="es" lang="es">Español</a> <a href="../../it/guides/cos-e-iptv-m3u-epg.html" hreflang="it" lang="it">Italiano</a></p>
+  </nav>
+</div>
+<main id="contenu">
+  <header class="page-head pic ecran" style="--tint:90 140 255"><div class="arche" aria-hidden="true"><div class="in"><picture><source media="(min-width: 901px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img src="../../assets/img/a-etoiles.webp" width="720" height="940" alt="" decoding="async" fetchpriority="high"></picture></div><svg class="trace" viewBox="0 0 720 940" preserveAspectRatio="none"><path pathLength="1" vector-effect="non-scaling-stroke" d="M1 922V360a359 359 0 0 1 718 0v562a18 18 0 0 1-18 18H19a18 18 0 0 1-18-18"/></svg><i class="pt"></i></div>
+    <h1 aria-label="O vocabulário do IPTV"><span class="w"><i>O</i></span> <span class="w"><i>vocabulário</i></span> <span class="w"><i>do</i></span> <span class="w"><i>IPTV</i></span></h1>
+    <p>IPTV é a televisão que chega pela Internet, e não por antena ou satélite. Em volta dela, há uma dezena de termos que todo
+    mundo usa e ninguém explica. Aqui estão eles.</p>
+  <div class="tv"><picture><source media="(max-width: 900px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img src="../../assets/img/tv-programmes-pt.webp" srcset="../../assets/img/tv-programmes-pt-m.webp 960w, ../../assets/img/tv-programmes-pt.webp 1920w" sizes="56vw" width="1920" height="1080" alt="O guia de TV do Néora Play: uma linha por canal, e a hora atual" decoding="async" fetchpriority="high"></picture></div></header>
+  <div class="article">
+    <nav class="toc" aria-label="Nesta página">
+      <a href="#iptv">IPTV</a>
+      <a href="#lecteur">Player IPTV</a>
+      <a href="#m3u">Lista M3U e M3U8</a>
+      <a href="#xtream">Conta Xtream</a>
+      <a href="#epg">EPG e XMLTV</a>
+      <a href="#replay">Replay e pausa ao vivo</a>
+      <a href="#connexions">Conexões simultâneas</a>
+      <a href="#technique">Buffer e User-Agent</a>
+      <a href="#boitier">TV box e Smart TV</a>
+      <a href="#legal">IPTV é legal?</a>
+    </nav>
+    <div class="prose">
+      <section class="step rv" id="iptv">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>IPTV</h2>
+          <p>É a sigla em inglês de “televisão por protocolo de Internet”. Se a TV da sua operadora chega pelo roteador, isso já é
+          IPTV. A palavra descreve um jeito de transmitir canais, não um pacote nem uma lista de canais.</p>
+        </div>
+      </section>
+      <section class="step rv" id="lecteur">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Player IPTV</h2>
+          <p>É o app que mostra os canais. Ele não contém nenhum: você adiciona sua assinatura ou sua lista, e ele organiza e
+          reproduz os canais. Pense em um tocador de música sem nenhum disco. O Néora Play é um player. Já o
+          <strong>provedor</strong> é quem envia os canais, e precisa ter o direito de transmiti-los.</p>
+        </div>
+      </section>
+      <section class="step rv" id="m3u">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Lista M3U e M3U8</h2>
+          <p>É um arquivo de texto simples, com o nome de cada canal e o endereço onde encontrá-lo. Ele não contém vídeo. Você pode
+          receber o próprio arquivo ou um link para ele.</p>
+          <p><strong>M3U8</strong> é o mesmo formato, gravado de um jeito que aceita todos os alfabetos. O termo também é usado para
+          o endereço de uma única transmissão ao vivo, cortada em pedacinhos. Por isso, um link que termina em
+          <code>.m3u8</code> às vezes abre só um canal. <a href="../guides/lista-m3u-android-tv.html">Abrir uma lista M3U no
+          Android TV</a></p>
+        </div>
+      </section>
+      <section class="step rv" id="xtream">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Conta Xtream</h2>
+          <p>É outro jeito de passar a mesma assinatura: um endereço de servidor, um nome de usuário e uma senha. O player recebe os
+          canais já organizados, muitas vezes com os filmes, as séries e o guia. No Néora, é a opção <strong>Com um
+          login</strong>. <a
+          href="../guides/m3u-ou-xtream.html">M3U ou Xtream: qual escolher?</a></p>
+        </div>
+      </section>
+      <section class="step rv" id="epg">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>EPG e XMLTV</h2>
+          <p><strong>EPG</strong> é a sigla em inglês de “guia eletrônico de programação”: a grade que diz o que está passando, e a
+          que horas. No Néora, ele se chama simplesmente <strong>Guia</strong>. <strong>XMLTV</strong> é o formato do arquivo que
+          preenche essa grade. Ele chega separado dos canais, e por isso pode faltar ou ficar com uma hora de diferença. <a
+          href="../guides/epg-vazio-ou-horario-errado.html">Guia de TV vazio ou no horário errado</a></p>
+        </div>
+      </section>
+      <section class="step rv" id="replay">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Replay e pausa ao vivo</h2>
+          <p>O <strong>replay</strong> (<em>catch-up</em>, em inglês) permite assistir a um programa que já passou. Quem guarda a
+          gravação é o provedor, não o seu aparelho: se ele não oferecer, nenhum player consegue inventar. No guia do Néora, esses
+          programas aparecem com o símbolo ↺.</p>
+          <p>A <strong>pausa ao vivo</strong> é parar um canal e continuar mais tarde. Nesse caso, é o seu aparelho que guarda os
+          últimos minutos.</p>
+        </div>
+      </section>
+      <section class="step rv" id="connexions">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Conexões simultâneas</h2>
+          <p>É o número de telas que podem reproduzir a assinatura ao mesmo tempo. “Uma conexão” quer dizer uma única tela, mesmo
+          que o app esteja instalado em cinco aparelhos. Com uma tela a mais, o provedor corta ou recusa o canal. É a causa mais
+          comum do <a href="../guides/erros-iptv.html">erro 403</a>. <a
+          href="../guides/iptv-em-duas-tvs.html">Uma assinatura, várias TVs</a></p>
+        </div>
+      </section>
+      <section class="step rv" id="technique">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>Buffer e User-Agent</h2>
+          <p>O <strong>buffer</strong> é a pequena reserva de vídeo carregada com antecedência. Quanto maior ele for, melhor cobre as
+          falhas da conexão, e mais o canal demora para começar. <a
+          href="../guides/iptv-travando.html">Quando a imagem trava</a></p>
+          <p>O <strong>User-Agent</strong> é o nome com que o player se apresenta ao servidor. Você só precisa mexer nele se seu
+          provedor pedir um nome específico.</p>
+        </div>
+      </section>
+      <section class="step rv" id="boitier">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>TV box, Android TV e Google TV</h2>
+          <p><strong>Android TV</strong> e <strong>Google TV</strong> são o sistema de muitas TVs e TV boxes: dá para instalar apps
+          nelas, como em um celular Android. Uma TV box é só um pequeno computador ligado à TV: sozinha, ela não traz nenhum
+          canal. Desconfie das que são vendidas com “tudo incluso”. <a href="../instalar.html">Aparelhos que rodam o Néora
+          Play</a></p>
+        </div>
+      </section>
+      <section class="step rv" id="legal">
+        <div class="n" aria-hidden="true"></div>
+        <div>
+          <h2>IPTV é legal?</h2>
+          <p>A tecnologia, sim. Um player também. O que conta é a assinatura: o provedor precisa ter comprado o direito de transmitir
+          os canais. Milhares de canais pagos por poucos reais por mês, sem nome nem endereço de empresa, não são um bom negócio:
+          são pirataria, e a assinatura pode parar de um dia para o outro. O Néora não vende assinaturas e não recomenda nenhum
+          provedor.</p>
+          <p>Para começar com canais que as próprias emissoras publicam na web: <a
+          href="../guides/transmissoes-ao-vivo-oficiais.html">transmissões ao vivo oficiais</a>.</p>
+        </div>
+      </section>
+    </div>
+  </div>
+  <div class="sign">
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dpt-o-que-e-iptv-m3u-epg">Ver no Google Play</a>
+    <p>Publicado por <a href="../sobre.html">Robin Fuchs, criador do Néora Play</a>. Atualizado em <time datetime="2026-12-30">30 de dezembro de 2026</time>.</p>
+  </div>
+  <a class="next" href="../guides/lista-m3u-android-tv.html"><div><small>Próximo guia</small><b>Abrir uma lista M3U no Android TV</b></div><div class="arche" aria-hidden="true"><div class="in"><img src="../../assets/img/a-regie.webp" width="720" height="940" alt="" decoding="async" loading="lazy"></div><i class="pt"></i></div></a>
+</main>
+
+<footer>
+  <div class="foot-a">
+    <p>O Néora não fornece nenhum conteúdo: nem canais, nem filmes, nem séries.</p>
+    <p>Responsável pelo site: Robin Fuchs EI, França. Este site não usa cookies nem ferramentas de análise. O link para o Google Play informa ao Google de qual página você veio, para contar as instalações.</p>
+    <p class="marks">Android TV, Google TV, Google Play e Google Cast são marcas da Google LLC. O Jellyfin é um projeto independente, sem vínculo com o Néora.</p>
+  <p class="langues"><span class="vh">Idioma:</span><a href="../../guides/iptv-m3u-epg-definitions.html" hreflang="fr" lang="fr">Français</a> <a href="../../en/guides/what-is-iptv-m3u-epg.html" hreflang="en" lang="en">English</a> <a href="../../de/guides/was-ist-iptv-m3u-epg.html" hreflang="de" lang="de">Deutsch</a> <a href="../../es/guides/que-es-iptv-m3u-epg.html" hreflang="es" lang="es">Español</a> <a href="../../it/guides/cos-e-iptv-m3u-epg.html" hreflang="it" lang="it">Italiano</a></p>
+  </div>
+  <nav aria-label="Rodapé">
+    <a href="../instalar.html">Instalar</a>
+    <a href="../precos.html">Preços</a>
+    <a href="../guias.html">Guias</a>
+    <a href="../ajuda.html">Ajuda</a>
+    <a href="../sobre.html">Quem está por trás do Néora</a>
+    <a href="../../en/privacy.html" hreflang="en">Privacidade (em inglês)</a>
+    <a href="../../en/accessibility.html" hreflang="en">Acessibilidade (em inglês)</a>
+    <a href="../../en/premium-terms.html" hreflang="en">Termos do Néora Premium (em inglês)</a>
+    <a href="../../en/legal-notice.html" hreflang="en">Aviso legal (em inglês)</a>
+  </nav>
+</footer>
+<script src="../../assets/mots-pt.js"></script>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

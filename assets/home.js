@@ -1,7 +1,7 @@
 // Les scènes de l'accueil. Le défilement reste natif : seuls les mouvements le suivent, avec un léger amorti.
 (function () {
   var root = document.documentElement;
-  var en = document.documentElement.lang === "en", L = function (fr, eng) { return en ? eng : fr; }; // la page dit sa langue
+  var fr = document.documentElement.lang === "fr", M = window.NEORA_MOTS || {}, L = function (f, e) { return fr ? f : document.documentElement.lang === "en" || !(e in M) ? e : M[e]; }; // la page dit sa langue ; au-delà du français et de l'anglais, les mots viennent de src/langues/
   var here = document.currentScript.src; // les images et l'arche sont rangées à côté de ce fichier
   var $ = function (id) { return document.getElementById(id); };
   var all = function (s, el) { return [].slice.call((el || document).querySelectorAll(s)); };
@@ -11,6 +11,8 @@
   function reach() { all(".cells").forEach(function (c) { if (getComputedStyle(c).overflowX === "auto") { c.tabIndex = 0; c.setAttribute("aria-label", L("Programmes de ", "Programs at ") + c.previousElementSibling.querySelector("b").textContent); } else c.removeAttribute("tabindex"); }); }
   reach(); addEventListener("resize", reach);
 
+  // La mosaïque des chaînes (175 Ko) se charge à l'approche de la scène, pas à l'ouverture.
+  new IntersectionObserver(function (es, o) { if (es.some(function (e) { return e.isIntersecting; })) { o.disconnect(); document.querySelector(".s-dev").style.setProperty("--mosaique", "url(" + new URL("img/mosaique.webp", here).href + ")"); } }, { rootMargin: "150% 0px" }).observe(document.querySelector(".s-dev"));
   if (!root.classList.contains("anim")) return;
   // Texte très agrandi dans le navigateur : l'ouverture ne tiendrait plus dans l'écran. La page se lit alors sans animation, rien n'est coupé.
   var tall = document.querySelector(".copy");
@@ -71,10 +73,10 @@
   var stepW = 0, most = 0, on = 0, N = posters.length;
   function off(i) { return -Math.min(i * stepW, most); }
   function fetchBack(i) { var b = backs[i]; if (b && b.dataset.src) { b.src = small ? b.dataset.m : big ? b.dataset.src.replace(".webp", "-g.webp") : b.dataset.src; b.removeAttribute("data-src"); } }
-  function railFn(p) {
+  function railFn(p, e) {
     var i = Math.round(seg(p, 0.05, 0.95) * (N - 1));
     if (p <= 0 || p >= 1) film(false);
-    fetchBack(i + 1); fetchBack(i + 2);
+    if (e > 0) { fetchBack(i + 1); fetchBack(i + 2); }
     if (performance.now() < until && i !== aim) return; // la page rejoint le film déjà choisi
     pick(i);
   }

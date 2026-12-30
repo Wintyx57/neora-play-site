@@ -8,6 +8,10 @@
 <link rel="canonical" href="https://neoraplay.fr/guides/changer-de-lecteur.html">
 <link rel="alternate" hreflang="fr" href="https://neoraplay.fr/guides/changer-de-lecteur.html">
 <link rel="alternate" hreflang="en" href="https://neoraplay.fr/en/guides/switch-iptv-player.html">
+<link rel="alternate" hreflang="de" href="https://neoraplay.fr/de/guides/iptv-player-wechseln.html">
+<link rel="alternate" hreflang="es" href="https://neoraplay.fr/es/guides/cambiar-de-reproductor-iptv.html">
+<link rel="alternate" hreflang="it" href="https://neoraplay.fr/it/guides/cambiare-lettore-iptv.html">
+<link rel="alternate" hreflang="pt" href="https://neoraplay.fr/pt/guides/trocar-player-iptv.html">
 <link rel="alternate" hreflang="x-default" href="https://neoraplay.fr/en/guides/switch-iptv-player.html">
 <meta name="theme-color" content="#111418">
 <meta property="og:type" content="website">
@@ -21,13 +25,14 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="L’arche de Néora, ouverte sur l’image d’un film">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/icon-180.png">
 <link rel="preload" href="../assets/anton.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/roboto.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/site.css">
 <script>document.documentElement.lang='fr';document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce),(max-height: 379px)').matches)document.documentElement.classList.add('anim')</script>
-
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Changer de lecteur IPTV : ce qui suit, ce qui est à refaire","description":"Essayer un autre lecteur sans toucher à votre abonnement : retrouver ses accès, les donner à Néora Play, refaire ses favoris vite et savoir ce qui manquera.","inLanguage":"fr","image":"https://neoraplay.fr/assets/og.jpg","datePublished":"2026-12-29","dateModified":"2026-12-30","author":{"@type":"Person","@id":"https://neoraplay.fr/#robin","name":"Robin Fuchs","url":"https://neoraplay.fr/a-propos.html"},"mainEntityOfPage":"https://neoraplay.fr/guides/changer-de-lecteur.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://neoraplay.fr/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://neoraplay.fr/guides.html"},{"@type":"ListItem","position":3,"name":"Changer de lecteur IPTV : ce qui suit, ce qui est à refaire"}]}]}</script>
 </head>
 <body class="sub">
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -38,7 +43,7 @@
     <a href="../prix.html">Prix</a>
     <a href="../guides.html" aria-current="true">Guides</a>
     <a href="../aide.html">Aide</a>
-    <a class="lang" href="../en/guides/switch-iptv-player.html" hreflang="en" lang="en"><span aria-hidden="true">EN</span><span class="vh">English</span></a>
+    <details class="langue"><summary aria-label="Langue : Français">FR</summary><div><a href="../en/guides/switch-iptv-player.html" hreflang="en" lang="en">English</a><a href="../de/guides/iptv-player-wechseln.html" hreflang="de" lang="de">Deutsch</a><a href="../es/guides/cambiar-de-reproductor-iptv.html" hreflang="es" lang="es">Español</a><a href="../it/guides/cambiare-lettore-iptv.html" hreflang="it" lang="it">Italiano</a><a href="../pt/guides/trocar-player-iptv.html" hreflang="pt" lang="pt">Português</a></div></details>
     <a class="btn glass" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dchanger-de-lecteur">Voir sur Google Play</a>
   </nav>
   <button class="burger disc" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
@@ -52,15 +57,15 @@
     <a href="../guides.html" aria-current="true">Guides</a>
     <a href="../aide.html">Aide</a>
     <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dchanger-de-lecteur">Voir sur Google Play</a>
-    <a class="lang" href="../en/guides/switch-iptv-player.html" hreflang="en" lang="en">English</a>
+    <p class="langues"><a href="../en/guides/switch-iptv-player.html" hreflang="en" lang="en">English</a> <a href="../de/guides/iptv-player-wechseln.html" hreflang="de" lang="de">Deutsch</a> <a href="../es/guides/cambiar-de-reproductor-iptv.html" hreflang="es" lang="es">Español</a> <a href="../it/guides/cambiare-lettore-iptv.html" hreflang="it" lang="it">Italiano</a> <a href="../pt/guides/trocar-player-iptv.html" hreflang="pt" lang="pt">Português</a></p>
   </nav>
 </div>
 <main id="contenu">
-  <header class="page-head pic ecran" style="--tint:120 190 150"><div class="arche" aria-hidden="true"><div class="in"><img src="../assets/img/a-travaux.webp" width="720" height="940" alt="" decoding="async" fetchpriority="high"></div><svg class="trace" viewBox="0 0 720 940" preserveAspectRatio="none"><path pathLength="1" vector-effect="non-scaling-stroke" d="M1 922V360a359 359 0 0 1 718 0v562a18 18 0 0 1-18 18H19a18 18 0 0 1-18-18"/></svg><i class="pt"></i></div>
+  <header class="page-head pic ecran" style="--tint:120 190 150"><div class="arche" aria-hidden="true"><div class="in"><picture><source media="(min-width: 901px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img src="../assets/img/a-travaux.webp" width="720" height="940" alt="" decoding="async" fetchpriority="high"></picture></div><svg class="trace" viewBox="0 0 720 940" preserveAspectRatio="none"><path pathLength="1" vector-effect="non-scaling-stroke" d="M1 922V360a359 359 0 0 1 718 0v562a18 18 0 0 1-18 18H19a18 18 0 0 1-18-18"/></svg><i class="pt"></i></div>
     <h1 aria-label="Changer de lecteur"><span class="w"><i>Changer</i></span> <span class="w"><i>de</i></span> <span class="w"><i>lecteur</i></span></h1>
     <p>Votre abonnement ne dépend pas de l’application qui le lit. Vous pouvez en essayer une autre un soir, sans rien
     résilier ni rien effacer. Voici ce qui vous suit, ce qui est à refaire, et comment aller vite.</p>
-  <div class="tv"><img src="../assets/img/tv-accueil.webp" srcset="../assets/img/tv-accueil-m.webp 960w, ../assets/img/tv-accueil.webp 1920w" sizes="(max-width: 900px) 92vw, 56vw" width="1920" height="1080" alt="L’accueil de Néora Play sur la TV : un film à la une et la rangée « Reprendre »" decoding="async" fetchpriority="high"></div></header>
+  <div class="tv"><picture><source media="(max-width: 900px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img src="../assets/img/tv-accueil.webp" srcset="../assets/img/tv-accueil-m.webp 960w, ../assets/img/tv-accueil.webp 1920w" sizes="56vw" width="1920" height="1080" alt="L’accueil de Néora Play sur la TV : un film à la une et la rangée « Reprendre »" decoding="async" fetchpriority="high"></picture></div></header>
   <div class="article">
     <nav class="toc" aria-label="Sommaire">
       <a href="#s1">Ce qui vous suit</a>
@@ -204,6 +209,7 @@
     <p>Néora ne fournit aucun contenu : ni chaîne, ni film, ni série.</p>
     <p>Éditeur : Robin Fuchs EI, France. Ce site n’utilise ni cookie ni outil de mesure d’audience. Le lien vers Google Play dit à Google de quelle page il vient, pour compter les installations.</p>
     <p class="marks">Android TV, Google TV, Google Play et Google Cast sont des marques de Google LLC. Jellyfin est un projet indépendant, sans lien avec Néora.</p>
+  <p class="langues"><span class="vh">Langue :</span><a href="../en/guides/switch-iptv-player.html" hreflang="en" lang="en">English</a> <a href="../de/guides/iptv-player-wechseln.html" hreflang="de" lang="de">Deutsch</a> <a href="../es/guides/cambiar-de-reproductor-iptv.html" hreflang="es" lang="es">Español</a> <a href="../it/guides/cambiare-lettore-iptv.html" hreflang="it" lang="it">Italiano</a> <a href="../pt/guides/trocar-player-iptv.html" hreflang="pt" lang="pt">Português</a></p>
   </div>
   <nav aria-label="Pied de page">
     <a href="../installer.html">Installer</a>
@@ -215,7 +221,6 @@
     <a href="../accessibilite.html">Accessibilité</a>
     <a href="../conditions-premium.html">Conditions de Premium</a>
     <a href="../mentions-legales.html">Mentions légales</a>
-    <a class="lang" href="../en/guides/switch-iptv-player.html" hreflang="en" lang="en">English</a>
   </nav>
 </footer>
 <script src="../assets/site.js"></script>

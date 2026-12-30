@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Guías de IPTV: M3U, cortes, EPG, Jellyfin | Néora Play</title>
+<meta name="description" content="Catorce guías: M3U o Xtream, IPTV que se corta, pantalla negra, error 403, EPG que no funciona, Jellyfin, varias TV o varios canales a la vez.">
+<link rel="canonical" href="https://neoraplay.fr/es/guias.html">
+<link rel="alternate" hreflang="fr" href="https://neoraplay.fr/guides.html">
+<link rel="alternate" hreflang="en" href="https://neoraplay.fr/en/guides.html">
+<link rel="alternate" hreflang="de" href="https://neoraplay.fr/de/anleitungen.html">
+<link rel="alternate" hreflang="es" href="https://neoraplay.fr/es/guias.html">
+<link rel="alternate" hreflang="it" href="https://neoraplay.fr/it/guide.html">
+<link rel="alternate" hreflang="pt" href="https://neoraplay.fr/pt/guias.html">
+<link rel="alternate" hreflang="x-default" href="https://neoraplay.fr/en/guides.html">
+<meta name="theme-color" content="#111418">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Néora Play">
+<meta property="og:title" content="Guías de IPTV: M3U, cortes, EPG, Jellyfin | Néora Play">
+<meta property="og:description" content="Catorce guías: M3U o Xtream, IPTV que se corta, pantalla negra, error 403, EPG que no funciona, Jellyfin, varias TV o varios canales a la vez.">
+<meta property="og:url" content="https://neoraplay.fr/es/guias.html">
+<meta property="og:image" content="https://neoraplay.fr/assets/og-es.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="El arco de Néora, que enmarca una escena de película">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<link rel="preload" href="../assets/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/roboto.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.lang='es';document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce),(max-height: 379px)').matches)document.documentElement.classList.add('anim')</script>
+
+</head>
+<body class="sub">
+<a class="skip" href="#contenu">Ir al contenido</a>
+<header class="nav" id="nav">
+  <a class="brand" href="index.html" aria-label="Néora Play, inicio"><svg viewBox="90.5 111.5 325 325" aria-hidden="true" fill="none"><path class="arc" pathLength="1" d="M166 390V276a76 76 0 0 1 152 0v114" stroke="#EEEFE9" stroke-width="58" stroke-linecap="round"/><circle class="ring" cx="338" cy="160" r="50" stroke="#D6F465" stroke-opacity=".35" stroke-width="7"/><circle class="dot" cx="338" cy="160" r="31" fill="#D6F465"/></svg><b>NÉORA</b><small>PLAY</small></a>
+  <nav class="links" aria-label="Páginas">
+    <a href="instalar.html">Instalar</a>
+    <a href="precio.html">Precio</a>
+    <a href="guias.html" aria-current="page">Guías</a>
+    <a href="ayuda.html">Ayuda</a>
+    <details class="langue"><summary aria-label="Idioma: Español">ES</summary><div><a href="../guides.html" hreflang="fr" lang="fr">Français</a><a href="../en/guides.html" hreflang="en" lang="en">English</a><a href="../de/anleitungen.html" hreflang="de" lang="de">Deutsch</a><a href="../it/guide.html" hreflang="it" lang="it">Italiano</a><a href="../pt/guias.html" hreflang="pt" lang="pt">Português</a></div></details>
+    <a class="btn glass" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Des-guias">Disponible en Google Play</a>
+  </nav>
+  <button class="burger disc" id="burger" type="button" aria-label="Abrir el menú" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <div class="bar" id="bar" aria-hidden="true"><i></i><b></b></div>
+</header>
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menú">
+    <a href="index.html">Inicio</a>
+    <a href="instalar.html">Instalar</a>
+    <a href="precio.html">Precio</a>
+    <a href="guias.html" aria-current="page">Guías</a>
+    <a href="ayuda.html">Ayuda</a>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Des-guias">Disponible en Google Play</a>
+    <p class="langues"><a href="../guides.html" hreflang="fr" lang="fr">Français</a> <a href="../en/guides.html" hreflang="en" lang="en">English</a> <a href="../de/anleitungen.html" hreflang="de" lang="de">Deutsch</a> <a href="../it/guide.html" hreflang="it" lang="it">Italiano</a> <a href="../pt/guias.html" hreflang="pt" lang="pt">Português</a></p>
+  </nav>
+</div>
+<main id="contenu">
+  <header class="page-head pic seul" style="--tint:120 150 170"><div class="arche" aria-hidden="true"><div class="in"><img src="../assets/img/a-regie.webp" width="720" height="940" alt="" decoding="async" fetchpriority="high"></div><svg class="trace" viewBox="0 0 720 940" preserveAspectRatio="none"><path pathLength="1" vector-effect="non-scaling-stroke" d="M1 922V360a359 359 0 0 1 718 0v562a18 18 0 0 1-18 18H19a18 18 0 0 1-18-18"/></svg><i class="pt"></i></div>
+    <h1 aria-label="Las guías"><span class="w"><i>Las</i></span> <span class="w"><i>guías</i></span></h1>
+    <p>Néora no ofrece ningún contenido. Estas guías explican cómo reproducir lo que tienes derecho a ver.</p>
+  </header>
+  <div class="list">
+    <div class="guides">
+      <div id="glist">
+        <a class="g" href="guides/cargar-lista-m3u-android-tv.html"><div><strong>Cargar una lista M3U en Android TV</strong><span>Con un archivo o un enlace, y qué mirar si no aparece nada.</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+        <a class="g" href="guides/m3u-o-xtream.html"><div><strong>¿M3U o Xtream?</strong><span>La misma suscripción, de dos formas. Con cuál quedarte.</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+        <a class="g" href="guides/que-es-iptv-m3u-epg.html"><div><strong>El vocabulario de la IPTV</strong><span>M3U, EPG, Xtream, replay: una definición corta para cada palabra.</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+        <a class="g" href="guides/cambiar-de-reproductor-iptv.html"><div><strong>Cambiar de reproductor</strong><span>Qué se conserva, qué hay que rehacer y en qué orden.</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+        <a class="g" href="guides/configurar-tv-desde-el-telefono.html"><div><strong>Configurar la TV desde el teléfono</strong><span>Escribes en el teléfono y aparece en la TV.</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+        <a class="g" href="guides/iptv-se-corta-o-se-congela.html"><div><strong>La imagen se corta o se congela</strong><span>Tres pruebas para saber dónde está el fallo.</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+        <a class="g" href="guides/iptv-pantalla-negra-sin-sonido.html"><div><strong>Pantalla negra o sin sonido</strong><span>Llega una mitad y la otra no: qué comprobar.</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+        <a class="g" href="guides/errores-iptv.html"><div><strong>¿Qué significa este error?</strong><span>401, 403, 404, 458, 502: quién rechaza y qué puedes hacer.</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+        <a class="g" href="guides/guia-epg-no-funciona.html"><div><strong>Guía de TV vacía o desfasada</strong><span>Averigua qué le pasa y arréglala.</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+        <a class="g" href="guides/jellyfin-android-tv.html"><div><strong>Jellyfin en Android TV</strong><span>Cómo conectar tu servidor y qué no hace Néora.</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+        <a class="g" href="guides/iptv-en-varios-dispositivos.html"><div><strong>Una suscripción, varias TV</strong><span>Qué permite tu proveedor y cómo copiarlo todo.</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+        <a class="g" href="guides/ver-varios-canales-a-la-vez.html"><div><strong>Varios canales a la vez</strong><span>Dos partidos en la misma pantalla: qué hace falta.</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+        <a class="g" href="guides/tus-videos-como-canales.html"><div><strong>Tus vídeos como canales de TV</strong><span>Convierte tus propios vídeos en canales con una herramienta de código abierto.</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+        <a class="g" href="guides/canales-oficiales-en-directo.html"><div><strong>Canales oficiales en directo</strong><span>Añade lo que las propias cadenas publican en la web.</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+      </div>
+      <div class="arche" id="garche" aria-hidden="true"><div class="in"><img src="../assets/img/a-regie.webp" width="720" height="940" alt="" loading="lazy" class="on" decoding="async" /><img src="../assets/img/a-plateau.webp" width="720" height="940" alt="" loading="lazy" decoding="async" /><img src="../assets/img/a-etoiles.webp" width="720" height="940" alt="" loading="lazy" decoding="async" /><img src="../assets/img/a-travaux.webp" width="720" height="940" alt="" loading="lazy" decoding="async" /><img src="../assets/img/a-studio.webp" width="720" height="940" alt="" loading="lazy" decoding="async" /><img src="../assets/img/a-toits.webp" width="720" height="940" alt="" loading="lazy" decoding="async" /><img src="../assets/img/a-cinema.webp" width="720" height="940" alt="" loading="lazy" decoding="async" /><img src="../assets/img/a-chateau.webp" width="720" height="940" alt="" loading="lazy" decoding="async" /><img src="../assets/img/a-orage.webp" width="720" height="940" alt="" loading="lazy" decoding="async" /><img src="../assets/img/a-cinema.webp" width="720" height="940" alt="" loading="lazy" decoding="async" /><img src="../assets/img/a-salon.webp" width="720" height="940" alt="" loading="lazy" decoding="async" /><img src="../assets/img/a-regie.webp" width="720" height="940" alt="" loading="lazy" decoding="async" /><img src="../assets/img/a-scene.webp" width="720" height="940" alt="" loading="lazy" decoding="async" /><img src="../assets/img/a-route.webp" width="720" height="940" alt="" loading="lazy" decoding="async" /></div><i class="pt"></i></div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="foot-a">
+    <p>Néora no ofrece ningún contenido: ni canales, ni películas, ni series.</p>
+    <p>Editor: Robin Fuchs EI, Francia. Esta web no usa cookies ni herramientas de medición de audiencia. El enlace a Google Play le indica a Google desde qué página llegas, para contar las instalaciones.</p>
+    <p class="marks">Android TV, Google TV, Google Play y Google Cast son marcas de Google LLC. Jellyfin es un proyecto independiente, sin relación con Néora.</p>
+  <p class="langues"><span class="vh">Idioma:</span><a href="../guides.html" hreflang="fr" lang="fr">Français</a> <a href="../en/guides.html" hreflang="en" lang="en">English</a> <a href="../de/anleitungen.html" hreflang="de" lang="de">Deutsch</a> <a href="../it/guide.html" hreflang="it" lang="it">Italiano</a> <a href="../pt/guias.html" hreflang="pt" lang="pt">Português</a></p>
+  </div>
+  <nav aria-label="Pie de página">
+    <a href="instalar.html">Instalar</a>
+    <a href="precio.html">Precio</a>
+    <a href="guias.html">Guías</a>
+    <a href="ayuda.html">Ayuda</a>
+    <a href="acerca-de.html">Quién está detrás de Néora</a>
+    <a href="../en/privacy.html" hreflang="en">Privacidad (en inglés)</a>
+    <a href="../en/accessibility.html" hreflang="en">Accesibilidad (en inglés)</a>
+    <a href="../en/premium-terms.html" hreflang="en">Condiciones de Premium (en inglés)</a>
+    <a href="../en/legal-notice.html" hreflang="en">Aviso legal (en inglés)</a>
+  </nav>
+</footer>
+<script src="../assets/mots-es.js"></script>
+<script src="../assets/site.js"></script>
+</body>
+</html>

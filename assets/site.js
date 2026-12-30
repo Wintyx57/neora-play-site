@@ -1,7 +1,7 @@
 // Commun à toutes les pages : menu, apparition, progression de lecture, boutons Copier, recherche de l'aide.
 (function () {
   var root = document.documentElement;
-  var en = document.documentElement.lang === "en", L = function (fr, eng) { return en ? eng : fr; }; // la page dit sa langue
+  var fr = document.documentElement.lang === "fr", M = window.NEORA_MOTS || {}, L = function (f, e) { return fr ? f : document.documentElement.lang === "en" || !(e in M) ? e : M[e]; }; // la page dit sa langue ; au-delà du français et de l'anglais, les mots viennent de src/langues/
   var isHome = document.body.classList.contains("home");
   var anim = root.classList.contains("anim");
   var $ = function (id) {
@@ -51,6 +51,14 @@
     if (e.matches && burger.getAttribute("aria-expanded") === "true")
       setMenu(false);
   });
+
+  // La liste des langues se referme d'un appui à côté, d'Échap, ou quand on la quitte au clavier
+  var tongues = document.querySelector(".langue");
+  if (tongues) {
+    addEventListener("pointerdown", function (e) { if (tongues.open && !tongues.contains(e.target)) tongues.open = false; });
+    addEventListener("keydown", function (e) { if (e.key === "Escape" && tongues.open) { tongues.open = false; tongues.querySelector("summary").focus(); } });
+    tongues.addEventListener("focusout", function (e) { if (e.relatedTarget && !tongues.contains(e.relatedTarget)) tongues.open = false; });
+  }
 
   // Boutons Copier
   document.querySelectorAll("[data-copy]").forEach(function (b) {

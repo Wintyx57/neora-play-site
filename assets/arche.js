@@ -270,7 +270,11 @@ export function createArche(T, canvas, pictures) {
   addEventListener('pointermove', (e) => { if (e.pointerType !== 'mouse') return; tx = (e.clientX / innerWidth) * 2 - 1; ty = (e.clientY / innerHeight) * 2 - 1; }, { passive: true });
   size();
   return {
-    ready: load(0).then(() => { load(1); }),
+    // Les programmes de la carte graphique se préparent sans figer la page, pour l'écran puis pour le reflet.
+    ready: Promise.all([load(0), Promise.race([(async () => {
+      await r.compileAsync(scene, cam);
+      r.setRenderTarget(mir); const p = r.compileAsync(scene, cam); r.setRenderTarget(null); await p;
+    })().catch(() => {}), new Promise((ok) => setTimeout(ok, 4000))])]),
     hero(pin, zoom) { if (canvas.parentNode !== pin) pin.prepend(canvas); mode = 'hero'; z = zoom; sync(); },
     dive(pin, a, b, c) { if (canvas.parentNode !== pin) pin.prepend(canvas); mode = 'dive'; k = a; zt = b; hide = c; sync(); },
     off() { if (mode === 'off') return; mode = 'off'; sync(); },

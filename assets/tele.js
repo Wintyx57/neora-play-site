@@ -2,7 +2,7 @@
 (function () {
   var $ = function (id) { return document.getElementById(id); }, tv = $("devtv"), tel = $("devph"), devs = $("devs");
   if (!tv || !tel) return;
-  var en = document.documentElement.lang === "en", L = function (fr, eng) { return en ? eng : fr; }; // la page dit sa langue
+  var fr = document.documentElement.lang === "fr", M = window.NEORA_MOTS || {}, L = function (f, e) { return fr ? f : document.documentElement.lang === "en" || !(e in M) ? e : M[e]; }; // la page dit sa langue ; au-delà du français et de l'anglais, les mots viennent de src/langues/
   var root = document.documentElement, anim = root.classList.contains("anim");
   var small = Math.max(screen.width, screen.height) < 1000;
   var here = document.currentScript.src; // les images sont rangées à côté de ce fichier
@@ -15,7 +15,7 @@
     ["finale", L("Grand Stade", "Grand Stadium"), L("Football\u00a0: la Grande Finale", "Soccer: The Grand Final"), "20:00", "22:00", L("Le Club du Dimanche", "Sunday Club"), "GS", "#4ba2e2", "92 156 110"],
     ["moto", "Moto Max", L("Moto\u00a0: Grand Prix des Lacs", "Moto: Lakes Grand Prix"), "20:30", "22:00", L("Auto\u00a0: les 6 Heures du Lac", "Racing: 6 Hours of the Lake"), "MM", "#7f7cf0", "226 128 104"],
     ["vaisseau", L("Grand Écran", "Big Screen"), L("Grand classique", "Great Classic"), "20:00", "22:10", L("Garde de nuit", "The Night Ward"), L("GÉ", "BS"), "#b07cf0", "54 132 214"],
-    ["noir", L("Minuit Ciné", "Midnight Cinema"), "Film noir", "20:30", "22:15", "Thriller", "MC", "#e774dc", "206 92 78"],
+    ["noir", L("Minuit Ciné", "Midnight Cinema"), L("Film noir", "Film noir"), "20:30", "22:15", "Thriller", "MC", "#e774dc", "206 92 78"],
     ["elephants", L("Méridien Nature", "Longitude Nature"), L("La marche des géants", "March of the Giants"), "20:00", "21:15", L("Cités de pierre", "Cities of Stone"), L("MN", "NA"), "#f0a24a", "240 134 48"],
     ["inventeurs", "Kids Tempo", L("Les Petits Inventeurs", "The Little Inventors"), "20:30", "21:00", L("L’heure du conte", "Story Time"), "KT", "#ef6a4c", "226 172 104"],
     ["contes", L("Dessins Animés", "Cartoon Time"), L("Contes animés", "Animated Tales"), "20:20", "21:05", L("Les Petits Inventeurs", "The Little Inventors"), L("DA", "CT"), "#efb04a", "226 146 104"],
@@ -23,7 +23,7 @@
   ];
   var min = function (h) { return +h.slice(0, 2) * 60 + +h.slice(3); }, NOW = min("20:47");
   var left = function (c) { return min(c[4]) - NOW; };
-  var stays = function (c) { var m = left(c); var h = m < 60 ? m + " min" : L("1 h ", "1h ") + ("0" + (m - 60)).slice(-2) + L("", "m"); return L("reste " + h, h + " left"); };
+  var stays = function (c) { var m = left(c); var h = m < 60 ? m + L(" min", " min") : L("1 h ", "1h ") + ("0" + (m - 60)).slice(-2) + L("", "m"); return L("reste {0}", "{0} left").replace("{0}", h); };
   var done = function (c) { return Math.round((100 * (NOW - min(c[3]))) / (min(c[4]) - min(c[3]))) + "%"; };
   var pic = function (i) { return new URL("img/" + C[i][0] + (small ? "-m" : "") + ".webp", here).href; };
   var svg = function (d, fill) { return '<svg viewBox="0 0 24 24" aria-hidden="true" ' + (fill ? 'fill="currentColor"' : 'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"') + ">" + d + "</svg>"; };
@@ -86,7 +86,7 @@
     b.querySelector(".temps").textContent = c[3] + " – " + c[4] + "   ·   " + stays(c);
     b.querySelector(".fil").style.setProperty("--l", done(c));
     b.querySelector(".suite2").textContent = L("Ensuite", "Next") + "   " + c[4] + "   " + c[5];
-    b.querySelector(".mode").innerHTML = L("←  liste des chaînes<i>·</i>↑ ↓  zapper", "←  channel list<i>·</i>↑ ↓  change channel") + "<i>·</i>→  " + C[last][1] + "<i>·</i>OK  options";
+    b.querySelector(".mode").innerHTML = L("←  liste des chaînes<i>·</i>↑ ↓  zapper", "←  channel list<i>·</i>↑ ↓  change channel") + "<i>·</i>→  " + C[last][1] + "<i>·</i>OK  " + L("options", "options");
     show("b", ms || 4200);
   }
   function tune(i) {
@@ -118,7 +118,7 @@
     if (m === "opt") {
       at = 0;
       opts = [[L("Chaîne précédente", "Previous channel"), C[last][1], I.back, function () { tune(last); }]];
-      if (late) opts.push([L("Revenir au direct", "Back to live"), L("Vous regardez avec " + clock(late) + " de retard", "You’re watching " + clock(late) + " behind live"), I.live, function () { live(); word(L("Retour au direct", "Back to live")); }]);
+      if (late) opts.push([L("Revenir au direct", "Back to live"), L("Vous regardez avec {0} de retard", "You’re watching {0} behind live").replace("{0}", clock(late)), I.live, function () { live(); word(L("Retour au direct", "Back to live")); }]);
       opts.push([favs[ch] ? L("Retirer des favoris", "Remove from Favorites") : L("Ajouter aux favoris", "Add to Favorites"), "", I.star, function () { favs[ch] = !favs[ch]; stars(); word(favs[ch] ? C[ch][1] + L(" ajoutée aux favoris", " added to Favorites") : L("Retirée des favoris", "Removed from Favorites")); }]);
       opts.push(held ? [L("Reprendre", "Resume"), "", I.play, pause] : [L("Mettre le direct en pause", "Pause live TV"), L("La chaîne continue d’être enregistrée sur l’appareil", "The channel keeps recording on the device"), I.pause, pause]);
     }
@@ -173,7 +173,7 @@
   // Ce que l'écran montre, dit à voix haute aux lecteurs d'écran
   function tell() {
     var c = C[mode === "full" || mode === "opt" ? ch : at];
-    ear.textContent = news + (mode === "opt" ? "Options, " + opts[at][0] : (mode === "list" ? L("Liste des chaînes, ", "Channel list, ") : mode === "wall" ? L("Toutes les chaînes, ", "All channels, ") : held ? L("En pause, ", "Paused, ") : "") + c[1] + ", " + c[2]); news = "";
+    ear.textContent = news + (mode === "opt" ? L("Options, ", "Options, ") + opts[at][0] : (mode === "list" ? L("Liste des chaînes, ", "Channel list, ") : mode === "wall" ? L("Toutes les chaînes, ", "All channels, ") : held ? L("En pause, ", "Paused, ") : "") + c[1] + ", " + c[2]); news = "";
   }
   function light(k) {
     var b = tel.querySelector('[data-k="' + k + '"]'); if (!b) return;
@@ -188,7 +188,7 @@
     if (!auto) { taken = true; devs.classList.add("vif"); after("vif", 160, function () { devs.classList.remove("vif"); }); }
     light(k); act(k);
     if (auto) return;
-    if (k === "volup" || k === "voldown") ear.textContent = "Volume " + vol; else if (k === "mute") ear.textContent = mute ? L("Son coupé", "Sound off") : L("Son rétabli", "Sound on"); else if (!/^(\d|del|grid)$/.test(k)) tell();
+    if (k === "volup" || k === "voldown") ear.textContent = L("Volume ", "Volume ") + vol; else if (k === "mute") ear.textContent = mute ? L("Son coupé", "Sound off") : L("Son rétabli", "Sound on"); else if (!/^(\d|del|grid)$/.test(k)) tell();
   }
 
   // Les doigts et le clavier

@@ -3,17 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Installer Néora Play sur une TV, une box ou un téléphone</title>
+<title>Installer Néora Play sur Android TV, Google TV, box ou téléphone</title>
 <meta name="description" content="Les appareils qui lisent Néora Play (Android TV, Google TV, box, téléphone, tablette), ceux qui ne le peuvent pas, et comment l’installer sur la TV.">
 <link rel="canonical" href="https://neoraplay.fr/installer.html">
 <link rel="alternate" hreflang="fr" href="https://neoraplay.fr/installer.html">
 <link rel="alternate" hreflang="en" href="https://neoraplay.fr/en/install.html">
+<link rel="alternate" hreflang="de" href="https://neoraplay.fr/de/installieren.html">
+<link rel="alternate" hreflang="es" href="https://neoraplay.fr/es/instalar.html">
+<link rel="alternate" hreflang="it" href="https://neoraplay.fr/it/installare.html">
+<link rel="alternate" hreflang="pt" href="https://neoraplay.fr/pt/instalar.html">
 <link rel="alternate" hreflang="x-default" href="https://neoraplay.fr/en/install.html">
 <meta name="theme-color" content="#111418">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Néora Play">
-<meta property="og:title" content="Installer Néora Play sur une TV, une box ou un téléphone">
+<meta property="og:title" content="Installer Néora Play sur Android TV, Google TV, box ou téléphone">
 <meta property="og:description" content="Les appareils qui lisent Néora Play (Android TV, Google TV, box, téléphone, tablette), ceux qui ne le peuvent pas, et comment l’installer sur la TV.">
 <meta property="og:url" content="https://neoraplay.fr/installer.html">
 <meta property="og:image" content="https://neoraplay.fr/assets/og.jpg">
@@ -21,6 +25,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="L’arche de Néora, ouverte sur l’image d’un film">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
 <link rel="preload" href="assets/anton.woff2" as="font" type="font/woff2" crossorigin>
@@ -38,7 +43,7 @@
     <a href="prix.html">Prix</a>
     <a href="guides.html">Guides</a>
     <a href="aide.html">Aide</a>
-    <a class="lang" href="en/install.html" hreflang="en" lang="en"><span aria-hidden="true">EN</span><span class="vh">English</span></a>
+    <details class="langue"><summary aria-label="Langue : Français">FR</summary><div><a href="en/install.html" hreflang="en" lang="en">English</a><a href="de/installieren.html" hreflang="de" lang="de">Deutsch</a><a href="es/instalar.html" hreflang="es" lang="es">Español</a><a href="it/installare.html" hreflang="it" lang="it">Italiano</a><a href="pt/instalar.html" hreflang="pt" lang="pt">Português</a></div></details>
     <a class="btn glass" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dinstaller">Voir sur Google Play</a>
   </nav>
   <button class="burger disc" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
@@ -52,7 +57,7 @@
     <a href="guides.html">Guides</a>
     <a href="aide.html">Aide</a>
     <a class="btn" href="https://play.google.com/store/apps/details?id=com.neora.player&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dinstaller">Voir sur Google Play</a>
-    <a class="lang" href="en/install.html" hreflang="en" lang="en">English</a>
+    <p class="langues"><a href="en/install.html" hreflang="en" lang="en">English</a> <a href="de/installieren.html" hreflang="de" lang="de">Deutsch</a> <a href="es/instalar.html" hreflang="es" lang="es">Español</a> <a href="it/installare.html" hreflang="it" lang="it">Italiano</a> <a href="pt/instalar.html" hreflang="pt" lang="pt">Português</a></p>
   </nav>
 </div>
 <main id="contenu">
@@ -76,7 +81,7 @@
           <h2>Appareils compatibles</h2>
           <ul>
             <li><strong>TV</strong> avec Android TV ou Google TV intégré.</li>
-            <li><strong>Box et clés</strong> sous Android TV ou Google TV.</li>
+            <li><strong>Box et clés</strong> sous Android TV ou Google TV, dont le Chromecast avec Google TV.</li>
             <li><strong>Téléphones et tablettes</strong> Android.</li>
           </ul>
           <p>Le test le plus sûr : ouvrez Google Play sur l’appareil et cherchez « Néora Play ». S’il propose de
@@ -96,6 +101,8 @@
             <li>iPhone, iPad et Apple TV ;</li>
             <li>TV Samsung et LG, qui n’utilisent pas Android ;</li>
             <li>clés et TV Fire TV, qui n’ont pas Google Play ;</li>
+            <li>anciens Chromecast, ceux vendus sans télécommande : aucune application ne s’y installe, ils affichent ce qu’un
+            téléphone leur envoie ;</li>
             <li>ordinateurs Windows et Mac.</li>
           </ul>
           <p>Une TV Samsung ou LG peut parfois afficher une vidéo envoyée par Néora depuis un téléphone Android, par le
@@ -156,6 +163,7 @@
     <p>Néora ne fournit aucun contenu : ni chaîne, ni film, ni série.</p>
     <p>Éditeur : Robin Fuchs EI, France. Ce site n’utilise ni cookie ni outil de mesure d’audience. Le lien vers Google Play dit à Google de quelle page il vient, pour compter les installations.</p>
     <p class="marks">Android TV, Google TV, Google Play et Google Cast sont des marques de Google LLC. Jellyfin est un projet indépendant, sans lien avec Néora.</p>
+  <p class="langues"><span class="vh">Langue :</span><a href="en/install.html" hreflang="en" lang="en">English</a> <a href="de/installieren.html" hreflang="de" lang="de">Deutsch</a> <a href="es/instalar.html" hreflang="es" lang="es">Español</a> <a href="it/installare.html" hreflang="it" lang="it">Italiano</a> <a href="pt/instalar.html" hreflang="pt" lang="pt">Português</a></p>
   </div>
   <nav aria-label="Pied de page">
     <a href="installer.html">Installer</a>
@@ -167,7 +175,6 @@
     <a href="accessibilite.html">Accessibilité</a>
     <a href="conditions-premium.html">Conditions de Premium</a>
     <a href="mentions-legales.html">Mentions légales</a>
-    <a class="lang" href="en/install.html" hreflang="en" lang="en">English</a>
   </nav>
 </footer>
 <script src="assets/site.js"></script>
